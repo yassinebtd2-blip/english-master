@@ -5,6 +5,7 @@
   // ---------- Catégories ----------
   const CATS = {
     'words':     { title: '3000 mots', icon: '🔤', file: 'data/words.txt', kind: 'word', desc: 'Les mots anglais les plus utilisés, classés par fréquence, avec traduction et phrase.' },
+    'words5k':   { title: 'Mots 3001–5000', icon: '📗', file: 'data/words-5000.txt', kind: 'word', offset: 3000, desc: 'Une liste additionnelle de 2000 mots courants (au-delà des 3000 premiers), avec traduction et phrase.' },
     'idioms-us': { title: 'Idioms américains', icon: '🗽', file: 'data/idioms-us.txt', kind: 'expr', accent: 'US', desc: 'Les idioms les plus courants aux États-Unis.' },
     'idioms-uk': { title: 'Idioms britanniques', icon: '💂', file: 'data/idioms-uk.txt', kind: 'expr', accent: 'UK', desc: 'Les idioms les plus courants au Royaume-Uni.' },
     'movies-us': { title: 'Expressions US des films', icon: '🎬', file: 'data/movies-us.txt', kind: 'expr', accent: 'US', desc: 'Les expressions américaines qu’on entend sans cesse dans les films américains.' },
@@ -90,8 +91,9 @@
       if (seen.has(id)) return;
       seen.add(id);
       it.id = id;
-      it.rank = out.length + 1;
-      it.level = kind === 'word' ? Math.floor(out.length / LEVEL_SIZE) + 1 : 1;
+      const off = CATS[cat].offset || 0;
+      it.rank = off + out.length + 1;
+      it.level = kind === 'word' ? Math.floor((off + out.length) / LEVEL_SIZE) + 1 : 1;
       out.push(it);
     });
     return out;
@@ -105,6 +107,7 @@
   }
   const loadAll = () => Promise.all(Object.keys(CATS).map(load));
 
+  const levelsOf = (items) => [...new Set(items.map((it) => it.level))].sort((a, b) => a - b);
   function countsFor(cat, items) {
     const c = [0, 0, 0];
     let due = 0;
@@ -406,17 +409,17 @@
     const today = stats.days[todayKey()] || 0;
     const st = streak();
 
-    const wordLevels = (() => {
-      const items = DATA['words'];
-      const n = Math.ceil(items.length / LEVEL_SIZE);
+    const wordLevels = ['words', 'words5k'].map((cat) => {
+      const items = DATA[cat];
       let html = '';
-      for (let l = 1; l <= n; l++) {
-        const c = countsFor('words', items.filter((it) => it.level === l));
+      levelsOf(items).forEach((l) => {
+        const li = items.filter((it) => it.level === l);
+        const c = countsFor(cat, li);
         const p = c.total ? Math.round(c.learned / c.total * 100) : 0;
-        html += `<div class="cat-row"><div class="cat-head"><a href="#/words/list?level=${l}">Niveau ${l} · mots ${(l - 1) * LEVEL_SIZE + 1}–${(l - 1) * LEVEL_SIZE + c.total}</a><span class="n">${c.learned}/${c.total} · ${p}%</span></div>${stackBar(c)}</div>`;
-      }
+        html += `<div class="cat-row"><div class="cat-head"><a href="#/${cat}/list?level=${l}">Niveau ${l} · mots ${li[0].rank}–${li[li.length - 1].rank}</a><span class="n">${c.learned}/${c.total} · ${p}%</span></div>${stackBar(c)}</div>`;
+      });
       return html;
-    })();
+    }).join('');
 
     $app.innerHTML = `
       <h1>Bonjour 👋</h1>
@@ -453,7 +456,7 @@
       </div>
       <div class="legend" style="margin-top:10px"><span><i style="background:var(--ok)"></i>Appris</span><span><i style="background:var(--gold)"></i>En cours</span><span><i style="background:var(--new-bg);border:1px solid var(--border)"></i>À apprendre</span></div>
 
-      <h2>3000 mots par niveau</h2>
+      <h2>Mots par niveau (1 à 5000)</h2>
       <div class="card">${wordLevels}</div>
 
       <h2>Activité des 14 derniers jours</h2>
@@ -558,9 +561,8 @@
     const c = countsFor(cat, scopedItems());
     let levelsHtml = '';
     if (def.kind === 'word') {
-      const n = Math.ceil(all.length / LEVEL_SIZE);
       levelsHtml = `<div class="levels" role="group" aria-label="Niveau"><button data-level="0" class="${view.level === 0 ? 'on' : ''}">Tous</button>`;
-      for (let l = 1; l <= n; l++) {
+      for (const l of levelsOf(all)) {
         const lc = countsFor(cat, all.filter((it) => it.level === l));
         levelsHtml += `<button data-level="${l}" class="${view.level === l ? 'on' : ''}">Niveau ${l}<span class="pct">${Math.round(lc.learned / lc.total * 100)}%</span></button>`;
       }

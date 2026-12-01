@@ -1,4 +1,4 @@
-const VERSION = 'enm-v3';
+const VERSION = 'enm-v4';
 const ASSETS = [
   './',
   './index.html',
@@ -6,6 +6,7 @@ const ASSETS = [
   './css/style.css',
   './js/app.js',
   './data/words.txt',
+  './data/words-5000.txt',
   './data/idioms-us.txt',
   './data/idioms-uk.txt',
   './data/movies-us.txt',

@@ -1,0 +1,2000 @@
+foliage|n.|feuillage|Fall foliage.|Le feuillage d'automne.
+mayonnaise|n.|mayonnaise|Ham and mayonnaise.|Jambon et mayonnaise.
+negotiate|v.|négocier|Negotiate a price.|Négocier un prix.
+politely|adv.|poliment|Ask politely.|Demande poliment.
+consciousness|n.|conscience, connaissance|He lost consciousness.|Il a perdu connaissance.
+regain|v.|retrouver, regagner|Regain consciousness.|Reprendre connaissance.
+nonprofit|adj.|sans but lucratif|A nonprofit organization.|Un organisme sans but lucratif.
+auction|n.|enchères|They sold it at auction.|Ils l'ont vendu aux enchères.
+relatively|adv.|relativement|Relatively easy.|Relativement facile.
+lifestyle|n.|mode de vie|A healthy lifestyle.|Un mode de vie sain.
+navigation|n.|navigation|GPS navigation.|La navigation GPS.
+revival|n.|renouveau, reprise|An economic revival.|Une reprise économique.
+goddess|n.|déesse|A Greek goddess.|Une déesse grecque.
+stumble|v.|trébucher|He stumbled on a rock.|Il a trébuché sur une roche.
+botanical|adj.|botanique|A botanical garden.|Un jardin botanique.
+boxing|n.|boxe|He loves boxing.|Il adore la boxe.
+radical|adj.|radical|A radical change.|Un changement radical.
+validity|n.|validité|Check the validity.|Vérifie la validité.
+oath|n.|serment|Take an oath.|Prêter serment.
+stitch|n.|point de suture|Five stitches.|Cinq points de suture.
+alien|n.|extraterrestre, étranger|Do aliens exist?|Les extraterrestres existent-ils ?
+toddler|n.|tout-petit|A busy toddler.|Un tout-petit occupé.
+vegan|adj.|végane|A vegan diet.|Une alimentation végane.
+erect|v.|ériger|Erect a statue.|Ériger une statue.
+wildfire|n.|feu de forêt|A raging wildfire.|Un violent feu de forêt.
+incorporate|v.|incorporer|Incorporate the changes.|Intègre les changements.
+lottery|n.|loterie|Win the lottery.|Gagner à la loterie.
+omelet|n.|omelette|A cheese omelet.|Une omelette au fromage.
+toss|v.|lancer|Toss a coin.|Tirer à pile ou face.
+failure|n.|échec|Failure is not an option.|L'échec n'est pas permis.
+residential|adj.|résidentiel|A residential area.|Un quartier résidentiel.
+breed|n.|race (animal)|What breed is your dog?|De quelle race est ton chien ?
+width|n.|largeur|The width of the road.|La largeur de la route.
+universal|adj.|universel|A universal language.|Une langue universelle.
+ash|n.|cendre|Cigarette ash.|De la cendre de cigarette.
+fuss|n.|histoires, chichis|Don't make a fuss.|N'en fais pas toute une histoire.
+goose|n.|oie|A Canada goose.|Une bernache du Canada.
+enforce|v.|faire respecter|Enforce the law.|Faire respecter la loi.
+unstable|adj.|instable|An unstable ladder.|Une échelle instable.
+fatal|adj.|mortel|A fatal accident.|Un accident mortel.
+destiny|n.|destin|It was destiny.|C'était le destin.
+accuse|v.|accuser|He accused me of lying.|Il m'a accusé de mentir.
+superintendent|n.|surintendant, concierge|The building superintendent.|Le concierge de l'immeuble.
+uncertain|adj.|incertain|An uncertain future.|Un avenir incertain.
+operator|n.|opérateur, standardiste|A tour operator.|Un voyagiste.
+advanced|adj.|avancé|An advanced course.|Un cours avancé.
+commission|n.|commission|A sales commission.|Une commission sur les ventes.
+locally|adv.|localement|Locally grown.|Cultivé localement.
+supportive|adj.|qui soutient|Supportive parents.|Des parents qui soutiennent.
+earring|n.|boucle d'oreille|Silver earrings.|Des boucles d'oreilles en argent.
+junction|n.|carrefour, jonction|A busy junction.|Un carrefour achalandé.
+trim|v.|tailler|Trim your beard.|Taille ta barbe.
+receiver|n.|récepteur, combiné|Pick up the receiver.|Décroche le combiné.
+rear|adj.|arrière|The rear door.|La porte arrière.
+nationwide|adv.|à l'échelle nationale|Sold nationwide.|Vendu partout au pays.
+advise|v.|conseiller|I advise you to rest.|Je te conseille de te reposer.
+inability|n.|incapacité|An inability to focus.|Une incapacité à se concentrer.
+galaxy|n.|galaxie|A distant galaxy.|Une galaxie lointaine.
+laughter|n.|rire(s)|Laughter is the best medicine.|Le rire est le meilleur remède.
+endangered|adj.|menacé|An endangered species.|Une espèce menacée.
+murmur|v.|murmurer|She murmured something.|Elle a murmuré quelque chose.
+walkway|n.|allée, passerelle|A covered walkway.|Une passerelle couverte.
+coral|n.|corail|A coral reef.|Un récif de corail.
+inadequate|adj.|insuffisant|Inadequate funding.|Un financement insuffisant.
+calf|n.|veau, mollet|A newborn calf.|Un veau nouveau-né.
+rubbish|n.|déchets|Take out the rubbish.|Sors les déchets.
+gut|n.|intestin, instinct|Trust your gut.|Fie-toi à ton instinct.
+markedly|adv.|nettement|Markedly better.|Nettement meilleur.
+civilian|n.|civil|Civilians were hurt.|Des civils ont été blessés.
+representative|n.|représentant|A sales representative.|Un représentant commercial.
+painter|n.|peintre|A house painter.|Un peintre en bâtiment.
+pony|n.|poney|A pony ride.|Une promenade à dos de poney.
+sandal|n.|sandale|Summer sandals.|Des sandales d'été.
+generator|n.|génératrice|A backup generator.|Une génératrice de secours.
+herb|n.|fine herbe|Fresh herbs.|Des fines herbes fraîches.
+fracture|n.|fracture|A bone fracture.|Une fracture.
+lag|v.|traîner, être en retard|Lag behind.|Être à la traîne.
+crook|n.|escroc|He's a crook.|C'est un escroc.
+underline|v.|souligner|Underline the title.|Souligne le titre.
+disagreement|n.|désaccord|A minor disagreement.|Un léger désaccord.
+promising|adj.|prometteur|A promising start.|Un début prometteur.
+outrageous|adj.|scandaleux|Outrageous prices.|Des prix scandaleux.
+detailed|adj.|détaillé|A detailed report.|Un rapport détaillé.
+hereby|adv.|par la présente|I hereby resign.|Par la présente, je démissionne.
+leak|n.|fuite|There's a leak in the roof.|Il y a une fuite dans le toit.
+heartbeat|n.|battement de cœur|A fast heartbeat.|Un cœur qui bat vite.
+halfway|adv.|à mi-chemin|We're halfway there.|Nous sommes à mi-chemin.
+referee|n.|arbitre|The referee blew the whistle.|L'arbitre a sifflé.
+endorse|v.|appuyer, endosser|Endorse a candidate.|Appuyer un candidat.
+formula|n.|formule|A secret formula.|Une formule secrète.
+portray|v.|représenter, dépeindre|Portrayed as a hero.|Dépeint comme un héros.
+motivate|v.|motiver|Motivate your team.|Motive ton équipe.
+bait|n.|appât|Fishing bait.|De l'appât de pêche.
+vigorous|adj.|vigoureux|Vigorous exercise.|Un exercice vigoureux.
+horizontal|adj.|horizontal|A horizontal line.|Une ligne horizontale.
+toxic|adj.|toxique|Toxic waste.|Des déchets toxiques.
+warmly|adv.|chaleureusement|Warmly welcomed.|Accueilli chaleureusement.
+beam|n.|poutre, rayon|A beam of light.|Un rayon de lumière.
+gossip|n.|potins, commérages|Office gossip.|Les potins du bureau.
+canvas|n.|toile|Paint on canvas.|Peindre sur toile.
+enhance|v.|améliorer|Enhance the flavor.|Rehausse la saveur.
+fishing|n.|pêche|Let's go fishing.|Allons pêcher.
+reputable|adj.|de bonne réputation|A reputable company.|Une entreprise réputée.
+courageous|adj.|courageux|A courageous act.|Un acte courageux.
+dispatch|v.|envoyer, expédier|Dispatch the order.|Expédie la commande.
+jealousy|n.|jalousie|Out of jealousy.|Par jalousie.
+fin|n.|nageoire|A shark fin.|Un aileron de requin.
+instinct|n.|instinct|Follow your instinct.|Suis ton instinct.
+exclusive|adj.|exclusif|An exclusive interview.|Une entrevue exclusive.
+nursery|n.|garderie, pépinière|A plant nursery.|Une pépinière.
+ultimately|adv.|en fin de compte|Ultimately, it's your choice.|En fin de compte, c'est ton choix.
+franchise|n.|franchise|A fast-food franchise.|Une franchise de restauration rapide.
+nowadays|adv.|de nos jours|Nowadays, everyone has a phone.|De nos jours, tout le monde a un téléphone.
+frontier|n.|frontière|The last frontier.|La dernière frontière.
+counselor|n.|conseiller|A guidance counselor.|Un conseiller d'orientation.
+mortal|adj.|mortel|Mortal danger.|Un danger mortel.
+tablespoon|n.|cuillère à soupe|A tablespoon of sugar.|Une cuillère à soupe de sucre.
+voucher|n.|bon, coupon|A gift voucher.|Un chèque-cadeau.
+noticeable|adj.|perceptible|A noticeable change.|Un changement perceptible.
+reconsider|v.|reconsidérer|Please reconsider.|Reconsidère, s'il te plaît.
+retrieve|v.|récupérer|Retrieve the file.|Récupérer le fichier.
+compatible|adj.|compatible|Compatible devices.|Des appareils compatibles.
+innovative|adj.|novateur|An innovative idea.|Une idée novatrice.
+rugby|n.|rugby|A rugby match.|Un match de rugby.
+structural|adj.|structurel|Structural damage.|Des dommages structurels.
+marvelous|adj.|merveilleux|A marvelous idea.|Une idée merveilleuse.
+mascot|n.|mascotte|The team mascot.|La mascotte de l'équipe.
+effectively|adv.|efficacement|Work effectively.|Travailler efficacement.
+curse|n.|malédiction, juron|A family curse.|Une malédiction familiale.
+characteristic|n.|caractéristique|A key characteristic.|Une caractéristique clé.
+trophy|n.|trophée|Win the trophy.|Remporter le trophée.
+chess|n.|échecs|Do you play chess?|Joues-tu aux échecs ?
+preside|v.|présider|Preside over the meeting.|Présider la réunion.
+disgust|n.|dégoût|With disgust.|Avec dégoût.
+pants|n.|pantalon|A pair of pants.|Un pantalon.
+mock|v.|se moquer de|Don't mock him.|Ne te moque pas de lui.
+thorough|adj.|minutieux|A thorough check.|Une vérification minutieuse.
+athletic|adj.|athlétique, sportif|He's very athletic.|Il est très sportif.
+hairy|adj.|poilu|A hairy chest.|Un torse poilu.
+readily|adv.|volontiers, facilement|Readily available.|Facilement accessible.
+removal|n.|enlèvement|Snow removal.|Le déneigement.
+leaflet|n.|dépliant, tract|Hand out leaflets.|Distribuer des dépliants.
+undo|v.|défaire, annuler|Undo the last change.|Annule la dernière modification.
+growl|v.|grogner|The dog growled.|Le chien a grogné.
+centimeter|n.|centimètre|Ten centimeters long.|Dix centimètres de long.
+perspective|n.|perspective, point de vue|From my perspective.|De mon point de vue.
+secondhand|adj.|d'occasion|Secondhand books.|Des livres d'occasion.
+thermometer|n.|thermomètre|Check the thermometer.|Vérifie le thermomètre.
+sequence|n.|séquence, suite|In sequence.|Dans l'ordre.
+fully|adv.|entièrement|Fully booked.|Complet.
+irritating|adj.|irritant|An irritating noise.|Un bruit irritant.
+iceberg|n.|iceberg|The tip of the iceberg.|La pointe de l'iceberg.
+plague|n.|peste, fléau|Avoid it like the plague.|L'éviter comme la peste.
+mouthful|n.|bouchée|A mouthful of food.|Une bouchée de nourriture.
+shaky|adj.|tremblant, fragile|Shaky hands.|Des mains tremblantes.
+kindly|adv.|aimablement|Kindly reply.|Veuillez répondre.
+overhead|adv.|au-dessus|Planes flew overhead.|Des avions passaient au-dessus.
+instructor|n.|instructeur, moniteur|A driving instructor.|Un moniteur de conduite.
+elegance|n.|élégance|Simple elegance.|Une élégance simple.
+circumstance|n.|circonstance|Under the circumstances.|Vu les circonstances.
+maze|n.|labyrinthe|A corn maze.|Un labyrinthe de maïs.
+dazzling|adj.|éblouissant|A dazzling smile.|Un sourire éblouissant.
+gambling|n.|jeu (argent)|Gambling addiction.|La dépendance au jeu.
+indifferent|adj.|indifférent|He seemed indifferent.|Il semblait indifférent.
+toll|n.|péage, bilan|A toll road.|Une route à péage.
+snowfall|n.|chute de neige|Heavy snowfall.|De fortes chutes de neige.
+interpreter|n.|interprète|We need an interpreter.|Nous avons besoin d'un interprète.
+acre|n.|acre|Ten acres of land.|Dix acres de terrain.
+scenario|n.|scénario|The worst-case scenario.|Le pire scénario.
+scarce|adj.|rare|Water is scarce.|L'eau est rare.
+advertise|v.|annoncer, faire de la publicité|They advertise on TV.|Ils font de la publicité à la télé.
+customs|n.|douane|Go through customs.|Passer la douane.
+optimism|n.|optimisme|Cautious optimism.|Un optimisme prudent.
+liability|n.|responsabilité|Liability insurance.|L'assurance responsabilité.
+dryer|n.|sécheuse|Put it in the dryer.|Mets-le dans la sécheuse.
+easygoing|adj.|facile à vivre|He's very easygoing.|Il est très facile à vivre.
+dresser|n.|commode|A wooden dresser.|Une commode en bois.
+mercy|n.|pitié, miséricorde|Have mercy!|Pitié !
+viewpoint|n.|point de vue|From my viewpoint.|De mon point de vue.
+lawmaker|n.|législateur|Lawmakers passed the bill.|Les législateurs ont adopté le projet de loi.
+gauge|n.|jauge|A fuel gauge.|Une jauge d'essence.
+effective|adj.|efficace|An effective treatment.|Un traitement efficace.
+exaggeration|n.|exagération|That's an exaggeration.|C'est exagéré.
+grasp|v.|saisir|Grasp the concept.|Saisir le concept.
+experiment|n.|expérience (science)|A science experiment.|Une expérience scientifique.
+programming|n.|programmation|Learn programming.|Apprendre la programmation.
+mindful|adj.|attentif, conscient|Be mindful of others.|Sois attentif aux autres.
+stereotype|n.|stéréotype|A gender stereotype.|Un stéréotype de genre.
+outlet|n.|prise électrique, point de vente|Plug it into the outlet.|Branche-le dans la prise.
+sympathy|n.|compassion, condoléances|My deepest sympathy.|Mes sincères condoléances.
+lizard|n.|lézard|A small lizard.|Un petit lézard.
+tariff|n.|tarif douanier|Import tariffs.|Des tarifs douaniers.
+database|n.|base de données|A customer database.|Une base de données clients.
+sincerely|adv.|sincèrement|Yours sincerely.|Veuillez agréer mes salutations distinguées.
+illustrate|v.|illustrer|Illustrate a book.|Illustrer un livre.
+sergeant|n.|sergent|Sergeant Brown.|Le sergent Brown.
+movable|adj.|mobile, déplaçable|Movable walls.|Des murs mobiles.
+privilege|n.|privilège|It's a privilege.|C'est un privilège.
+interaction|n.|interaction|Social interaction.|L'interaction sociale.
+corruption|n.|corruption|Fight corruption.|Lutter contre la corruption.
+strand|n.|mèche, brin|A strand of hair.|Une mèche de cheveux.
+delegation|n.|délégation|A trade delegation.|Une délégation commerciale.
+scent|n.|odeur, parfum|A sweet scent.|Une douce odeur.
+tycoon|n.|magnat|A business tycoon.|Un magnat des affaires.
+lick|v.|lécher|The dog licked my hand.|Le chien m'a léché la main.
+depth|n.|profondeur|The depth of the lake.|La profondeur du lac.
+readiness|n.|disponibilité, préparation|In readiness.|Prêt.
+overwhelm|v.|submerger, accabler|I feel overwhelmed.|Je me sens dépassé.
+intact|adj.|intact|The vase is intact.|Le vase est intact.
+prominent|adj.|éminent, proéminent|A prominent lawyer.|Un avocat éminent.
+breakthrough|n.|percée|A medical breakthrough.|Une percée médicale.
+inhibit|v.|inhiber|Inhibit growth.|Freiner la croissance.
+intervene|v.|intervenir|The police intervened.|La police est intervenue.
+teaspoon|n.|cuillère à thé|A teaspoon of salt.|Une cuillère à thé de sel.
+distract|v.|distraire|Don't distract me.|Ne me distrais pas.
+crust|n.|croûte|Pizza crust.|La croûte de pizza.
+flaw|n.|défaut|A design flaw.|Un défaut de conception.
+dam|n.|barrage|A hydroelectric dam.|Un barrage hydroélectrique.
+bump|n.|bosse|A bump on the head.|Une bosse sur la tête.
+midst|n.|milieu|In the midst of.|Au milieu de.
+lap|n.|genoux, tour (de piste)|Sit on my lap.|Assieds-toi sur mes genoux.
+watchful|adj.|vigilant|A watchful eye.|Un œil vigilant.
+horizon|n.|horizon|On the horizon.|À l'horizon.
+preservation|n.|préservation|Food preservation.|La conservation des aliments.
+assemble|v.|assembler, se rassembler|Assemble the furniture.|Monte les meubles.
+magnitude|n.|ampleur, magnitude|An earthquake of magnitude 6.|Un séisme de magnitude 6.
+mentor|n.|mentor|My mentor helped me.|Mon mentor m'a aidé.
+offline|adv.|hors ligne|Work offline.|Travailler hors ligne.
+crumb|n.|miette|Bread crumbs.|Des miettes de pain.
+workload|n.|charge de travail|A heavy workload.|Une lourde charge de travail.
+abolish|v.|abolir|They abolished the tax.|Ils ont aboli la taxe.
+closet|n.|placard, garde-robe|Hang it in the closet.|Accroche-le dans la garde-robe.
+stall|n.|stand, kiosque|A market stall.|Un étal de marché.
+parish|n.|paroisse|The parish church.|L'église paroissiale.
+bandage|n.|pansement|Put on a bandage.|Mets un pansement.
+convict|v.|condamner (justice)|He was convicted of fraud.|Il a été reconnu coupable de fraude.
+persist|v.|persister|If symptoms persist...|Si les symptômes persistent...
+tons|n.|plein de|Tons of work.|Une tonne de travail.
+lining|n.|doublure|A coat lining.|La doublure d'un manteau.
+maintenance|n.|entretien|Car maintenance.|L'entretien de la voiture.
+donation|n.|don|A generous donation.|Un don généreux.
+solidarity|n.|solidarité|Show solidarity.|Faire preuve de solidarité.
+parameter|n.|paramètre|Set the parameters.|Fixe les paramètres.
+thoughtless|adj.|irréfléchi|A thoughtless remark.|Une remarque irréfléchie.
+streak|n.|série, traînée|A winning streak.|Une série de victoires.
+doubtful|adj.|douteux|It's doubtful.|C'est douteux.
+lorry|n.|camion (UK)|A delivery lorry.|Un camion de livraison.
+sour|adj.|aigre, acide|Sour candy.|Des bonbons surs.
+sacrifice|n.|sacrifice|Make sacrifices.|Faire des sacrifices.
+manufacturer|n.|fabricant|A car manufacturer.|Un constructeur automobile.
+arena|n.|aréna, arène|A hockey arena.|Un aréna de hockey.
+yolk|n.|jaune d'œuf|Egg yolk.|Le jaune d'œuf.
+initiative|n.|initiative|Take the initiative.|Prends l'initiative.
+advocate|n.|défenseur|An advocate for children.|Un défenseur des enfants.
+broke|adj.|fauché|I'm broke.|Je suis cassé.
+reasonably|adv.|raisonnablement|Reasonably priced.|À prix raisonnable.
+bonfire|n.|feu de joie|A bonfire on the beach.|Un feu sur la plage.
+ridge|n.|crête|A mountain ridge.|Une crête montagneuse.
+interior|n.|intérieur|Interior design.|Le design d'intérieur.
+whip|v.|fouetter|Whip the cream.|Fouette la crème.
+era|n.|ère, époque|A new era.|Une nouvelle ère.
+county|n.|comté|A rural county.|Un comté rural.
+unsure|adj.|incertain, pas sûr|I'm unsure.|Je ne suis pas sûr.
+indirect|adj.|indirect|An indirect answer.|Une réponse indirecte.
+landmark|n.|point de repère, monument|A famous landmark.|Un monument célèbre.
+imperial|adj.|impérial|Imperial units.|Les unités impériales.
+swan|n.|cygne|A white swan.|Un cygne blanc.
+heater|n.|chaufferette, radiateur|Turn on the heater.|Allume la chaufferette.
+bracelet|n.|bracelet|A gold bracelet.|Un bracelet en or.
+reflection|n.|reflet, réflexion|Her reflection in the mirror.|Son reflet dans le miroir.
+rental|n.|location|A car rental.|Une location de voiture.
+spouse|n.|conjoint|Your spouse's name.|Le nom de ton conjoint.
+irrelevant|adj.|sans rapport|That's irrelevant.|Ça n'a rien à voir.
+server|n.|serveur|The server is down.|Le serveur est en panne.
+imitate|v.|imiter|Kids imitate adults.|Les enfants imitent les adultes.
+drip|v.|goutter|The tap is dripping.|Le robinet goutte.
+dismiss|v.|rejeter, congédier|The case was dismissed.|L'affaire a été rejetée.
+payment|n.|paiement|Monthly payment.|Le paiement mensuel.
+cue|n.|signal, réplique|That's my cue.|C'est mon signal.
+inland|adv.|à l'intérieur des terres|Travel inland.|Voyager à l'intérieur des terres.
+diagnose|v.|diagnostiquer|He was diagnosed with flu.|On lui a diagnostiqué la grippe.
+imaginary|adj.|imaginaire|An imaginary friend.|Un ami imaginaire.
+treadmill|n.|tapis roulant|Run on the treadmill.|Courir sur le tapis roulant.
+siege|n.|siège (militaire)|The city was under siege.|La ville était assiégée.
+appetite|n.|appétit|I've lost my appetite.|J'ai perdu l'appétit.
+poisonous|adj.|toxique, venimeux|A poisonous snake.|Un serpent venimeux.
+restless|adj.|agité|A restless night.|Une nuit agitée.
+exceptional|adj.|exceptionnel|An exceptional student.|Un élève exceptionnel.
+lyrics|n.|paroles (chanson)|Song lyrics.|Les paroles d'une chanson.
+minimal|adj.|minime|Minimal risk.|Un risque minime.
+definite|adj.|définitif, certain|A definite answer.|Une réponse définitive.
+cathedral|n.|cathédrale|A gothic cathedral.|Une cathédrale gothique.
+conversion|n.|conversion|Currency conversion.|La conversion de devises.
+dragon|n.|dragon|A fire-breathing dragon.|Un dragon qui crache du feu.
+meadow|n.|pré|A green meadow.|Un pré verdoyant.
+housework|n.|ménage|I hate housework.|Je déteste faire le ménage.
+certificate|n.|certificat|A birth certificate.|Un acte de naissance.
+opt|v.|opter|Opt for the cheaper one.|Opte pour le moins cher.
+predictable|adj.|prévisible|A predictable ending.|Une fin prévisible.
+exception|n.|exception|With one exception.|À une exception près.
+prospect|n.|perspective|Job prospects.|Les perspectives d'emploi.
+moist|adj.|moelleux, humide|A moist cake.|Un gâteau moelleux.
+flourish|v.|prospérer|The business flourished.|L'entreprise a prospéré.
+overwhelming|adj.|écrasant|An overwhelming majority.|Une majorité écrasante.
+chef|n.|chef cuisinier|A famous chef.|Un chef célèbre.
+inventor|n.|inventeur|A famous inventor.|Un inventeur célèbre.
+relaxation|n.|détente|Rest and relaxation.|Repos et détente.
+affection|n.|affection|She shows affection.|Elle montre de l'affection.
+brutal|adj.|brutal|A brutal winter.|Un hiver rigoureux.
+pickle|n.|cornichon|A dill pickle.|Un cornichon à l'aneth.
+beloved|adj.|bien-aimé|My beloved wife.|Ma femme bien-aimée.
+remark|n.|remarque|A rude remark.|Une remarque impolie.
+dominant|adj.|dominant|The dominant player.|Le joueur dominant.
+quest|n.|quête|A quest for truth.|Une quête de vérité.
+possession|n.|possession|Personal possessions.|Les effets personnels.
+offensive|adj.|offensant|An offensive remark.|Une remarque offensante.
+singular|n.|singulier|In the singular.|Au singulier.
+observation|n.|observation|Keen observation.|Un sens aigu de l'observation.
+incidence|n.|fréquence, incidence|The incidence of flu.|L'incidence de la grippe.
+interpret|v.|interpréter|How do you interpret this?|Comment interprètes-tu ceci ?
+liner|n.|paquebot, doublure|An ocean liner.|Un paquebot.
+nostalgia|n.|nostalgie|A wave of nostalgia.|Une vague de nostalgie.
+supplement|n.|supplément|Vitamin supplements.|Des suppléments vitaminiques.
+intensive|adj.|intensif|Intensive care.|Les soins intensifs.
+citizenship|n.|citoyenneté|Canadian citizenship.|La citoyenneté canadienne.
+microscope|n.|microscope|Under the microscope.|Au microscope.
+contend|v.|soutenir, lutter|Contend with problems.|Faire face à des problèmes.
+snowstorm|n.|tempête de neige|A big snowstorm.|Une grosse tempête de neige.
+overcoat|n.|pardessus|A wool overcoat.|Un pardessus en laine.
+peel|v.|éplucher|Peel the potatoes.|Épluche les pommes de terre.
+snowman|n.|bonhomme de neige|Build a snowman.|Faire un bonhomme de neige.
+metropolitan|adj.|métropolitain|The metropolitan area.|La région métropolitaine.
+crane|n.|grue|A construction crane.|Une grue de chantier.
+consent|n.|consentement|Without consent.|Sans consentement.
+teapot|n.|théière|A china teapot.|Une théière en porcelaine.
+thesis|n.|thèse|A doctoral thesis.|Une thèse de doctorat.
+grin|n.|large sourire|A big grin.|Un grand sourire.
+spy|n.|espion|A secret spy.|Un espion secret.
+sprain|v.|se fouler|I sprained my ankle.|Je me suis foulé la cheville.
+clothing|n.|vêtements|Warm clothing.|Des vêtements chauds.
+hose|n.|tuyau d'arrosage|A garden hose.|Un tuyau d'arrosage.
+restoration|n.|restauration|Building restoration.|La restauration d'un bâtiment.
+prevail|v.|prévaloir, l'emporter|Justice will prevail.|La justice l'emportera.
+thankfully|adv.|heureusement|Thankfully, no one was hurt.|Heureusement, personne n'a été blessé.
+redeem|v.|racheter, échanger|Redeem your points.|Échange tes points.
+groan|v.|gémir|He groaned in pain.|Il a gémi de douleur.
+indulge|v.|se faire plaisir|Indulge yourself.|Fais-toi plaisir.
+aid|n.|aide|First aid.|Les premiers soins.
+overweight|adj.|en surpoids|Slightly overweight.|Légèrement en surpoids.
+celebrity|n.|célébrité|A Hollywood celebrity.|Une vedette d'Hollywood.
+tension|n.|tension|Rising tension.|Une tension croissante.
+logo|n.|logo|The company logo.|Le logo de l'entreprise.
+youthful|adj.|jeune, juvénile|A youthful look.|Une allure jeune.
+dealer|n.|concessionnaire, revendeur|A car dealer.|Un concessionnaire automobile.
+marble|n.|marbre, bille|A marble floor.|Un plancher de marbre.
+interact|v.|interagir|Interact with others.|Interagir avec les autres.
+random|adj.|aléatoire, au hasard|A random choice.|Un choix au hasard.
+pronunciation|n.|prononciation|Your pronunciation is good.|Ta prononciation est bonne.
+raincoat|n.|imperméable|Wear a raincoat.|Mets un imperméable.
+crude|adj.|brut, grossier|Crude oil.|Du pétrole brut.
+clip|n.|extrait, pince|A video clip.|Un extrait vidéo.
+sorrow|n.|chagrin|Deep sorrow.|Un profond chagrin.
+magnificent|adj.|magnifique|A magnificent view.|Une vue magnifique.
+cognitive|adj.|cognitif|Cognitive skills.|Les capacités cognitives.
+eliminate|v.|éliminer|Eliminate sugar.|Élimine le sucre.
+creativity|n.|créativité|Encourage creativity.|Encourager la créativité.
+cocktail|n.|cocktail|A cocktail party.|Un cocktail dînatoire.
+aroma|n.|arôme|The aroma of coffee.|L'arôme du café.
+corporate|adj.|d'entreprise|Corporate culture.|La culture d'entreprise.
+preparation|n.|préparation|Exam preparation.|La préparation aux examens.
+reunite|v.|réunir|Reunited with family.|Réuni avec sa famille.
+warfare|n.|guerre|Modern warfare.|La guerre moderne.
+spectacular|adj.|spectaculaire|A spectacular view.|Une vue spectaculaire.
+attorney|n.|avocat (US)|My attorney will call you.|Mon avocat va t'appeler.
+largest|adj.|le plus grand|The largest city.|La plus grande ville.
+consistently|adv.|constamment|She works consistently.|Elle travaille de façon constante.
+occasionally|adv.|de temps en temps|I occasionally drink wine.|Je bois du vin de temps en temps.
+gladly|adv.|volontiers|I'll gladly help.|Je vais aider avec plaisir.
+lowly|adj.|humble|A lowly job.|Un emploi modeste.
+mower|n.|tondeuse|A lawn mower.|Une tondeuse à gazon.
+lunar|adj.|lunaire|A lunar eclipse.|Une éclipse lunaire.
+fertile|adj.|fertile|Fertile soil.|Un sol fertile.
+bedtime|n.|heure du coucher|It's bedtime.|C'est l'heure d'aller au lit.
+sceptical|adj.|sceptique|I'm sceptical.|Je suis sceptique.
+downhill|adv.|en descente|Ski downhill.|Skier en descente.
+jog|v.|faire du jogging|I jog every morning.|Je fais du jogging chaque matin.
+misleading|adj.|trompeur|Misleading information.|Des informations trompeuses.
+core|n.|cœur, noyau|The core of the problem.|Le cœur du problème.
+injure|v.|blesser|He injured his knee.|Il s'est blessé au genou.
+crooked|adj.|tordu, de travers|A crooked smile.|Un sourire en coin.
+greedy|adj.|avide, gourmand|Don't be greedy.|Ne sois pas gourmand.
+midway|adv.|à mi-chemin|Midway through the film.|Au milieu du film.
+prohibit|v.|interdire|Smoking is prohibited.|Il est interdit de fumer.
+empire|n.|empire|The British Empire.|L'Empire britannique.
+vintage|adj.|d'époque, vintage|A vintage car.|Une voiture d'époque.
+arise|v.|survenir|Problems may arise.|Des problèmes peuvent survenir.
+inconvenient|adj.|incommode|An inconvenient time.|Un moment inopportun.
+nerd|n.|nerd, intello|A computer nerd.|Un mordu d'informatique.
+tune|n.|air, mélodie|A catchy tune.|Un air entraînant.
+uncertainty|n.|incertitude|Economic uncertainty.|L'incertitude économique.
+coalition|n.|coalition|A coalition government.|Un gouvernement de coalition.
+numb|adj.|engourdi|My fingers are numb.|Mes doigts sont engourdis.
+sustainable|adj.|durable|Sustainable development.|Le développement durable.
+detention|n.|détention, retenue|After-school detention.|Une retenue après l'école.
+uncover|v.|découvrir, révéler|Uncover the truth.|Découvrir la vérité.
+criterion|n.|critère|One key criterion.|Un critère clé.
+daytime|n.|journée|In the daytime.|Pendant la journée.
+stereo|n.|chaîne stéréo|Turn on the stereo.|Allume la chaîne stéréo.
+willpower|n.|volonté|Strong willpower.|Une forte volonté.
+enormously|adv.|énormément|Enormously helpful.|Énormément utile.
+assessment|n.|évaluation|A risk assessment.|Une évaluation des risques.
+rhyme|n.|rime|A nursery rhyme.|Une comptine.
+refine|v.|raffiner, peaufiner|Refine your skills.|Peaufine tes compétences.
+shareholder|n.|actionnaire|Shareholders' meeting.|L'assemblée des actionnaires.
+overnight|adv.|pendant la nuit|Stay overnight.|Rester pour la nuit.
+pit|n.|fosse, noyau|A cherry pit.|Un noyau de cerise.
+variety|n.|variété|A wide variety.|Une grande variété.
+intermediate|adj.|intermédiaire|An intermediate level.|Un niveau intermédiaire.
+enjoyable|adj.|agréable|An enjoyable trip.|Un voyage agréable.
+momentum|n.|élan|Gain momentum.|Prendre de l'élan.
+intervention|n.|intervention|Medical intervention.|Une intervention médicale.
+resent|v.|en vouloir à|I resent that.|Je ne l'accepte pas.
+prompt|adj.|rapide, ponctuel|A prompt reply.|Une réponse rapide.
+nomination|n.|nomination|An Oscar nomination.|Une nomination aux Oscars.
+abstract|adj.|abstrait|An abstract painting.|Un tableau abstrait.
+Fahrenheit|n.|Fahrenheit|Seventy degrees Fahrenheit.|Soixante-dix degrés Fahrenheit.
+merger|n.|fusion|A corporate merger.|Une fusion d'entreprises.
+oral|adj.|oral|An oral exam.|Un examen oral.
+seize|v.|saisir|Seize the opportunity.|Saisir l'occasion.
+ribbon|n.|ruban|A red ribbon.|Un ruban rouge.
+boiling|adj.|bouillant|Boiling water.|De l'eau bouillante.
+principal|n.|directeur d'école|The school principal.|La directrice de l'école.
+temptation|n.|tentation|Resist temptation.|Résister à la tentation.
+preview|n.|avant-première, aperçu|A sneak preview.|Une avant-première.
+parliamentary|adj.|parlementaire|A parliamentary debate.|Un débat parlementaire.
+casserole|n.|ragoût au four|A chicken casserole.|Un ragoût de poulet.
+takeoff|n.|décollage|Prepare for takeoff.|Préparez-vous au décollage.
+cyclist|n.|cycliste|A careful cyclist.|Un cycliste prudent.
+betray|v.|trahir|He betrayed his friend.|Il a trahi son ami.
+vary|v.|varier|Prices vary.|Les prix varient.
+barn|n.|grange|A red barn.|Une grange rouge.
+burden|n.|fardeau|A heavy burden.|Un lourd fardeau.
+preference|n.|préférence|Do you have a preference?|As-tu une préférence ?
+backward|adv.|en arrière|Take a step backward.|Fais un pas en arrière.
+vendor|n.|vendeur, marchand|A street vendor.|Un vendeur ambulant.
+elsewhere|adv.|ailleurs|Look elsewhere.|Cherche ailleurs.
+airline|n.|compagnie aérienne|Which airline?|Quelle compagnie aérienne ?
+dye|n.|teinture|Hair dye.|De la teinture à cheveux.
+decay|n.|carie, déclin|Tooth decay.|La carie dentaire.
+inspiration|n.|inspiration|A source of inspiration.|Une source d'inspiration.
+further|adv.|plus loin, davantage|Any further questions?|D'autres questions ?
+undress|v.|se déshabiller|Undress the baby.|Déshabille le bébé.
+aluminum|n.|aluminium|Aluminum foil.|Du papier d'aluminium.
+closure|n.|fermeture|Road closure.|Fermeture de route.
+kilogram|n.|kilogramme|Two kilograms.|Deux kilogrammes.
+confront|v.|affronter|Confront the problem.|Affronte le problème.
+shred|v.|déchiqueter|Shred the documents.|Déchiqueter les documents.
+delicate|adj.|délicat|A delicate situation.|Une situation délicate.
+acquire|v.|acquérir|The company acquired a rival.|L'entreprise a acquis un concurrent.
+isolation|n.|isolement|Social isolation.|L'isolement social.
+cooking|n.|cuisine (activité)|I love cooking.|J'adore cuisiner.
+developer|n.|développeur, promoteur|A software developer.|Un développeur de logiciels.
+eclipse|n.|éclipse|A solar eclipse.|Une éclipse solaire.
+violation|n.|violation, infraction|A traffic violation.|Une infraction au code de la route.
+inclined|adj.|enclin|I'm inclined to agree.|J'ai tendance à être d'accord.
+petition|n.|pétition|Sign the petition.|Signe la pétition.
+bush|n.|buisson|Hide behind the bush.|Cache-toi derrière le buisson.
+shoplifting|n.|vol à l'étalage|Shoplifting is a crime.|Le vol à l'étalage est un crime.
+immense|adj.|immense|An immense forest.|Une immense forêt.
+upcoming|adj.|à venir|Upcoming events.|Les événements à venir.
+perception|n.|perception|Public perception.|La perception du public.
+technical|adj.|technique|Technical support.|Le soutien technique.
+correspondent|n.|correspondant|A foreign correspondent.|Un correspondant à l'étranger.
+widespread|adj.|répandu|A widespread problem.|Un problème répandu.
+accomplish|v.|accomplir|We accomplished a lot.|Nous avons accompli beaucoup.
+mince|v.|hacher|Mince the garlic.|Hache l'ail.
+minimize|v.|minimiser, réduire|Minimize the window.|Réduis la fenêtre.
+misunderstand|v.|mal comprendre|Don't misunderstand me.|Ne te méprends pas.
+segment|n.|segment, tranche|A news segment.|Un reportage.
+index|n.|index, indice|The price index.|L'indice des prix.
+existing|adj.|existant|Existing customers.|Les clients existants.
+caption|n.|légende (image)|Read the caption.|Lis la légende.
+notify|v.|aviser, informer|Notify the police.|Avise la police.
+sensation|n.|sensation|A burning sensation.|Une sensation de brûlure.
+mechanical|adj.|mécanique|A mechanical problem.|Un problème mécanique.
+lounge|n.|salon|The airport lounge.|Le salon de l'aéroport.
+mysterious|adj.|mystérieux|A mysterious stranger.|Un mystérieux inconnu.
+loft|n.|loft, grenier|A loft apartment.|Un appartement de style loft.
+academy|n.|académie|A police academy.|Une école de police.
+weigh|v.|peser|How much do you weigh?|Combien pèses-tu ?
+joint|adj.|commun, conjoint|A joint account.|Un compte conjoint.
+noodle|n.|nouille|Chicken noodle soup.|De la soupe poulet et nouilles.
+rabbi|n.|rabbin|The rabbi spoke.|Le rabbin a parlé.
+ranger|n.|garde forestier|A park ranger.|Un garde du parc.
+fellow|n.|camarade, type|A fellow student.|Un camarade de classe.
+catastrophe|n.|catastrophe|A natural catastrophe.|Une catastrophe naturelle.
+imagination|n.|imagination|Use your imagination.|Utilise ton imagination.
+triumph|n.|triomphe|A great triumph.|Un grand triomphe.
+journalism|n.|journalisme|She studied journalism.|Elle a étudié le journalisme.
+significantly|adv.|considérablement|Significantly better.|Nettement meilleur.
+graceful|adj.|gracieux|A graceful dancer.|Une danseuse gracieuse.
+unanimous|adj.|unanime|A unanimous vote.|Un vote unanime.
+parcel|n.|colis|A parcel for you.|Un colis pour toi.
+liberty|n.|liberté|The Statue of Liberty.|La statue de la Liberté.
+assistance|n.|aide, assistance|Do you need assistance?|Avez-vous besoin d'aide ?
+revision|n.|révision|A final revision.|Une révision finale.
+senator|n.|sénateur|A US senator.|Un sénateur américain.
+boarding|n.|embarquement|Boarding pass.|Carte d'embarquement.
+dash|v.|se précipiter|I dashed to the bus.|Je me suis précipité vers l'autobus.
+competent|adj.|compétent|A competent worker.|Un travailleur compétent.
+scrape|v.|gratter|Scrape the ice off.|Gratte la glace.
+accent|n.|accent|She has a British accent.|Elle a un accent britannique.
+echo|n.|écho|An echo in the cave.|Un écho dans la grotte.
+booklet|n.|livret, brochure|An information booklet.|Une brochure d'information.
+plead|v.|plaider, supplier|Plead guilty.|Plaider coupable.
+visual|adj.|visuel|Visual arts.|Les arts visuels.
+architecture|n.|architecture|Modern architecture.|L'architecture moderne.
+teen|n.|ado|A teen movie.|Un film pour ados.
+renowned|adj.|renommé|A renowned chef.|Un chef renommé.
+linen|n.|lin, linge|Bed linen.|Le linge de lit.
+violate|v.|violer, enfreindre|Violate the rules.|Enfreindre les règles.
+substantial|adj.|considérable|A substantial amount.|Un montant considérable.
+justify|v.|justifier|Justify your answer.|Justifie ta réponse.
+notable|adj.|notable|A notable exception.|Une exception notable.
+uprising|n.|soulèvement|A popular uprising.|Un soulèvement populaire.
+hazard|n.|danger, risque|A fire hazard.|Un risque d'incendie.
+heir|n.|héritier|The heir to the throne.|L'héritier du trône.
+caution|n.|prudence|Use caution.|Sois prudent.
+curve|n.|courbe, virage|A sharp curve.|Un virage serré.
+sponge|n.|éponge|A kitchen sponge.|Une éponge de cuisine.
+dose|n.|dose|A small dose.|Une petite dose.
+storage|n.|entreposage, stockage|Storage space.|De l'espace de rangement.
+undertake|v.|entreprendre|Undertake a project.|Entreprendre un projet.
+association|n.|association|A sports association.|Une association sportive.
+bacteria|n.|bactéries|Wash off the bacteria.|Lave les bactéries.
+bridal|adj.|nuptial|A bridal shower.|Un shower de mariée.
+impose|v.|imposer|Impose a fine.|Imposer une amende.
+compulsory|adj.|obligatoire|School is compulsory.|L'école est obligatoire.
+curriculum|n.|programme scolaire|The school curriculum.|Le programme scolaire.
+worthwhile|adj.|qui en vaut la peine|A worthwhile cause.|Une cause qui en vaut la peine.
+traitor|n.|traître|He's a traitor.|C'est un traître.
+hallway|n.|couloir, corridor|Wait in the hallway.|Attends dans le couloir.
+steep|adj.|raide, abrupt|A steep hill.|Une côte raide.
+thrive|v.|prospérer|Plants thrive here.|Les plantes poussent bien ici.
+risky|adj.|risqué|It's too risky.|C'est trop risqué.
+conceal|v.|dissimuler|He concealed the truth.|Il a dissimulé la vérité.
+utilize|v.|utiliser|Utilize resources.|Utiliser les ressources.
+assault|n.|agression|An assault on a woman.|L'agression d'une femme.
+descendant|n.|descendant|A descendant of the king.|Un descendant du roi.
+rim|n.|bord, jante|The rim of the glass.|Le bord du verre.
+downward|adj.|vers le bas|A downward trend.|Une tendance à la baisse.
+commute|v.|faire la navette|I commute by train.|Je fais la navette en train.
+convention|n.|congrès, convention|A comic convention.|Un salon de la BD.
+mandatory|adj.|obligatoire|Mandatory training.|Une formation obligatoire.
+rotten|adj.|pourri|A rotten apple.|Une pomme pourrie.
+tournament|n.|tournoi|A tennis tournament.|Un tournoi de tennis.
+astronaut|n.|astronaute|She wants to be an astronaut.|Elle veut devenir astronaute.
+mill|n.|moulin, usine|An old mill.|Un vieux moulin.
+envious|adj.|envieux|Don't be envious.|Ne sois pas envieux.
+dedicate|v.|dédier, consacrer|I dedicate this song to you.|Je te dédie cette chanson.
+homemade|adj.|fait maison|Homemade bread.|Du pain maison.
+naked|adj.|nu|The naked eye.|L'œil nu.
+portfolio|n.|portefeuille, portfolio|An investment portfolio.|Un portefeuille de placements.
+align|v.|aligner|Align the text.|Aligne le texte.
+unification|n.|unification|German unification.|La réunification allemande.
+limitation|n.|limite|Know your limitations.|Connais tes limites.
+troop|n.|troupe|Troops arrived.|Les troupes sont arrivées.
+partial|adj.|partiel|A partial refund.|Un remboursement partiel.
+helicopter|n.|hélicoptère|A rescue helicopter.|Un hélicoptère de secours.
+fanatic|n.|fanatique|A sports fanatic.|Un fanatique de sport.
+minority|n.|minorité|A visible minority.|Une minorité visible.
+impatience|n.|impatience|With impatience.|Avec impatience.
+wallpaper|n.|papier peint, fond d'écran|Change the wallpaper.|Change le fond d'écran.
+illustration|n.|illustration|A beautiful illustration.|Une belle illustration.
+renew|v.|renouveler|Renew your passport.|Renouvelle ton passeport.
+rookie|n.|recrue|Rookie of the year.|La recrue de l'année.
+fumes|n.|émanations|Toxic fumes.|Des émanations toxiques.
+abundant|adj.|abondant|Abundant rain.|Des pluies abondantes.
+notably|adv.|notamment|Notably in Quebec.|Notamment au Québec.
+reluctant|adj.|réticent|Reluctant to help.|Réticent à aider.
+knot|n.|nœud|Tie a knot.|Fais un nœud.
+pretty much|adv.|à peu près|Pretty much done.|Presque fini.
+undermine|v.|saper, miner|Undermine confidence.|Miner la confiance.
+pact|n.|pacte|A peace pact.|Un pacte de paix.
+commander|n.|commandant|The commander gave orders.|Le commandant a donné des ordres.
+marketplace|n.|marché|The global marketplace.|Le marché mondial.
+sunburn|n.|coup de soleil|A bad sunburn.|Un gros coup de soleil.
+equality|n.|égalité|Gender equality.|L'égalité des sexes.
+servant|n.|domestique, serviteur|A public servant.|Un fonctionnaire.
+subconscious|adj.|subconscient|A subconscious fear.|Une peur inconsciente.
+anonymous|adj.|anonyme|An anonymous call.|Un appel anonyme.
+obedient|adj.|obéissant|An obedient dog.|Un chien obéissant.
+oppose|v.|s'opposer à|They oppose the plan.|Ils s'opposent au plan.
+complement|v.|compléter|Wine complements the meal.|Le vin accompagne bien le repas.
+absorb|v.|absorber|Sponges absorb water.|Les éponges absorbent l'eau.
+reinforce|v.|renforcer|Reinforce the wall.|Renforcer le mur.
+adoption|n.|adoption|Pet adoption.|L'adoption d'animaux.
+classification|n.|classification|A classification system.|Un système de classification.
+widow|n.|veuve|A young widow.|Une jeune veuve.
+passive|adj.|passif|Passive smoking.|Le tabagisme passif.
+comic|n.|bande dessinée|A comic book.|Une bande dessinée.
+sneakers|n.|espadrilles|New sneakers.|De nouvelles espadrilles.
+consensus|n.|consensus|We reached a consensus.|Nous sommes arrivés à un consensus.
+reduction|n.|réduction|A price reduction.|Une réduction de prix.
+controversy|n.|controverse|A big controversy.|Une grande controverse.
+suicide|n.|suicide|Suicide prevention.|La prévention du suicide.
+traveling|n.|voyages|I love traveling.|J'adore voyager.
+sympathetic|adj.|compatissant|A sympathetic ear.|Une oreille attentive.
+availability|n.|disponibilité|Check availability.|Vérifie la disponibilité.
+isolate|v.|isoler|Isolate the patient.|Isoler le patient.
+complicated|adj.|compliqué|It's complicated.|C'est compliqué.
+partnership|n.|partenariat|A business partnership.|Un partenariat d'affaires.
+nursing|n.|soins infirmiers|Nursing school.|L'école de sciences infirmières.
+migrant|n.|migrant|Migrant workers.|Les travailleurs migrants.
+thrill|n.|frisson, émotion|The thrill of speed.|Le frisson de la vitesse.
+bishop|n.|évêque|The bishop visited.|L'évêque est venu.
+consultant|n.|consultant, conseiller|A business consultant.|Un conseiller en affaires.
+independence|n.|indépendance|Independence Day.|Le jour de l'Indépendance.
+premiere|n.|première (film)|The film's premiere.|La première du film.
+regulate|v.|réglementer|Regulate the market.|Réglementer le marché.
+legitimate|adj.|légitime|A legitimate concern.|Une inquiétude légitime.
+inspect|v.|inspecter|Inspect the car.|Inspecte la voiture.
+reporter|n.|journaliste|A TV reporter.|Un journaliste télé.
+tiresome|adj.|fatigant, pénible|A tiresome trip.|Un voyage fatigant.
+idle|adj.|inactif, au ralenti|Don't leave the engine idle.|Ne laisse pas tourner le moteur au ralenti.
+shortcut|n.|raccourci|Take a shortcut.|Prends un raccourci.
+comprise|v.|comprendre, se composer de|The team comprises five people.|L'équipe se compose de cinq personnes.
+unclear|adj.|pas clair|The rules are unclear.|Les règles ne sont pas claires.
+measurement|n.|mesure|Take measurements.|Prends les mesures.
+attic|n.|grenier|Boxes in the attic.|Des boîtes au grenier.
+altogether|adv.|entièrement, en tout|That's ten dollars altogether.|Ça fait dix dollars en tout.
+chop|v.|hacher, couper|Chop the onions.|Hache les oignons.
+weave|v.|tisser|Weave a basket.|Tisser un panier.
+hail|n.|grêle|Hail damaged the car.|La grêle a endommagé la voiture.
+waterfall|n.|chute d'eau|Montmorency Falls is a big waterfall.|La chute Montmorency est une grande chute.
+courtesy|n.|courtoisie|Common courtesy.|La politesse élémentaire.
+objection|n.|objection|Objection, Your Honor!|Objection, Votre Honneur !
+ranch|n.|ranch|A cattle ranch.|Un ranch de bétail.
+percentage|n.|pourcentage|A high percentage.|Un pourcentage élevé.
+inevitable|adj.|inévitable|It's inevitable.|C'est inévitable.
+compound|n.|composé, enceinte|A chemical compound.|Un composé chimique.
+blink|v.|cligner des yeux|Don't blink.|Ne cligne pas des yeux.
+motorist|n.|automobiliste|Motorists beware.|Automobilistes, attention.
+terrific|adj.|formidable|You look terrific!|Tu as l'air en pleine forme !
+suck|v.|sucer, aspirer|Suck on a candy.|Sucer un bonbon.
+announcement|n.|annonce|An important announcement.|Une annonce importante.
+introduction|n.|introduction, présentation|A brief introduction.|Une brève introduction.
+compose|v.|composer|He composed a song.|Il a composé une chanson.
+quarterback|n.|quart-arrière|The team's quarterback.|Le quart-arrière de l'équipe.
+frustration|n.|frustration|Out of frustration.|Par frustration.
+depressed|adj.|déprimé|I feel depressed.|Je me sens déprimé.
+fossil|n.|fossile|Dinosaur fossils.|Des fossiles de dinosaures.
+cabinet|n.|armoire, cabinet|A kitchen cabinet.|Une armoire de cuisine.
+instant|adj.|instantané|Instant coffee.|Du café instantané.
+resilient|adj.|résilient|Kids are resilient.|Les enfants sont résilients.
+compassion|n.|compassion|Show compassion.|Fais preuve de compassion.
+variation|n.|variation|A slight variation.|Une légère variation.
+mustard|n.|moutarde|Hot dog with mustard.|Un hot-dog avec de la moutarde.
+zebra|n.|zèbre|A zebra crossing.|Un passage pour piétons.
+rectangle|n.|rectangle|Draw a rectangle.|Dessine un rectangle.
+summon|v.|convoquer|Summoned to court.|Convoqué au tribunal.
+reverse|v.|reculer, inverser|Reverse the car.|Recule la voiture.
+elaborate|adj.|élaboré|An elaborate plan.|Un plan élaboré.
+foster|v.|favoriser, accueillir|Foster a child.|Accueillir un enfant en famille d'accueil.
+wetland|n.|milieu humide|Protect wetlands.|Protéger les milieux humides.
+sculptor|n.|sculpteur|A famous sculptor.|Un sculpteur célèbre.
+royal|adj.|royal|The royal family.|La famille royale.
+explosion|n.|explosion|A gas explosion.|Une explosion de gaz.
+hospitality|n.|hospitalité|Thanks for your hospitality.|Merci pour ton hospitalité.
+exclusively|adv.|exclusivement|Exclusively online.|Exclusivement en ligne.
+fortunate|adj.|chanceux|We're fortunate.|Nous sommes chanceux.
+virtually|adv.|pratiquement|Virtually impossible.|Pratiquement impossible.
+erase|v.|effacer|Erase the board.|Efface le tableau.
+painkiller|n.|analgésique|Take a painkiller.|Prends un analgésique.
+grace|n.|grâce|With grace.|Avec grâce.
+pop|n.|musique pop|Pop music.|La musique pop.
+disgusting|adj.|dégoûtant|That's disgusting!|C'est dégoûtant !
+screw|n.|vis|Tighten the screw.|Serre la vis.
+conspiracy|n.|complot|A conspiracy theory.|Une théorie du complot.
+harassment|n.|harcèlement|Sexual harassment.|Le harcèlement sexuel.
+attachment|n.|pièce jointe, attachement|Open the attachment.|Ouvre la pièce jointe.
+evident|adj.|évident|It's evident.|C'est évident.
+garment|n.|vêtement|A cotton garment.|Un vêtement en coton.
+credible|adj.|crédible|A credible witness.|Un témoin crédible.
+tumor|n.|tumeur|A brain tumor.|Une tumeur au cerveau.
+gadget|n.|gadget|A kitchen gadget.|Un gadget de cuisine.
+invade|v.|envahir|Ants invaded the kitchen.|Des fourmis ont envahi la cuisine.
+contractor|n.|entrepreneur|A building contractor.|Un entrepreneur en construction.
+sermon|n.|sermon|A long sermon.|Un long sermon.
+survival|n.|survie|A survival kit.|Une trousse de survie.
+resort|n.|station, centre de villégiature|A ski resort.|Une station de ski.
+inquiry|n.|demande de renseignements|Thank you for your inquiry.|Merci pour votre demande.
+evaluation|n.|évaluation|A performance evaluation.|Une évaluation du rendement.
+margin|n.|marge|A narrow margin.|Une faible marge.
+necessarily|adv.|nécessairement|Not necessarily.|Pas nécessairement.
+bind|v.|lier, relier|Bind the pages.|Relie les pages.
+chord|n.|accord (musique)|A guitar chord.|Un accord de guitare.
+precision|n.|précision|With precision.|Avec précision.
+tutorial|n.|tutoriel|A video tutorial.|Un tutoriel vidéo.
+rusty|adj.|rouillé|My English is rusty.|Mon anglais est rouillé.
+hormone|n.|hormone|Growth hormone.|L'hormone de croissance.
+generally|adv.|généralement|Generally speaking.|De manière générale.
+induce|v.|provoquer|Induce sleep.|Provoquer le sommeil.
+presume|v.|présumer|I presume you're right.|Je présume que tu as raison.
+actress|n.|actrice|She's a talented actress.|C'est une actrice talentueuse.
+radar|n.|radar|On the radar.|Dans le collimateur.
+description|n.|description|A job description.|Une description de poste.
+splendid|adj.|splendide|A splendid idea.|Une idée splendide.
+predator|n.|prédateur|A natural predator.|Un prédateur naturel.
+thereafter|adv.|par la suite|Shortly thereafter.|Peu après.
+explosive|adj.|explosif|An explosive situation.|Une situation explosive.
+nominate|v.|nommer, proposer|She was nominated for an award.|Elle a été mise en nomination pour un prix.
+guardian|n.|tuteur, gardien|Legal guardian.|Tuteur légal.
+solar|adj.|solaire|Solar energy.|L'énergie solaire.
+facility|n.|installation, établissement|Sports facilities.|Des installations sportives.
+descend|v.|descendre|The plane began to descend.|L'avion a commencé sa descente.
+pickup|n.|camionnette, cueillette|A pickup truck.|Un pick-up.
+copyright|n.|droit d'auteur|Copyright protected.|Protégé par le droit d'auteur.
+superb|adj.|superbe|A superb meal.|Un repas superbe.
+diplomatic|adj.|diplomatique|Be diplomatic.|Sois diplomate.
+booth|n.|cabine, kiosque|A phone booth.|Une cabine téléphonique.
+quietness|n.|tranquillité|The quietness of the night.|La tranquillité de la nuit.
+obligation|n.|obligation|No obligation.|Sans obligation.
+renewable|adj.|renouvelable|Renewable energy.|Les énergies renouvelables.
+lifetime|n.|vie, durée de vie|Once in a lifetime.|Une fois dans une vie.
+militia|n.|milice|A local militia.|Une milice locale.
+spine|n.|colonne vertébrale|A spine injury.|Une blessure à la colonne.
+hysterical|adj.|hystérique, hilarant|She got hysterical.|Elle est devenue hystérique.
+horrified|adj.|horrifié|I was horrified.|J'étais horrifié.
+resolution|n.|résolution|New Year's resolution.|Une résolution du Nouvel An.
+spiritual|adj.|spirituel|A spiritual journey.|Un cheminement spirituel.
+bathe|v.|se baigner, baigner|Bathe the baby.|Donne le bain au bébé.
+distress|n.|détresse|A ship in distress.|Un navire en détresse.
+regional|adj.|régional|A regional office.|Un bureau régional.
+sunflower|n.|tournesol|Sunflower seeds.|Des graines de tournesol.
+majesty|n.|majesté|Your Majesty.|Votre Majesté.
+apron|n.|tablier|Wear an apron.|Mets un tablier.
+wilderness|n.|nature sauvage|The Canadian wilderness.|La nature sauvage canadienne.
+payroll|n.|liste de paie|On the payroll.|Sur la liste de paie.
+carnival|n.|carnaval|The Quebec Winter Carnival.|Le Carnaval de Québec.
+reconcile|v.|réconcilier|They reconciled.|Ils se sont réconciliés.
+catalog|n.|catalogue|A spring catalog.|Un catalogue de printemps.
+sprinkle|v.|saupoudrer|Sprinkle with sugar.|Saupoudrer de sucre.
+cleaner|n.|nettoyant, agent d'entretien|A glass cleaner.|Un nettoyant à vitres.
+hatred|n.|haine|Hatred and anger.|La haine et la colère.
+irregular|adj.|irrégulier|An irregular verb.|Un verbe irrégulier.
+pitcher|n.|lanceur, pichet|A pitcher of water.|Un pichet d'eau.
+edible|adj.|comestible|Is this mushroom edible?|Ce champignon est-il comestible ?
+migration|n.|migration|Bird migration.|La migration des oiseaux.
+exploit|v.|exploiter|Exploit workers.|Exploiter les travailleurs.
+linger|v.|s'attarder|The smell lingered.|L'odeur persistait.
+ally|n.|allié|A close ally.|Un proche allié.
+spontaneous|adj.|spontané|A spontaneous trip.|Un voyage spontané.
+crab|n.|crabe|Fresh crab.|Du crabe frais.
+gaze|v.|contempler|Gaze at the stars.|Contempler les étoiles.
+vein|n.|veine|A blue vein.|Une veine bleue.
+royalty|n.|redevance, royauté|Book royalties.|Les droits d'auteur.
+scorching|adj.|brûlant|Scorching heat.|Une chaleur torride.
+appoint|v.|nommer|She was appointed director.|Elle a été nommée directrice.
+skilled|adj.|qualifié, habile|A skilled worker.|Un travailleur qualifié.
+tribute|n.|hommage|Pay tribute.|Rendre hommage.
+restriction|n.|restriction|Travel restrictions.|Des restrictions de voyage.
+staple|n.|agrafe, aliment de base|Rice is a staple food.|Le riz est un aliment de base.
+cookbook|n.|livre de recettes|A vegan cookbook.|Un livre de recettes véganes.
+humid|adj.|humide|It's hot and humid.|Il fait chaud et humide.
+jewel|n.|bijou, joyau|A precious jewel.|Un joyau précieux.
+lodge|n.|pavillon, chalet|A ski lodge.|Un chalet de ski.
+slap|v.|gifler|She slapped him.|Elle l'a giflé.
+rip|v.|déchirer|I ripped my jeans.|J'ai déchiré mon jean.
+controversial|adj.|controversé|A controversial decision.|Une décision controversée.
+kettle|n.|bouilloire|Put the kettle on.|Mets la bouilloire en marche.
+shipping|n.|expédition, livraison|Free shipping.|Livraison gratuite.
+summary|n.|résumé|Write a summary.|Écris un résumé.
+marital|adj.|conjugal|Marital status.|État civil.
+sightseeing|n.|tourisme, visites|Let's go sightseeing.|Allons visiter.
+injustice|n.|injustice|Social injustice.|L'injustice sociale.
+warrant|n.|mandat|A search warrant.|Un mandat de perquisition.
+luxury|n.|luxe|A luxury car.|Une voiture de luxe.
+intelligence|n.|intelligence, renseignement|Artificial intelligence.|L'intelligence artificielle.
+tale|n.|conte|A fairy tale.|Un conte de fées.
+hostile|adj.|hostile|A hostile environment.|Un milieu hostile.
+saddle|n.|selle|A horse saddle.|Une selle de cheval.
+artificial|adj.|artificiel|Artificial intelligence.|L'intelligence artificielle.
+collar|n.|col, collier|A dog collar.|Un collier de chien.
+lover|n.|amant, amateur|A music lover.|Un amateur de musique.
+counterpart|n.|homologue|His French counterpart.|Son homologue français.
+passionate|adj.|passionné|A passionate teacher.|Un enseignant passionné.
+cricket|n.|cricket, grillon|Crickets chirping.|Des grillons qui chantent.
+wrench|n.|clé (outil)|An adjustable wrench.|Une clé à molette.
+poll|n.|sondage|An opinion poll.|Un sondage d'opinion.
+glamorous|adj.|glamour|A glamorous party.|Une fête glamour.
+unbearable|adj.|insupportable|Unbearable heat.|Une chaleur insupportable.
+spokesperson|n.|porte-parole|A government spokesperson.|Un porte-parole du gouvernement.
+wax|n.|cire|Candle wax.|De la cire de bougie.
+distinguish|v.|distinguer|Distinguish right from wrong.|Distinguer le bien du mal.
+designer|n.|designer, créateur|A fashion designer.|Un créateur de mode.
+stimulate|v.|stimuler|Stimulate growth.|Stimuler la croissance.
+freak|n.|fanatique, phénomène|A control freak.|Un maniaque du contrôle.
+intruder|n.|intrus|An intruder in the house.|Un intrus dans la maison.
+freezing|adj.|glacial|It's freezing outside.|Il fait un froid glacial dehors.
+nearest|adj.|le plus proche|The nearest hospital.|L'hôpital le plus proche.
+inferior|adj.|inférieur|Inferior quality.|Une qualité inférieure.
+ownership|n.|propriété|Home ownership.|L'accession à la propriété.
+uphill|adv.|en montée|Walk uphill.|Marcher en montée.
+lighthouse|n.|phare|An old lighthouse.|Un vieux phare.
+ATM|n.|guichet automatique|Is there an ATM nearby?|Y a-t-il un guichet automatique près d'ici ?
+cargo|n.|cargaison|A cargo ship.|Un cargo.
+dedication|n.|dévouement|Thanks for your dedication.|Merci pour ton dévouement.
+conclude|v.|conclure|We concluded the deal.|Nous avons conclu l'affaire.
+viewer|n.|téléspectateur|Millions of viewers.|Des millions de téléspectateurs.
+madness|n.|folie|This is madness!|C'est de la folie !
+curl|n.|boucle|Curly hair.|Des cheveux bouclés.
+overtake|v.|dépasser|Overtake the truck.|Dépasse le camion.
+irritate|v.|irriter|The smoke irritates my eyes.|La fumée m'irrite les yeux.
+mattress|n.|matelas|A firm mattress.|Un matelas ferme.
+transcript|n.|relevé de notes, transcription|An academic transcript.|Un relevé de notes.
+circulation|n.|circulation, tirage|Blood circulation.|La circulation sanguine.
+retailer|n.|détaillant|An online retailer.|Un détaillant en ligne.
+exterior|n.|extérieur|The exterior of the house.|L'extérieur de la maison.
+sting|v.|piquer|A bee stung me.|Une abeille m'a piqué.
+retreat|n.|retraite, refuge|A weekend retreat.|Une retraite de fin de semaine.
+integrity|n.|intégrité|A man of integrity.|Un homme intègre.
+oblige|v.|obliger|I'm obliged to tell you.|Je suis obligé de te le dire.
+explorer|n.|explorateur|A famous explorer.|Un explorateur célèbre.
+recurring|adj.|récurrent|A recurring dream.|Un rêve récurrent.
+recruitment|n.|recrutement|Staff recruitment.|Le recrutement du personnel.
+coincidence|n.|coïncidence|What a coincidence!|Quelle coïncidence !
+checkout|n.|caisse|Pay at the checkout.|Paie à la caisse.
+migrate|v.|migrer|Birds migrate south.|Les oiseaux migrent vers le sud.
+moisture|n.|humidité|Absorb moisture.|Absorber l'humidité.
+trainer|n.|entraîneur|A personal trainer.|Un entraîneur personnel.
+graph|n.|graphique|A line graph.|Un graphique linéaire.
+simulation|n.|simulation|A flight simulation.|Une simulation de vol.
+personnel|n.|personnel|Authorized personnel only.|Réservé au personnel autorisé.
+hoarse|adj.|enroué|A hoarse voice.|Une voix enrouée.
+diverse|adj.|varié, divers|A diverse city.|Une ville diversifiée.
+precaution|n.|précaution|Take precautions.|Prends des précautions.
+insight|n.|aperçu, compréhension|A valuable insight.|Un éclairage précieux.
+physician|n.|médecin|Consult your physician.|Consulte ton médecin.
+bitterly|adv.|amèrement|It was bitterly cold.|Il faisait un froid glacial.
+crystal|n.|cristal|Crystal glasses.|Des verres en cristal.
+waitress|n.|serveuse|The waitress brought the menu.|La serveuse a apporté le menu.
+midday|n.|midi|At midday.|À midi.
+craftsman|n.|artisan|A skilled craftsman.|Un artisan habile.
+creep|v.|ramper, avancer furtivement|He crept upstairs.|Il est monté sans bruit.
+grind|v.|moudre|Grind the coffee.|Mouds le café.
+faculty|n.|faculté, corps enseignant|The faculty of law.|La faculté de droit.
+intriguing|adj.|intrigant|An intriguing question.|Une question intrigante.
+permanently|adv.|définitivement|Permanently closed.|Fermé définitivement.
+hum|v.|fredonner|She hummed a tune.|Elle a fredonné un air.
+educate|v.|éduquer, instruire|Educate the public.|Sensibiliser le public.
+rattle|v.|cliqueter, secouer|The windows rattled.|Les fenêtres tremblaient.
+tumble|v.|dégringoler|He tumbled down the stairs.|Il a dégringolé l'escalier.
+autonomy|n.|autonomie|Regional autonomy.|L'autonomie régionale.
+scramble|v.|brouiller, se démener|Scrambled eggs.|Des œufs brouillés.
+vaccinate|v.|vacciner|Vaccinate your kids.|Fais vacciner tes enfants.
+embarrassing|adj.|embarrassant|An embarrassing moment.|Un moment embarrassant.
+pulse|n.|pouls|Take your pulse.|Prends ton pouls.
+whirlpool|n.|tourbillon, spa|A hotel whirlpool.|Un spa d'hôtel.
+firmly|adv.|fermement|Hold it firmly.|Tiens-le fermement.
+habitat|n.|habitat|Natural habitat.|L'habitat naturel.
+folder|n.|dossier, chemise|A blue folder.|Une chemise bleue.
+impair|v.|altérer, affaiblir|Alcohol impairs judgment.|L'alcool altère le jugement.
+cheerleader|n.|meneuse de claques|She's a cheerleader.|C'est une meneuse de claques.
+feedback|n.|commentaires, rétroaction|Thanks for the feedback.|Merci pour tes commentaires.
+gradual|adj.|progressif|A gradual change.|Un changement progressif.
+fluid|n.|liquide|Drink plenty of fluids.|Bois beaucoup de liquides.
+norm|n.|norme|Social norms.|Les normes sociales.
+condemn|v.|condamner|We condemn violence.|Nous condamnons la violence.
+venue|n.|lieu, salle|The concert venue.|La salle de concert.
+dread|v.|redouter|I dread Mondays.|Je redoute les lundis.
+slang|n.|argot|American slang.|L'argot américain.
+objective|n.|objectif|Our main objective.|Notre principal objectif.
+discreet|adj.|discret|Please be discreet.|Sois discret, s'il te plaît.
+monthly|adj.|mensuel|A monthly payment.|Un paiement mensuel.
+crucial|adj.|crucial|A crucial moment.|Un moment crucial.
+strain|n.|tension, effort|Under strain.|Sous tension.
+bare|adj.|nu|Bare feet.|Pieds nus.
+intellectual|adj.|intellectuel|Intellectual property.|La propriété intellectuelle.
+remote control|n.|télécommande|Where's the remote control?|Où est la télécommande ?
+paragraph|n.|paragraphe|Read the first paragraph.|Lis le premier paragraphe.
+provision|n.|disposition, provision|A legal provision.|Une disposition légale.
+plunge|v.|plonger, chuter|Prices plunged.|Les prix ont chuté.
+creepy|adj.|inquiétant, flippant|A creepy house.|Une maison inquiétante.
+forefront|n.|premier plan|At the forefront.|Au premier plan.
+stressful|adj.|stressant|A stressful job.|Un emploi stressant.
+rigid|adj.|rigide|Rigid rules.|Des règles rigides.
+bureau|n.|bureau, agence|A travel bureau.|Une agence de voyages.
+surroundings|n.|environs|Beautiful surroundings.|De beaux environs.
+athlete|n.|athlète|An Olympic athlete.|Un athlète olympique.
+masculine|adj.|masculin|A masculine voice.|Une voix masculine.
+donor|n.|donneur|A blood donor.|Un donneur de sang.
+upright|adj.|droit, vertical|Sit upright.|Tiens-toi droit.
+survivor|n.|survivant|The only survivor.|Le seul survivant.
+bacon|n.|bacon|Bacon and eggs.|Des œufs et du bacon.
+repeatedly|adv.|à plusieurs reprises|I called repeatedly.|J'ai appelé à plusieurs reprises.
+seasonal|adj.|saisonnier|Seasonal work.|Un travail saisonnier.
+spooky|adj.|qui fait peur|A spooky house.|Une maison qui fait peur.
+itinerary|n.|itinéraire|Our travel itinerary.|Notre itinéraire de voyage.
+windshield|n.|pare-brise|A cracked windshield.|Un pare-brise fissuré.
+mighty|adj.|puissant|A mighty river.|Un fleuve puissant.
+mediate|v.|servir de médiateur|Mediate a dispute.|Arbitrer un différend.
+aesthetic|adj.|esthétique|An aesthetic choice.|Un choix esthétique.
+prince|n.|prince|The prince and princess.|Le prince et la princesse.
+honorable|adj.|honorable|An honorable man.|Un homme honorable.
+torch|n.|torche|The Olympic torch.|La flamme olympique.
+likewise|adv.|de même|Nice to meet you. — Likewise.|Enchanté. — Moi de même.
+countless|adj.|innombrable|Countless times.|D'innombrables fois.
+jerk|n.|abruti, secousse|Don't be a jerk.|Ne sois pas con.
+visibility|n.|visibilité|Poor visibility.|Une faible visibilité.
+posture|n.|posture|Good posture.|Une bonne posture.
+differ|v.|différer|Opinions differ.|Les opinions divergent.
+polar|adj.|polaire|A polar bear.|Un ours polaire.
+gateway|n.|porte d'entrée|The gateway to the north.|La porte du Nord.
+reliable|adj.|fiable|A reliable car.|Une voiture fiable.
+discourage|v.|décourager|Don't get discouraged.|Ne te décourage pas.
+advertising|n.|publicité|She works in advertising.|Elle travaille en publicité.
+twilight|n.|crépuscule|At twilight.|Au crépuscule.
+anchor|n.|ancre, présentateur|A news anchor.|Un chef d'antenne.
+carpenter|n.|menuisier|Call a carpenter.|Appelle un menuisier.
+fragment|n.|fragment|Glass fragments.|Des éclats de verre.
+tense|adj.|tendu|A tense moment.|Un moment tendu.
+nun|n.|religieuse|A Catholic nun.|Une religieuse catholique.
+qualified|adj.|qualifié|A qualified nurse.|Une infirmière qualifiée.
+renovation|n.|rénovation|Home renovations.|Des rénovations résidentielles.
+nervously|adv.|nerveusement|She laughed nervously.|Elle a ri nerveusement.
+ordeal|n.|épreuve|A terrible ordeal.|Une terrible épreuve.
+pancake|n.|crêpe|Pancakes with maple syrup.|Des crêpes au sirop d'érable.
+genre|n.|genre|A music genre.|Un genre musical.
+tendency|n.|tendance|A tendency to worry.|Une tendance à s'inquiéter.
+participation|n.|participation|Thanks for your participation.|Merci de votre participation.
+excess|n.|excès|In excess.|En excès.
+robe|n.|peignoir|A bath robe.|Un peignoir de bain.
+cinnamon|n.|cannelle|A pinch of cinnamon.|Une pincée de cannelle.
+facilitate|v.|faciliter|Facilitate the process.|Faciliter le processus.
+motivation|n.|motivation|I lack motivation.|Je manque de motivation.
+cardboard|n.|carton|A cardboard box.|Une boîte en carton.
+conventional|adj.|conventionnel|Conventional methods.|Des méthodes conventionnelles.
+pathetic|adj.|pitoyable|A pathetic excuse.|Une excuse pitoyable.
+swamp|n.|marécage|An alligator swamp.|Un marécage à alligators.
+tedious|adj.|fastidieux|A tedious task.|Une tâche fastidieuse.
+hierarchy|n.|hiérarchie|The company hierarchy.|La hiérarchie de l'entreprise.
+proclaim|v.|proclamer|Proclaim victory.|Proclamer la victoire.
+stout|adj.|corpulent|A stout man.|Un homme corpulent.
+solitary|adj.|solitaire|A solitary life.|Une vie solitaire.
+haze|n.|brume|A light haze.|Une légère brume.
+rack|n.|support, étagère|A bike rack.|Un support à vélos.
+incentive|n.|incitatif|A tax incentive.|Un incitatif fiscal.
+skeleton|n.|squelette|A human skeleton.|Un squelette humain.
+derive|v.|dériver, tirer|Derived from Latin.|Dérivé du latin.
+provoke|v.|provoquer|Don't provoke him.|Ne le provoque pas.
+charter|n.|charte|The Charter of Rights.|La Charte des droits.
+suite|n.|suite (hôtel)|A hotel suite.|Une suite d'hôtel.
+decoration|n.|décoration|Christmas decorations.|Les décorations de Noël.
+troublesome|adj.|gênant, pénible|A troublesome child.|Un enfant difficile.
+translation|n.|traduction|A French translation.|Une traduction française.
+basketball|n.|basketball|He plays basketball.|Il joue au basketball.
+emphasis|n.|accent, insistance|Put emphasis on quality.|Mets l'accent sur la qualité.
+lipstick|n.|rouge à lèvres|Red lipstick.|Du rouge à lèvres rouge.
+graduation|n.|remise des diplômes|Graduation day.|Le jour de la collation des grades.
+lemonade|n.|limonade|A glass of lemonade.|Un verre de limonade.
+hitchhike|v.|faire du pouce|We hitchhiked to Quebec.|Nous avons fait du pouce jusqu'à Québec.
+fundraising|n.|collecte de fonds|A fundraising event.|Une activité de financement.
+conservative|adj.|conservateur|A conservative estimate.|Une estimation prudente.
+narrator|n.|narrateur|The story's narrator.|Le narrateur de l'histoire.
+ideology|n.|idéologie|Political ideology.|L'idéologie politique.
+comprehensive|adj.|complet, détaillé|A comprehensive guide.|Un guide complet.
+tactic|n.|tactique|A clever tactic.|Une tactique astucieuse.
+tenant|n.|locataire|The tenant pays rent.|Le locataire paie le loyer.
+increasingly|adv.|de plus en plus|Increasingly popular.|De plus en plus populaire.
+cattle|n.|bétail|Cattle grazing.|Du bétail qui broute.
+uncomfortable|adj.|inconfortable, mal à l'aise|I feel uncomfortable.|Je suis mal à l'aise.
+boom|n.|boom, essor|An economic boom.|Un essor économique.
+umpire|n.|arbitre|The umpire called it.|L'arbitre a tranché.
+ego|n.|ego|A big ego.|Un gros ego.
+oppress|v.|opprimer|Oppressed people.|Des peuples opprimés.
+clash|n.|affrontement|A clash of ideas.|Un choc d'idées.
+sarcasm|n.|sarcasme|Spare me the sarcasm.|Épargne-moi le sarcasme.
+indispensable|adj.|indispensable|An indispensable tool.|Un outil indispensable.
+gloomy|adj.|sombre, morose|A gloomy day.|Une journée morose.
+lane|n.|voie, ruelle|The left lane.|La voie de gauche.
+outskirts|n.|périphérie|On the outskirts of town.|En périphérie de la ville.
+purple|adj.|violet, mauve|A purple dress.|Une robe mauve.
+stunt|n.|cascade|A movie stunt.|Une cascade de film.
+muffin|n.|muffin|A blueberry muffin.|Un muffin aux bleuets.
+inject|v.|injecter|Inject the vaccine.|Injecter le vaccin.
+morale|n.|moral|Team morale.|Le moral de l'équipe.
+roughly|adv.|à peu près|Roughly ten people.|À peu près dix personnes.
+peculiar|adj.|bizarre, particulier|A peculiar smell.|Une odeur bizarre.
+involvement|n.|participation, implication|Parental involvement.|La participation des parents.
+nutritious|adj.|nutritif|A nutritious meal.|Un repas nutritif.
+dimension|n.|dimension|A new dimension.|Une nouvelle dimension.
+malaria|n.|paludisme|Malaria is spread by mosquitoes.|Le paludisme est transmis par les moustiques.
+quotation|n.|citation, devis|A famous quotation.|Une citation célèbre.
+calculator|n.|calculatrice|Use a calculator.|Utilise une calculatrice.
+spatula|n.|spatule|Flip it with a spatula.|Retourne-le avec une spatule.
+broom|n.|balai|Grab the broom.|Prends le balai.
+resentment|n.|ressentiment|Deep resentment.|Un profond ressentiment.
+premium|n.|prime|An insurance premium.|Une prime d'assurance.
+march|v.|marcher, défiler|They marched downtown.|Ils ont défilé au centre-ville.
+mash|v.|écraser, réduire en purée|Mash the potatoes.|Écrase les pommes de terre.
+infectious|adj.|contagieux|An infectious disease.|Une maladie contagieuse.
+crisp|adj.|croustillant, vif|Crisp autumn air.|L'air vif d'automne.
+proportion|n.|proportion|In proportion.|Proportionnellement.
+dictator|n.|dictateur|A cruel dictator.|Un dictateur cruel.
+licensed|adj.|autorisé, agréé|A licensed electrician.|Un électricien agréé.
+glory|n.|gloire|Fame and glory.|La célébrité et la gloire.
+ponder|v.|réfléchir à|Ponder the question.|Réfléchir à la question.
+fury|n.|fureur|In a fury.|Furieux.
+vacant|adj.|libre, vacant|A vacant seat.|Un siège libre.
+curry|n.|cari|Chicken curry.|Du poulet au cari.
+exotic|adj.|exotique|An exotic fruit.|Un fruit exotique.
+offering|n.|offrande, offre|A peace offering.|Un gage de paix.
+ritual|n.|rituel|A morning ritual.|Un rituel matinal.
+tempt|v.|tenter|Don't tempt me.|Ne me tente pas.
+debut|n.|débuts|Her debut album.|Son premier album.
+murder|n.|meurtre|A murder mystery.|Un roman policier.
+diversity|n.|diversité|Cultural diversity.|La diversité culturelle.
+tremble|v.|trembler|Her hands trembled.|Ses mains tremblaient.
+efficiency|n.|efficacité|Energy efficiency.|L'efficacité énergétique.
+rumble|v.|gronder|My stomach is rumbling.|Mon ventre gargouille.
+rage|n.|rage, fureur|Road rage.|La rage au volant.
+plus|prép.|plus|Two plus two.|Deux plus deux.
+probability|n.|probabilité|High probability.|Une forte probabilité.
+whenever|adv.|chaque fois que|Call me whenever you want.|Appelle-moi quand tu veux.
+popcorn|n.|maïs soufflé|Popcorn at the movies.|Du maïs soufflé au cinéma.
+previously|adv.|auparavant|As previously stated.|Comme mentionné précédemment.
+plenty|pron.|beaucoup, plein|Plenty of time.|Plein de temps.
+handmade|adj.|fait à la main|Handmade jewelry.|Des bijoux faits à la main.
+contribute|v.|contribuer|Everyone contributed.|Tout le monde a contribué.
+drift|v.|dériver|The boat drifted away.|Le bateau a dérivé.
+transplant|n.|greffe|A heart transplant.|Une greffe du cœur.
+wardrobe|n.|garde-robe|A full wardrobe.|Une garde-robe pleine.
+identification|n.|identification, pièce d'identité|Show your identification.|Montre ta pièce d'identité.
+probe|n.|sonde, enquête|A space probe.|Une sonde spatiale.
+pyramid|n.|pyramide|The pyramids of Egypt.|Les pyramides d'Égypte.
+slot|n.|fente, créneau|A time slot.|Un créneau horaire.
+portrait|n.|portrait|A family portrait.|Un portrait de famille.
+sickness|n.|maladie, mal|Motion sickness.|Le mal des transports.
+recreation|n.|loisirs|Recreation center.|Un centre récréatif.
+respectively|adv.|respectivement|Ages 5 and 7, respectively.|5 et 7 ans, respectivement.
+inevitably|adv.|inévitablement|Inevitably, it rained.|Inévitablement, il a plu.
+syrup|n.|sirop|Maple syrup.|Du sirop d'érable.
+implement|v.|mettre en œuvre|Implement a plan.|Mettre en œuvre un plan.
+faithful|adj.|fidèle|A faithful dog.|Un chien fidèle.
+earnings|n.|revenus, gains|Quarterly earnings.|Les résultats trimestriels.
+semifinal|n.|demi-finale|They reached the semifinal.|Ils se sont rendus en demi-finale.
+scan|v.|scanner, parcourir|Scan the document.|Numérise le document.
+grassroots|adj.|de terrain, populaire|A grassroots movement.|Un mouvement populaire.
+surveillance|n.|surveillance|Video surveillance.|La vidéosurveillance.
+clause|n.|clause, proposition|A contract clause.|Une clause de contrat.
+outstanding|adj.|exceptionnel, impayé|An outstanding performance.|Une performance exceptionnelle.
+sustain|v.|soutenir, subir|Sustain injuries.|Subir des blessures.
+riot|n.|émeute|A riot broke out.|Une émeute a éclaté.
+successive|adj.|successif|Three successive wins.|Trois victoires successives.
+experimental|adj.|expérimental|An experimental drug.|Un médicament expérimental.
+emission|n.|émission (gaz)|Carbon emissions.|Les émissions de carbone.
+exposure|n.|exposition|Sun exposure.|L'exposition au soleil.
+bowling|n.|quilles|Let's go bowling.|Allons jouer aux quilles.
+luxurious|adj.|luxueux|A luxurious hotel.|Un hôtel luxueux.
+zipper|n.|fermeture éclair|My zipper is stuck.|Ma fermeture éclair est coincée.
+counseling|n.|counseling, soutien psychologique|Marriage counseling.|Une thérapie de couple.
+disorder|n.|trouble, désordre|An eating disorder.|Un trouble alimentaire.
+tragedy|n.|tragédie|A terrible tragedy.|Une terrible tragédie.
+haunt|v.|hanter|A haunted house.|Une maison hantée.
+breach|n.|violation, infraction|A data breach.|Une fuite de données.
+starter|n.|entrée (repas), démarreur|A soup starter.|Une soupe en entrée.
+cooperation|n.|coopération|Thanks for your cooperation.|Merci de votre coopération.
+uphold|v.|maintenir, défendre|Uphold the law.|Faire respecter la loi.
+motel|n.|motel|A roadside motel.|Un motel au bord de la route.
+discovery|n.|découverte|A great discovery.|Une grande découverte.
+empathy|n.|empathie|Show empathy.|Fais preuve d'empathie.
+kit|n.|trousse, ensemble|A first aid kit.|Une trousse de premiers soins.
+compile|v.|compiler|Compile a list.|Dresse une liste.
+protein|n.|protéine|High in protein.|Riche en protéines.
+deodorant|n.|déodorant|Put on deodorant.|Mets du déodorant.
+timber|n.|bois d'œuvre|Timber industry.|L'industrie du bois.
+diagram|n.|schéma|Draw a diagram.|Fais un schéma.
+regulation|n.|règlement|Safety regulations.|Les règlements de sécurité.
+northern|adj.|du nord|Northern lights.|Les aurores boréales.
+cruelty|n.|cruauté|Animal cruelty.|La cruauté envers les animaux.
+bet|v.|parier|I bet you can't do it.|Je parie que tu ne peux pas le faire.
+railroad|n.|chemin de fer|The railroad tracks.|La voie ferrée.
+occupation|n.|profession, occupation|What's your occupation?|Quelle est ta profession ?
+lineup|n.|file, programmation|The festival lineup.|La programmation du festival.
+groom|n.|marié|The bride and groom.|Les mariés.
+overhear|v.|surprendre (conversation)|I overheard them.|Je les ai entendus par hasard.
+keyboard|n.|clavier|A wireless keyboard.|Un clavier sans fil.
+manipulate|v.|manipuler|Don't manipulate people.|Ne manipule pas les gens.
+hip-hop|n.|hip-hop|Hip-hop music.|La musique hip-hop.
+necessity|n.|nécessité|A basic necessity.|Une nécessité de base.
+weep|v.|pleurer|She wept quietly.|Elle pleurait en silence.
+lack|n.|manque|A lack of sleep.|Un manque de sommeil.
+harmless|adj.|inoffensif|The dog is harmless.|Le chien est inoffensif.
+sloppy|adj.|négligé, bâclé|Sloppy work.|Du travail bâclé.
+namely|adv.|à savoir|Two cities, namely Paris and Rome.|Deux villes, à savoir Paris et Rome.
+darling|n.|chéri|Good night, darling.|Bonne nuit, mon chéri.
+vibrant|adj.|vibrant, éclatant|Vibrant colors.|Des couleurs éclatantes.
+rehearsal|n.|répétition|A dress rehearsal.|Une répétition générale.
+outer|adj.|extérieur|Outer space.|L'espace.
+shed|n.|cabanon|A garden shed.|Un cabanon de jardin.
+rewarding|adj.|gratifiant|A rewarding job.|Un emploi gratifiant.
+imprison|v.|emprisonner|He was imprisoned.|Il a été emprisonné.
+plausible|adj.|plausible|A plausible story.|Une histoire plausible.
+giggle|v.|glousser, ricaner|The kids giggled.|Les enfants ont ricané.
+puzzled|adj.|perplexe|I'm puzzled.|Je suis perplexe.
+interpretation|n.|interprétation|A different interpretation.|Une interprétation différente.
+pilgrim|n.|pèlerin|Pilgrims to Rome.|Des pèlerins à Rome.
+slam|v.|claquer|Don't slam the door.|Ne claque pas la porte.
+conscience|n.|conscience|A clear conscience.|La conscience tranquille.
+supervisor|n.|superviseur|Ask your supervisor.|Demande à ton superviseur.
+sophomore|n.|étudiant de deuxième année|A college sophomore.|Un étudiant de deuxième année.
+bin|n.|poubelle, bac|The recycling bin.|Le bac de recyclage.
+curb|n.|bord du trottoir|Park by the curb.|Gare-toi le long du trottoir.
+seasoning|n.|assaisonnement|Add seasoning.|Ajoute de l'assaisonnement.
+intimate|adj.|intime|An intimate dinner.|Un souper intime.
+photocopy|n.|photocopie|Make a photocopy.|Fais une photocopie.
+drizzle|n.|bruine|A light drizzle.|Une légère bruine.
+impractical|adj.|peu pratique|Impractical shoes.|Des chaussures peu pratiques.
+shipment|n.|envoi, cargaison|A large shipment.|Un gros envoi.
+inheritance|n.|héritage|A large inheritance.|Un gros héritage.
+popularity|n.|popularité|Growing popularity.|Une popularité croissante.
+spacious|adj.|spacieux|A spacious apartment.|Un appartement spacieux.
+lethal|adj.|mortel, létal|A lethal dose.|Une dose mortelle.
+darkness|n.|obscurité|In total darkness.|Dans l'obscurité totale.
+recipient|n.|destinataire|The recipient's address.|L'adresse du destinataire.
+boast|v.|se vanter|He boasts a lot.|Il se vante beaucoup.
+magnet|n.|aimant|A fridge magnet.|Un aimant de frigo.
+plumbing|n.|plomberie|Old plumbing.|Une vieille plomberie.
+loaf|n.|pain (miche)|A loaf of bread.|Une miche de pain.
+gentleman|n.|gentleman, monsieur|Ladies and gentlemen.|Mesdames et messieurs.
+trader|n.|commerçant, négociant|A stock trader.|Un négociant en bourse.
+devil|n.|diable|Speak of the devil.|Quand on parle du loup.
+pirate|n.|pirate|A pirate ship.|Un bateau pirate.
+predecessor|n.|prédécesseur|My predecessor.|Mon prédécesseur.
+jurisdiction|n.|compétence, juridiction|Federal jurisdiction.|La compétence fédérale.
+inclusive|adj.|inclusif, compris|All-inclusive.|Tout compris.
+tuition|n.|frais de scolarité|Tuition fees.|Les frais de scolarité.
+convenience|n.|commodité|A convenience store.|Un dépanneur.
+ecosystem|n.|écosystème|A fragile ecosystem.|Un écosystème fragile.
+overlook|v.|négliger, donner sur|The room overlooks the sea.|La chambre donne sur la mer.
+torture|n.|torture|It was torture.|C'était une torture.
+embrace|v.|embrasser, adopter|Embrace change.|Accueille le changement.
+ongoing|adj.|en cours|An ongoing investigation.|Une enquête en cours.
+oversight|n.|oubli, surveillance|An oversight on my part.|Un oubli de ma part.
+cashew|n.|noix de cajou|Roasted cashews.|Des noix de cajou grillées.
+worthy|adj.|digne|A worthy winner.|Un digne gagnant.
+prosecute|v.|poursuivre en justice|Trespassers will be prosecuted.|Les intrus seront poursuivis.
+storyteller|n.|conteur|A gifted storyteller.|Un conteur doué.
+compel|v.|contraindre|I felt compelled to help.|Je me suis senti obligé d'aider.
+wail|v.|gémir, hurler|The siren wailed.|La sirène hurlait.
+confrontation|n.|confrontation|Avoid confrontation.|Évite l'affrontement.
+ankle|n.|cheville|I twisted my ankle.|Je me suis tordu la cheville.
+optional|adj.|facultatif|The tip is optional.|Le pourboire est facultatif.
+straw|n.|paille|Drink with a straw.|Boire avec une paille.
+envy|n.|envie, jalousie|Green with envy.|Vert de jalousie.
+prediction|n.|prédiction|Make a prediction.|Faire une prédiction.
+historian|n.|historien|A famous historian.|Un historien célèbre.
+vibrate|v.|vibrer|My phone vibrated.|Mon téléphone a vibré.
+examination|n.|examen|A medical examination.|Un examen médical.
+swear|v.|jurer|I swear it's true.|Je te jure que c'est vrai.
+dynamic|adj.|dynamique|A dynamic leader.|Un chef dynamique.
+mist|n.|brume|Morning mist.|La brume matinale.
+smash|v.|fracasser|He smashed the window.|Il a fracassé la fenêtre.
+sincere|adj.|sincère|A sincere apology.|Des excuses sincères.
+sip|v.|siroter|Sip your tea.|Sirote ton thé.
+utter|v.|prononcer|He didn't utter a word.|Il n'a pas dit un mot.
+suspicious|adj.|suspect, méfiant|A suspicious package.|Un colis suspect.
+archive|n.|archives|The city archives.|Les archives de la ville.
+clarify|v.|clarifier|Can you clarify?|Peux-tu préciser ?
+badge|n.|badge, insigne|Show your badge.|Montre ton insigne.
+erupt|v.|entrer en éruption|The volcano erupted.|Le volcan est entré en éruption.
+commonly|adv.|couramment|A commonly used word.|Un mot couramment utilisé.
+replacement|n.|remplacement|A replacement part.|Une pièce de rechange.
+contemporary|adj.|contemporain|Contemporary art.|L'art contemporain.
+overturn|v.|renverser|The car overturned.|La voiture s'est renversée.
+glacier|n.|glacier|A melting glacier.|Un glacier qui fond.
+editorial|n.|éditorial|Read the editorial.|Lis l'éditorial.
+episode|n.|épisode|The final episode.|Le dernier épisode.
+commitment|n.|engagement|A long-term commitment.|Un engagement à long terme.
+obscure|adj.|obscur, peu connu|An obscure band.|Un groupe peu connu.
+emperor|n.|empereur|The Roman emperor.|L'empereur romain.
+dusk|n.|crépuscule|At dusk.|Au crépuscule.
+lightly|adv.|légèrement|Lightly salted.|Légèrement salé.
+mop|n.|vadrouille|Mop the floor.|Passe la vadrouille.
+riddle|n.|devinette|Solve the riddle.|Résous la devinette.
+timid|adj.|timide, craintif|A timid child.|Un enfant timide.
+division|n.|division|The sales division.|La division des ventes.
+evolve|v.|évoluer|Languages evolve.|Les langues évoluent.
+fluently|adv.|couramment|Speak fluently.|Parler couramment.
+cereal|n.|céréales|A bowl of cereal.|Un bol de céréales.
+exploration|n.|exploration|Space exploration.|L'exploration spatiale.
+innovation|n.|innovation|Technological innovation.|L'innovation technologique.
+pillar|n.|pilier|A stone pillar.|Un pilier de pierre.
+mourn|v.|pleurer (deuil)|We mourn his death.|Nous pleurons sa mort.
+disadvantage|n.|inconvénient|A major disadvantage.|Un inconvénient majeur.
+monastery|n.|monastère|A quiet monastery.|Un monastère paisible.
+ethnic|adj.|ethnique|Ethnic food.|La cuisine du monde.
+mine|n.|mine|A gold mine.|Une mine d'or.
+waterproof|adj.|imperméable|A waterproof jacket.|Une veste imperméable.
+bruise|n.|bleu, ecchymose|A big bruise.|Un gros bleu.
+giraffe|n.|girafe|A tall giraffe.|Une grande girafe.
+hypothesis|n.|hypothèse|Test the hypothesis.|Vérifie l'hypothèse.
+uniformly|adv.|uniformément|Spread uniformly.|Répartir uniformément.
+underlying|adj.|sous-jacent|The underlying cause.|La cause sous-jacente.
+notion|n.|notion, idée|A strange notion.|Une idée étrange.
+inventory|n.|inventaire|Take inventory.|Faire l'inventaire.
+deed|n.|acte, action|A good deed.|Une bonne action.
+velvet|n.|velours|A velvet dress.|Une robe de velours.
+speeding|n.|excès de vitesse|A speeding ticket.|Une contravention pour excès de vitesse.
+capability|n.|capacité|Technical capability.|Capacité technique.
+cosmic|adj.|cosmique|Cosmic rays.|Les rayons cosmiques.
+demonstrate|v.|démontrer, manifester|Demonstrate how it works.|Montre comment ça marche.
+monk|n.|moine|A Buddhist monk.|Un moine bouddhiste.
+affair|n.|affaire, liaison|Foreign affairs.|Les affaires étrangères.
+nightclub|n.|boîte de nuit|A downtown nightclub.|Une boîte de nuit du centre-ville.
+reminder|n.|rappel|A friendly reminder.|Un petit rappel.
+determined|adj.|déterminé|I'm determined to win.|Je suis déterminé à gagner.
+subtle|adj.|subtil|A subtle difference.|Une différence subtile.
+indefinitely|adv.|indéfiniment|Postponed indefinitely.|Reporté indéfiniment.
+stroller|n.|poussette|Push the stroller.|Pousse la poussette.
+flee|v.|fuir|They fled the country.|Ils ont fui le pays.
+concerning|prép.|concernant|Concerning your request...|Concernant ta demande...
+ginger|n.|gingembre|Ginger tea.|Du thé au gingembre.
+tame|adj.|apprivoisé|A tame bird.|Un oiseau apprivoisé.
+raccoon|n.|raton laveur|A raccoon in the garbage.|Un raton laveur dans les poubelles.
+rib|n.|côte|A broken rib.|Une côte fracturée.
+chat|v.|bavarder, clavarder|We chatted for hours.|Nous avons jasé pendant des heures.
+analyst|n.|analyste|A financial analyst.|Un analyste financier.
+oval|adj.|ovale|An oval table.|Une table ovale.
+indication|n.|indication, signe|Any indication?|Un indice ?
+weed|n.|mauvaise herbe|Pull the weeds.|Arrache les mauvaises herbes.
+ecology|n.|écologie|Marine ecology.|L'écologie marine.
+defect|n.|défaut|A birth defect.|Une malformation congénitale.
+owl|n.|hibou|A wise owl.|Un hibou sage.
+villain|n.|méchant|The movie villain.|Le méchant du film.
+punch|v.|donner un coup de poing|He punched the wall.|Il a donné un coup de poing dans le mur.
+directory|n.|annuaire, répertoire|A phone directory.|Un annuaire téléphonique.
+premature|adj.|prématuré|A premature baby.|Un bébé prématuré.
+pricey|adj.|cher|A bit pricey.|Un peu cher.
+carbohydrate|n.|glucide|Rich in carbohydrates.|Riche en glucides.
+input|n.|apport, contribution|Thanks for your input.|Merci pour ta contribution.
+exclude|v.|exclure|Taxes excluded.|Taxes en sus.
+lollipop|n.|sucette|A cherry lollipop.|Une sucette à la cerise.
+outright|adv.|carrément|He refused outright.|Il a refusé carrément.
+inconvenience|n.|désagrément|Sorry for the inconvenience.|Désolé pour le désagrément.
+canyon|n.|canyon|The Grand Canyon.|Le Grand Canyon.
+hardworking|adj.|travailleur|A hardworking student.|Un élève travaillant.
+football|n.|football|American football.|Le football américain.
+parallel|adj.|parallèle|Parallel lines.|Des lignes parallèles.
+secretly|adv.|secrètement|She secretly smiled.|Elle a souri en secret.
+mentally|adv.|mentalement|Mentally tired.|Fatigué mentalement.
+porridge|n.|porridge, gruau|A bowl of porridge.|Un bol de gruau.
+creek|n.|ruisseau|A small creek.|Un petit ruisseau.
+successor|n.|successeur|Her successor.|Son successeur.
+inspection|n.|inspection|A safety inspection.|Une inspection de sécurité.
+morality|n.|moralité|Public morality.|La moralité publique.
+jug|n.|pichet|A jug of water.|Un pichet d'eau.
+persistent|adj.|persistant, tenace|A persistent cough.|Une toux persistante.
+underground|adj.|souterrain|An underground parking.|Un stationnement souterrain.
+mineral|n.|minéral|Vitamins and minerals.|Vitamines et minéraux.
+reform|n.|réforme|Tax reform.|La réforme fiscale.
+premier|n.|premier ministre (province)|The Premier of Quebec.|Le premier ministre du Québec.
+skillful|adj.|habile|A skillful driver.|Un conducteur habile.
+moan|v.|gémir, se plaindre|Stop moaning.|Arrête de te plaindre.
+spark|n.|étincelle|A spark of hope.|Une lueur d'espoir.
+assess|v.|évaluer|Assess the damage.|Évalue les dégâts.
+greenhouse|n.|serre|Greenhouse gases.|Les gaz à effet de serre.
+irony|n.|ironie|The irony is...|L'ironie, c'est que...
+tender|adj.|tendre|Tender meat.|De la viande tendre.
+southern|adj.|du sud|Southern France.|Le sud de la France.
+cucumber|n.|concombre|Sliced cucumber.|Du concombre tranché.
+cease|v.|cesser|The fighting ceased.|Les combats ont cessé.
+distribution|n.|distribution|Food distribution.|La distribution de nourriture.
+pursuit|n.|poursuite, quête|The pursuit of happiness.|La quête du bonheur.
+suspect|n.|suspect|The main suspect.|Le principal suspect.
+implication|n.|conséquence, implication|The implications are serious.|Les conséquences sont graves.
+dip|v.|tremper|Dip the bread in oil.|Trempe le pain dans l'huile.
+genius|n.|génie|You're a genius!|Tu es un génie !
+despair|n.|désespoir|In despair.|Désespéré.
+continent|n.|continent|Africa is a continent.|L'Afrique est un continent.
+tighten|v.|resserrer|Tighten your belt.|Serre ta ceinture.
+enrich|v.|enrichir|Enrich your vocabulary.|Enrichis ton vocabulaire.
+summit|n.|sommet|An economic summit.|Un sommet économique.
+vague|adj.|vague|A vague answer.|Une réponse vague.
+aquarium|n.|aquarium|A big aquarium.|Un grand aquarium.
+eyewitness|n.|témoin oculaire|An eyewitness account.|Un témoignage oculaire.
+beginning|n.|début|In the beginning.|Au début.
+stocking|n.|bas (nylon)|Christmas stocking.|Le bas de Noël.
+litter|n.|déchets, litière|Don't drop litter.|Ne jette pas tes déchets par terre.
+stain|n.|tache|A coffee stain.|Une tache de café.
+rebel|n.|rebelle|A teenage rebel.|Un adolescent rebelle.
+deceive|v.|tromper|Don't deceive me.|Ne me trompe pas.
+full-time|adj.|à temps plein|A full-time job.|Un emploi à temps plein.
+greed|n.|avidité|Greed is bad.|L'avidité est mauvaise.
+aside from|prép.|à part|Aside from that, all is well.|À part ça, tout va bien.
+psychiatrist|n.|psychiatre|See a psychiatrist.|Consulter un psychiatre.
+admiration|n.|admiration|I have great admiration for her.|J'ai beaucoup d'admiration pour elle.
+ounce|n.|once|An ounce of gold.|Une once d'or.
+province|n.|province|The province of Quebec.|La province de Québec.
+upbringing|n.|éducation|A strict upbringing.|Une éducation stricte.
+cafeteria|n.|cafétéria|Lunch in the cafeteria.|Dîner à la cafétéria.
+miner|n.|mineur|Coal miners.|Les mineurs de charbon.
+melon|n.|melon|A slice of melon.|Une tranche de melon.
+fate|n.|destin|It was fate.|C'était le destin.
+seafood|n.|fruits de mer|I love seafood.|J'adore les fruits de mer.
+toothache|n.|mal de dents|I have a toothache.|J'ai mal aux dents.
+seamless|adj.|harmonieux, sans accroc|A seamless transition.|Une transition harmonieuse.
+collective|adj.|collectif|A collective effort.|Un effort collectif.
+skyline|n.|silhouette de la ville|The Toronto skyline.|La ligne d'horizon de Toronto.
+reptile|n.|reptile|Snakes are reptiles.|Les serpents sont des reptiles.
+ultimate|adj.|ultime, suprême|The ultimate goal.|Le but ultime.
+electrical|adj.|électrique|Electrical problems.|Des problèmes électriques.
+coverage|n.|couverture|News coverage.|La couverture médiatique.
+erosion|n.|érosion|Soil erosion.|L'érosion des sols.
+enterprise|n.|entreprise|A small enterprise.|Une petite entreprise.
+patent|n.|brevet|Apply for a patent.|Demander un brevet.
+hesitation|n.|hésitation|Without hesitation.|Sans hésitation.
+overseas|adv.|outre-mer, à l'étranger|Work overseas.|Travailler à l'étranger.
+electronic|adj.|électronique|Electronic devices.|Des appareils électroniques.
+ancestor|n.|ancêtre|My ancestors came from Ireland.|Mes ancêtres venaient d'Irlande.
+footstep|n.|pas (bruit)|I heard footsteps.|J'ai entendu des pas.
+bribe|n.|pot-de-vin|He took a bribe.|Il a accepté un pot-de-vin.
+sedan|n.|berline|A four-door sedan.|Une berline à quatre portes.
+heavenly|adj.|céleste, divin|Heavenly food.|Une nourriture divine.
+loneliness|n.|solitude|Loneliness hurts.|La solitude fait mal.
+thankful|adj.|reconnaissant|I'm thankful.|Je suis reconnaissant.
+windy|adj.|venteux|A windy day.|Une journée venteuse.
+twist|v.|tordre|Twist the cap.|Dévisse le bouchon.
+fake|adj.|faux|Fake news.|Les fausses nouvelles.
+integrate|v.|intégrer|Integrate newcomers.|Intégrer les nouveaux arrivants.
+exceed|v.|dépasser|Don't exceed the limit.|Ne dépasse pas la limite.
+explicit|adj.|explicite|Explicit instructions.|Des consignes explicites.
+pope|n.|pape|The Pope visited Canada.|Le pape a visité le Canada.
+privacy|n.|vie privée, intimité|Respect my privacy.|Respecte ma vie privée.
+literacy|n.|alphabétisation|Literacy rates.|Le taux d'alphabétisation.
+ferry|n.|traversier|Take the ferry.|Prends le traversier.
+inappropriate|adj.|déplacé|An inappropriate joke.|Une blague déplacée.
+default|n.|défaut (par défaut)|By default.|Par défaut.
+housewife|n.|femme au foyer|She's a housewife.|Elle est femme au foyer.
+throne|n.|trône|The heir to the throne.|L'héritier du trône.
+monopoly|n.|monopole|A state monopoly.|Un monopole d'État.
+terrified|adj.|terrifié|I'm terrified of spiders.|Les araignées me terrifient.
+barrier|n.|barrière, obstacle|A language barrier.|La barrière de la langue.
+creation|n.|création|A new creation.|Une nouvelle création.
+unconscious|adj.|inconscient|He's unconscious.|Il est inconscient.
+cramp|n.|crampe|A leg cramp.|Une crampe à la jambe.
+cosmetic|adj.|cosmétique|Cosmetic surgery.|La chirurgie esthétique.
+cynical|adj.|cynique|Don't be cynical.|Ne sois pas cynique.
+seldom|adv.|rarement|I seldom go out.|Je sors rarement.
+periodic|adj.|périodique|Periodic checks.|Des vérifications périodiques.
+mainstream|adj.|grand public|Mainstream media.|Les médias grand public.
+appeal|n.|appel, attrait|The appeal of the city.|L'attrait de la ville.
+superior|adj.|supérieur|Superior quality.|Une qualité supérieure.
+hop|v.|sauter à cloche-pied|Hop on one foot.|Saute sur un pied.
+command|n.|commande, ordre|At your command.|À vos ordres.
+smack|v.|frapper, taper|Smack the table.|Taper sur la table.
+humidity|n.|humidité|High humidity.|Un taux d'humidité élevé.
+infect|v.|infecter|The wound got infected.|La plaie s'est infectée.
+kindergarten|n.|maternelle|My son is in kindergarten.|Mon fils est à la maternelle.
+dubious|adj.|douteux|A dubious claim.|Une affirmation douteuse.
+dormitory|n.|résidence étudiante, dortoir|A college dormitory.|Une résidence étudiante.
+apparatus|n.|appareil, dispositif|Breathing apparatus.|Un appareil respiratoire.
+wrapping|n.|emballage|Gift wrapping.|L'emballage cadeau.
+hygiene|n.|hygiène|Personal hygiene.|L'hygiène personnelle.
+deliberately|adv.|délibérément|He did it deliberately.|Il l'a fait exprès.
+installment|n.|versement|Pay in installments.|Payer en plusieurs versements.
+pave|v.|paver|Pave the way.|Ouvrir la voie.
+journal|n.|revue, journal|A scientific journal.|Une revue scientifique.
+bay|n.|baie|A beautiful bay.|Une belle baie.
+panorama|n.|panorama|A stunning panorama.|Un panorama époustouflant.
+plaintiff|n.|demandeur, plaignant|The plaintiff won.|Le plaignant a gagné.
+unrest|n.|troubles, agitation|Social unrest.|Des troubles sociaux.
+inclusion|n.|inclusion|Social inclusion.|L'inclusion sociale.
+woodland|n.|région boisée|A walk in the woodland.|Une promenade dans les bois.
+humiliate|v.|humilier|Don't humiliate him.|Ne l'humilie pas.
+nickname|n.|surnom|What's your nickname?|Quel est ton surnom ?
+pending|adj.|en attente|Pending approval.|En attente d'approbation.
+occurrence|n.|occurrence, fait|A rare occurrence.|Un fait rare.
+perceive|v.|percevoir|How do you perceive it?|Comment le perçois-tu ?
+chilly|adj.|frisquet|It's chilly tonight.|Il fait frisquet ce soir.
+cottage cheese|n.|fromage cottage|Low-fat cottage cheese.|Du fromage cottage léger.
+regime|n.|régime (politique)|A military regime.|Un régime militaire.
+diner|n.|petit restaurant, client|An old-fashioned diner.|Un vieux casse-croûte.
+goods|n.|marchandises, biens|Consumer goods.|Les biens de consommation.
+violence|n.|violence|Domestic violence.|La violence conjugale.
+chorus|n.|refrain, chœur|Sing the chorus.|Chante le refrain.
+fascinate|v.|fasciner|Space fascinates me.|L'espace me fascine.
+breast|n.|sein, poitrine|Chicken breast.|De la poitrine de poulet.
+tan|n.|bronzage|A nice tan.|Un beau bronzage.
+orphan|n.|orphelin|An orphan child.|Un enfant orphelin.
+furnish|v.|meubler|A furnished apartment.|Un appartement meublé.
+knob|n.|bouton, poignée|A door knob.|Une poignée de porte.
+realistic|adj.|réaliste|Be realistic.|Sois réaliste.
+worldly|adj.|matériel, expérimenté|Worldly goods.|Les biens matériels.
+lotion|n.|lotion|Sun lotion.|De la crème solaire.
+patiently|adv.|patiemment|Wait patiently.|Attends patiemment.
+slum|n.|bidonville|Living in slums.|Vivre dans des bidonvilles.
+grid|n.|grille, réseau|The power grid.|Le réseau électrique.
+hardware|n.|quincaillerie, matériel|A hardware store.|Une quincaillerie.
+ridiculous|adj.|ridicule|That's ridiculous!|C'est ridicule !
+meantime|n.|entre-temps|In the meantime.|Entre-temps.
+matching|adj.|assorti|Matching shoes.|Des chaussures assorties.
+sequel|n.|suite (film)|The sequel was better.|La suite était meilleure.
+stray|adj.|errant|A stray dog.|Un chien errant.
+swap|v.|échanger|Let's swap seats.|Échangeons nos places.
+infant|n.|nourrisson|An infant seat.|Un siège pour nourrisson.
+tickle|v.|chatouiller|Stop tickling me!|Arrête de me chatouiller !
+pregnancy|n.|grossesse|A healthy pregnancy.|Une grossesse en santé.
+colonel|n.|colonel|Colonel Smith.|Le colonel Smith.
+bias|n.|parti pris, biais|Without bias.|Sans parti pris.
+courtroom|n.|salle d'audience|Silence in the courtroom.|Silence dans la salle d'audience.
+homesick|adj.|qui s'ennuie de chez soi|I feel homesick.|Je m'ennuie de chez moi.
+fiscal|adj.|fiscal|The fiscal year.|L'exercice financier.
+surrender|v.|se rendre|The enemy surrendered.|L'ennemi s'est rendu.
+pineapple|n.|ananas|Fresh pineapple.|De l'ananas frais.
+extension|n.|prolongation, poste (tél.)|Extension 204.|Poste 204.
+annoyed|adj.|agacé|I'm annoyed.|Je suis agacé.
+cylinder|n.|cylindre|A gas cylinder.|Une bouteille de gaz.
+memorial|n.|mémorial, monument|A war memorial.|Un monument aux morts.
+unpleasant|adj.|désagréable|An unpleasant smell.|Une odeur désagréable.
+heating|n.|chauffage|Central heating.|Le chauffage central.
+installation|n.|installation|Free installation.|Installation gratuite.
+essence|n.|essence, fond|In essence.|Essentiellement.
+quote|v.|citer|Quote the author.|Cite l'auteur.
+first aid|n.|premiers soins|A first aid kit.|Une trousse de premiers soins.
+tulip|n.|tulipe|Ottawa's tulip festival.|Le festival des tulipes d'Ottawa.
+patrol|n.|patrouille|A police patrol.|Une patrouille de police.
+buffet|n.|buffet|An all-you-can-eat buffet.|Un buffet à volonté.
+revise|v.|réviser|Revise the text.|Révise le texte.
+molecule|n.|molécule|A water molecule.|Une molécule d'eau.
+stormy|adj.|orageux|Stormy weather.|Un temps orageux.
+vivid|adj.|vif, éclatant|A vivid memory.|Un souvenir vif.
+prestigious|adj.|prestigieux|A prestigious award.|Un prix prestigieux.
+transparent|adj.|transparent|A transparent process.|Un processus transparent.
+continuous|adj.|continu|Continuous rain.|Une pluie continue.
+manufacture|v.|fabriquer|They manufacture cars.|Ils fabriquent des voitures.
+embarrass|v.|embarrasser|Don't embarrass me.|Ne me fais pas honte.
+shopkeeper|n.|commerçant|A friendly shopkeeper.|Un commerçant sympathique.
+stranded|adj.|bloqué, coincé|Stranded at the airport.|Coincé à l'aéroport.
+external|adj.|externe|External hard drive.|Un disque dur externe.
+fatigue|n.|fatigue|Chronic fatigue.|La fatigue chronique.
+symbolic|adj.|symbolique|A symbolic gesture.|Un geste symbolique.
+cyber|adj.|cyber, informatique|Cyber security.|La cybersécurité.
+stew|n.|ragoût|Beef stew.|Du ragoût de bœuf.
+constitute|v.|constituer|Women constitute half the staff.|Les femmes constituent la moitié du personnel.
+abortion|n.|avortement|Abortion is a sensitive topic.|L'avortement est un sujet délicat.
+freely|adv.|librement|Speak freely.|Parle librement.
+retail|n.|commerce de détail|She works in retail.|Elle travaille dans le commerce de détail.
+freight|n.|fret, marchandises|A freight train.|Un train de marchandises.
+redundant|adj.|superflu, licencié|Redundant information.|De l'information superflue.
+surge|n.|poussée, hausse|A surge in demand.|Une hausse de la demande.
+storey|n.|étage (UK)|A two-storey house.|Une maison à deux étages.
+invention|n.|invention|A great invention.|Une grande invention.
+untidy|adj.|en désordre|An untidy desk.|Un bureau en désordre.
+paralyzed|adj.|paralysé|Paralyzed with fear.|Paralysé par la peur.
+eloquent|adj.|éloquent|An eloquent speech.|Un discours éloquent.
+quarrel|n.|querelle|A family quarrel.|Une querelle de famille.
+boundary|n.|limite, frontière|Set boundaries.|Fixe des limites.
+fur|n.|fourrure|A fur coat.|Un manteau de fourrure.
+moose|n.|orignal|We saw a moose.|Nous avons vu un orignal.
+extract|v.|extraire|Extract a tooth.|Extraire une dent.
+testify|v.|témoigner|Testify in court.|Témoigner au tribunal.
+civilization|n.|civilisation|Ancient civilizations.|Les civilisations anciennes.
+hydrogen|n.|hydrogène|Hydrogen fuel.|Le carburant à l'hydrogène.
+chick|n.|poussin|A yellow chick.|Un poussin jaune.
+corridor|n.|couloir|A long corridor.|Un long couloir.
+stepmother|n.|belle-mère|Her stepmother.|Sa belle-mère.
+motive|n.|mobile, motif|A motive for the crime.|Un mobile pour le crime.
+approval|n.|approbation|We need approval.|Il nous faut l'approbation.
+indicator|n.|indicateur|An economic indicator.|Un indicateur économique.
+provincial|adj.|provincial|Provincial government.|Le gouvernement provincial.
+tragic|adj.|tragique|A tragic accident.|Un accident tragique.
+encounter|n.|rencontre|A chance encounter.|Une rencontre fortuite.
+smoothly|adv.|en douceur|Everything went smoothly.|Tout s'est bien passé.
+paperwork|n.|paperasse|Too much paperwork.|Trop de paperasse.
+seatbelt|n.|ceinture de sécurité|Buckle your seatbelt.|Boucle ta ceinture.
+dramatically|adv.|de façon spectaculaire|Prices rose dramatically.|Les prix ont grimpé en flèche.
+restore|v.|restaurer, rétablir|Restore power.|Rétablir le courant.
+sleet|n.|grésil|Rain and sleet.|De la pluie et du grésil.
+hood|n.|capuchon, capot|Open the hood.|Ouvre le capot.
+ashamed|adj.|honteux|I'm ashamed of myself.|J'ai honte de moi.
+descent|n.|descente, origine|Of French descent.|D'origine française.
+fountain|n.|fontaine|A water fountain.|Une fontaine d'eau.
+icon|n.|icône|Click the icon.|Clique sur l'icône.
+grave|n.|tombe|Visit the grave.|Visiter la tombe.
+pudding|n.|pouding|Chocolate pudding.|Du pouding au chocolat.
+satisfaction|n.|satisfaction|Customer satisfaction.|La satisfaction de la clientèle.
+league|n.|ligue|The National Hockey League.|La Ligue nationale de hockey.
+relieve|v.|soulager|Relieve the pain.|Soulager la douleur.
+onset|n.|début, apparition|The onset of winter.|L'arrivée de l'hiver.
+scrub|v.|frotter|Scrub the floor.|Frotte le plancher.
+triangle|n.|triangle|Draw a triangle.|Dessine un triangle.
+canal|n.|canal|The Lachine Canal.|Le canal de Lachine.
+moderate|adj.|modéré|Moderate exercise.|Un exercice modéré.
+inspector|n.|inspecteur|A police inspector.|Un inspecteur de police.
+unity|n.|unité|National unity.|L'unité nationale.
+sob|v.|sangloter|She sobbed.|Elle sanglotait.
+crush|v.|écraser|Crush the garlic.|Écrase l'ail.
+trademark|n.|marque de commerce|A registered trademark.|Une marque déposée.
+interactive|adj.|interactif|An interactive map.|Une carte interactive.
+unload|v.|décharger|Unload the truck.|Décharge le camion.
+assert|v.|affirmer|He asserted his rights.|Il a fait valoir ses droits.
+enlarge|v.|agrandir|Enlarge the photo.|Agrandis la photo.
+gravy|n.|sauce brune|Turkey and gravy.|De la dinde et de la sauce.
+illusion|n.|illusion|An optical illusion.|Une illusion d'optique.
+sew|v.|coudre|Sew a button.|Coudre un bouton.
+educator|n.|éducateur|A dedicated educator.|Un éducateur dévoué.
+venture|n.|entreprise, aventure|A joint venture.|Une coentreprise.
+optical|adj.|optique|An optical illusion.|Une illusion d'optique.
+refreshing|adj.|rafraîchissant|A refreshing drink.|Une boisson rafraîchissante.
+obey|v.|obéir|Obey the rules.|Obéis aux règles.
+bible|n.|bible|The Holy Bible.|La Sainte Bible.
+discipline|n.|discipline|Self-discipline.|L'autodiscipline.
+psychological|adj.|psychologique|Psychological stress.|Le stress psychologique.
+majority|n.|majorité|The majority agreed.|La majorité était d'accord.
+openly|adv.|ouvertement|Speak openly.|Parler ouvertement.
+petrol|n.|essence (UK)|Fill up with petrol.|Faire le plein d'essence.
+terrace|n.|terrasse|A sunny terrace.|Une terrasse ensoleillée.
+shield|n.|bouclier|A protective shield.|Un bouclier protecteur.
+lump|n.|bosse, morceau|A lump of sugar.|Un morceau de sucre.
+workplace|n.|lieu de travail|Workplace safety.|La sécurité au travail.
+junk|n.|camelote, cochonneries|Junk food.|La malbouffe.
+phase|n.|phase|The first phase.|La première phase.
+ease|n.|aisance, facilité|With ease.|Avec aisance.
+orchard|n.|verger|An apple orchard.|Un verger de pommiers.
+longtime|adj.|de longue date|A longtime friend.|Un ami de longue date.
+maneuver|n.|manœuvre|A risky maneuver.|Une manœuvre risquée.
+ideally|adv.|idéalement|Ideally, we'd leave early.|Idéalement, on partirait tôt.
+refresh|v.|rafraîchir|Refresh the page.|Actualise la page.
+methodology|n.|méthodologie|Research methodology.|La méthodologie de recherche.
+snatch|v.|arracher|He snatched my bag.|Il m'a arraché mon sac.
+cradle|n.|berceau|The baby's cradle.|Le berceau du bébé.
+moth|n.|papillon de nuit|A moth near the light.|Un papillon de nuit près de la lumière.
+pointless|adj.|inutile|It's pointless.|C'est inutile.
+payable|adj.|payable|Payable on delivery.|Payable à la livraison.
+chaos|n.|chaos|Total chaos.|Le chaos total.
+jelly|n.|gelée|Peanut butter and jelly.|Beurre d'arachide et confiture.
+dilemma|n.|dilemme|A moral dilemma.|Un dilemme moral.
+snore|v.|ronfler|He snores loudly.|Il ronfle fort.
+milkshake|n.|lait frappé|A chocolate milkshake.|Un lait frappé au chocolat.
+dump|v.|jeter, larguer|She dumped him.|Elle l'a laissé tomber.
+dwell|v.|habiter, s'attarder|Don't dwell on the past.|Ne t'attarde pas sur le passé.
+supposedly|adv.|soi-disant|Supposedly free.|Soi-disant gratuit.
+screwdriver|n.|tournevis|Pass me the screwdriver.|Passe-moi le tournevis.
+invasion|n.|invasion|An invasion of privacy.|Une atteinte à la vie privée.
+shorts|n.|short|A pair of shorts.|Un short.
+phenomenon|n.|phénomène|A natural phenomenon.|Un phénomène naturel.
+slavery|n.|esclavage|The abolition of slavery.|L'abolition de l'esclavage.
+glimpse|n.|aperçu|A glimpse of the sea.|Un aperçu de la mer.
+magical|adj.|magique|A magical evening.|Une soirée magique.
+constraint|n.|contrainte|Time constraints.|Des contraintes de temps.
+fighter|n.|combattant|A fighter jet.|Un avion de chasse.
+absurd|adj.|absurde|That's absurd!|C'est absurde !
+mutual|adj.|mutuel, réciproque|Mutual respect.|Le respect mutuel.
+fingerprint|n.|empreinte digitale|Fingerprints on the glass.|Des empreintes sur le verre.
+blend|v.|mélanger|Blend the fruit.|Mixe les fruits.
+flesh|n.|chair|Flesh and blood.|La chair et le sang.
+forum|n.|forum|An online forum.|Un forum en ligne.
+boost|v.|stimuler, augmenter|Boost your energy.|Augmente ton énergie.
+utmost|adj.|le plus grand|Of the utmost importance.|De la plus haute importance.
+recommendation|n.|recommandation|A letter of recommendation.|Une lettre de recommandation.
+furthermore|adv.|de plus|Furthermore, it's cheap.|De plus, ce n'est pas cher.
+productivity|n.|productivité|Increase productivity.|Augmenter la productivité.
+jazz|n.|jazz|A jazz festival.|Un festival de jazz.
+salesperson|n.|vendeur|Ask a salesperson.|Demande à un vendeur.
+hostage|n.|otage|They took hostages.|Ils ont pris des otages.
+corrupt|adj.|corrompu|A corrupt official.|Un fonctionnaire corrompu.
+frown|v.|froncer les sourcils|Don't frown.|Ne fronce pas les sourcils.
+productive|adj.|productif|A productive day.|Une journée productive.
+alert|adj.|alerte, vigilant|Stay alert.|Reste vigilant.
+curiosity|n.|curiosité|Out of curiosity.|Par curiosité.
+transformation|n.|transformation|A complete transformation.|Une transformation complète.
+sharply|adv.|brusquement, fortement|Prices rose sharply.|Les prix ont fortement augmenté.
+deteriorate|v.|se détériorer|His health deteriorated.|Sa santé s'est détériorée.
+trailer|n.|bande-annonce, remorque|The movie trailer.|La bande-annonce du film.
+strap|n.|courroie, bretelle|A watch strap.|Un bracelet de montre.
+stack|n.|pile|A stack of papers.|Une pile de papiers.
+trespass|v.|entrer sans autorisation|No trespassing.|Défense d'entrer.
+fraction|n.|fraction|A fraction of the cost.|Une fraction du coût.
+ambulance|n.|ambulance|Call an ambulance!|Appelle une ambulance !
+workout|n.|séance d'entraînement|A morning workout.|Un entraînement matinal.
+frosting|n.|glaçage|Chocolate frosting.|Un glaçage au chocolat.
+capsule|n.|capsule, gélule|A vitamin capsule.|Une gélule de vitamines.
+proceed|v.|procéder, continuer|Please proceed to gate 5.|Veuillez vous rendre à la porte 5.
+yearn|v.|aspirer à|Yearn for peace.|Aspirer à la paix.
+conceive|v.|concevoir|Hard to conceive.|Difficile à concevoir.
+magician|n.|magicien|A talented magician.|Un magicien talentueux.
+relaxing|adj.|relaxant|A relaxing bath.|Un bain relaxant.
+teammate|n.|coéquipier|My teammates.|Mes coéquipiers.
+exhibit|n.|pièce exposée, exposition|A museum exhibit.|Une exposition au musée.
+injection|n.|injection, piqûre|A flu injection.|Un vaccin contre la grippe.
+viable|adj.|viable|A viable option.|Une option viable.
+part-time|adj.|à temps partiel|A part-time job.|Un emploi à temps partiel.
+humanity|n.|humanité|A crime against humanity.|Un crime contre l'humanité.
+gaming|n.|jeux vidéo|Online gaming.|Les jeux en ligne.
+infrastructure|n.|infrastructure|Public infrastructure.|Les infrastructures publiques.
+gravel|n.|gravier|A gravel road.|Un chemin de gravier.
+consecutive|adj.|consécutif|Three consecutive days.|Trois jours consécutifs.
+guideline|n.|directive, ligne directrice|Follow the guidelines.|Suis les directives.
+mount|v.|monter, augmenter|Pressure is mounting.|La pression monte.
+spelling|n.|orthographe|Check your spelling.|Vérifie ton orthographe.
+loop|n.|boucle|In the loop.|Au courant.
+overtime|n.|heures supplémentaires|Work overtime.|Faire des heures supplémentaires.
+vertical|adj.|vertical|A vertical line.|Une ligne verticale.
+unsafe|adj.|dangereux|Unsafe conditions.|Des conditions dangereuses.
+stake|n.|enjeu, piquet|What's at stake?|Quel est l'enjeu ?
+absence|n.|absence|I noticed your absence.|J'ai remarqué ton absence.
+informal|adj.|informel, familier|Informal language.|Le langage familier.
+crocodile|n.|crocodile|A huge crocodile.|Un énorme crocodile.
+asset|n.|atout, actif|She's an asset to the team.|C'est un atout pour l'équipe.
+precise|adj.|précis|A precise answer.|Une réponse précise.
+concise|adj.|concis|Be concise.|Sois concis.
+sentimental|adj.|sentimental|Sentimental value.|Une valeur sentimentale.
+disappoint|v.|décevoir|Don't disappoint me.|Ne me déçois pas.
+fierce|adj.|féroce|A fierce storm.|Une violente tempête.
+simplicity|n.|simplicité|The beauty of simplicity.|La beauté de la simplicité.
+flip|v.|retourner|Flip the pancake.|Retourne la crêpe.
+resemble|v.|ressembler|You resemble your mother.|Tu ressembles à ta mère.
+interval|n.|intervalle, entracte|At regular intervals.|À intervalles réguliers.
+deviation|n.|écart|A small deviation.|Un léger écart.
+symphony|n.|symphonie|A Beethoven symphony.|Une symphonie de Beethoven.
+allocate|v.|allouer|Allocate more time.|Prévois plus de temps.
+disapprove|v.|désapprouver|My parents disapprove.|Mes parents désapprouvent.
+prestige|n.|prestige|A school with prestige.|Une école prestigieuse.
+lawsuit|n.|poursuite, procès|They filed a lawsuit.|Ils ont intenté une poursuite.
+killer|n.|tueur|A serial killer.|Un tueur en série.
+texture|n.|texture|A smooth texture.|Une texture lisse.
+alley|n.|ruelle|A dark alley.|Une ruelle sombre.
+entertainer|n.|artiste de spectacle|A talented entertainer.|Un artiste talentueux.
+cautious|adj.|prudent|Be cautious.|Sois prudent.
+resemblance|n.|ressemblance|A strong resemblance.|Une forte ressemblance.
+veteran|n.|ancien combattant, vétéran|A war veteran.|Un ancien combattant.
+statistic|n.|statistique|A shocking statistic.|Une statistique choquante.
+deficit|n.|déficit|A budget deficit.|Un déficit budgétaire.
+paddle|n.|pagaie|Grab a paddle.|Prends une pagaie.
+collapse|v.|s'effondrer|The bridge collapsed.|Le pont s'est effondré.
+inhabitant|n.|habitant|The inhabitants of the island.|Les habitants de l'île.
+orderly|adj.|ordonné|An orderly line.|Une file ordonnée.
+stability|n.|stabilité|Financial stability.|La stabilité financière.
+pedestrian|n.|piéton|Pedestrians only.|Réservé aux piétons.
+jogging|n.|jogging|Jogging is good exercise.|Le jogging est un bon exercice.
+correction|n.|correction|Make corrections.|Fais des corrections.
+backpack|n.|sac à dos|Pack your backpack.|Prépare ton sac à dos.
+dial|v.|composer (numéro)|Dial 911.|Compose le 911.
+well-being|n.|bien-être|Mental well-being.|Le bien-être mental.
+interruption|n.|interruption|Sorry for the interruption.|Désolé de vous interrompre.
+trace|n.|trace|Without a trace.|Sans laisser de traces.
+meditation|n.|méditation|Daily meditation.|La méditation quotidienne.
+embark|v.|s'embarquer|Embark on a journey.|Se lancer dans un voyage.
+contrast|n.|contraste|In contrast.|En revanche.
+dual|adj.|double|Dual citizenship.|La double nationalité.
+locate|v.|localiser|Locate the exit.|Trouve la sortie.
+integral|adj.|intégral, essentiel|An integral part.|Une partie intégrante.
+legacy|n.|héritage, legs|A lasting legacy.|Un héritage durable.
+misery|n.|misère|Put him out of his misery.|Abrège ses souffrances.
+evidently|adv.|manifestement|Evidently, he forgot.|Manifestement, il a oublié.
+shrink|v.|rétrécir|My sweater shrank.|Mon chandail a rétréci.
+gathering|n.|rassemblement|A family gathering.|Une réunion de famille.
+maid|n.|femme de chambre|A hotel maid.|Une femme de chambre.
+newcomer|n.|nouvel arrivant|Welcome, newcomers.|Bienvenue aux nouveaux arrivants.
+mold|n.|moisissure, moule|Mold on the bread.|De la moisissure sur le pain.
+accidentally|adv.|accidentellement|I accidentally deleted it.|Je l'ai supprimé par accident.
+ransom|n.|rançon|Pay the ransom.|Payer la rançon.
+freshman|n.|étudiant de première année|A college freshman.|Un étudiant de première année.
+housekeeper|n.|femme de ménage|The hotel housekeeper.|La femme de chambre.
+programmer|n.|programmeur|A computer programmer.|Un programmeur.
+veil|n.|voile|A wedding veil.|Un voile de mariée.
+intensity|n.|intensité|High intensity.|Haute intensité.
+biological|adj.|biologique|Biological parents.|Les parents biologiques.
+unfriendly|adj.|hostile, peu aimable|An unfriendly dog.|Un chien peu amical.
+insufficient|adj.|insuffisant|Insufficient funds.|Fonds insuffisants.
+anticipate|v.|anticiper, prévoir|We anticipate delays.|Nous prévoyons des retards.
+subscribe|v.|s'abonner|Subscribe to the channel.|Abonne-toi à la chaîne.
+crouch|v.|s'accroupir|She crouched down.|Elle s'est accroupie.
+dairy|n.|produits laitiers|Dairy products.|Les produits laitiers.
+fright|n.|frayeur|You gave me a fright.|Tu m'as fait peur.
+astonishing|adj.|étonnant|An astonishing result.|Un résultat étonnant.
+surgical|adj.|chirurgical|A surgical mask.|Un masque chirurgical.
+tick|v.|faire tic-tac, cocher|Tick the box.|Coche la case.
+delightful|adj.|charmant, délicieux|A delightful evening.|Une soirée charmante.
+climber|n.|grimpeur|A mountain climber.|Un alpiniste.
+photographer|n.|photographe|A wedding photographer.|Un photographe de mariage.
+diplomat|n.|diplomate|A senior diplomat.|Un diplomate de haut rang.
+output|n.|production, rendement|Daily output.|La production quotidienne.
+swift|adj.|rapide|A swift response.|Une réponse rapide.
+scholar|n.|érudit|A respected scholar.|Un érudit respecté.
+cone|n.|cône, cornet|An ice cream cone.|Un cornet de crème glacée.
+alliance|n.|alliance|A military alliance.|Une alliance militaire.
+robbery|n.|vol, braquage|An armed robbery.|Un vol à main armée.
+herd|n.|troupeau|A herd of cows.|Un troupeau de vaches.
+motto|n.|devise|Our motto.|Notre devise.
+flush|v.|tirer la chasse|Flush the toilet.|Tire la chasse d'eau.
+inmate|n.|détenu|Prison inmates.|Les détenus.
+sauna|n.|sauna|Relax in the sauna.|Se détendre au sauna.
+ballot|n.|bulletin de vote|Cast your ballot.|Dépose ton bulletin de vote.
+gesture|n.|geste|A kind gesture.|Un geste gentil.
+heartbroken|adj.|le cœur brisé|She was heartbroken.|Elle avait le cœur brisé.
+glorious|adj.|glorieux, splendide|Glorious weather.|Un temps splendide.
+parrot|n.|perroquet|A talking parrot.|Un perroquet qui parle.
+teamwork|n.|travail d'équipe|Great teamwork.|Un excellent travail d'équipe.
+dough|n.|pâte|Pizza dough.|De la pâte à pizza.
+assembly|n.|assemblée, montage|The National Assembly.|L'Assemblée nationale.
+eyesight|n.|vue|Poor eyesight.|Une mauvaise vue.
+sideways|adv.|de côté|Look sideways.|Regarder de côté.
+consumption|n.|consommation|Energy consumption.|La consommation d'énergie.
+vocal|adj.|vocal|Vocal cords.|Les cordes vocales.
+scarcely|adv.|à peine|Scarcely enough.|À peine assez.
+microphone|n.|microphone|Speak into the microphone.|Parle dans le micro.
+oxygen|n.|oxygène|Oxygen mask.|Un masque à oxygène.
+presidency|n.|présidence|During his presidency.|Pendant sa présidence.
+concentration|n.|concentration|Loss of concentration.|Une perte de concentration.
+tailor|n.|tailleur|A skilled tailor.|Un tailleur habile.
+equation|n.|équation|Solve the equation.|Résous l'équation.
+attraction|n.|attraction|A tourist attraction.|Une attraction touristique.
+narrowly|adv.|de justesse|We narrowly won.|Nous avons gagné de justesse.
+defensive|adj.|défensif|Don't be defensive.|Ne sois pas sur la défensive.
+immigrant|n.|immigrant|Immigrants built this city.|Les immigrants ont bâti cette ville.
+stepfather|n.|beau-père|My stepfather is kind.|Mon beau-père est gentil.
+corpse|n.|cadavre|They found a corpse.|Ils ont trouvé un cadavre.
+patch|n.|pièce, parcelle|A vegetable patch.|Un petit potager.
+contented|adj.|satisfait, content|A contented cat.|Un chat repu.
+comet|n.|comète|A bright comet.|Une comète brillante.
+wasteful|adj.|gaspilleur|Wasteful spending.|Des dépenses inutiles.
+gasp|v.|haleter, avoir le souffle coupé|She gasped in surprise.|Elle a eu le souffle coupé de surprise.
+dean|n.|doyen|The dean of the faculty.|Le doyen de la faculté.
+hull|n.|coque|The hull of the ship.|La coque du navire.
+legislation|n.|législation|New legislation.|Une nouvelle législation.
+heap|n.|tas|A heap of clothes.|Un tas de vêtements.
+eternal|adj.|éternel|Eternal love.|L'amour éternel.
+simultaneously|adv.|simultanément|Two things simultaneously.|Deux choses en même temps.
+spectator|n.|spectateur|Thousands of spectators.|Des milliers de spectateurs.
+collision|n.|collision|A head-on collision.|Une collision frontale.
+truce|n.|trêve|A temporary truce.|Une trêve temporaire.
+barrel|n.|baril, tonneau|A barrel of oil.|Un baril de pétrole.
+rebellion|n.|rébellion|An armed rebellion.|Une rébellion armée.
+waiting room|n.|salle d'attente|The waiting room is full.|La salle d'attente est pleine.
+burial|n.|enterrement|A quiet burial.|Un enterrement discret.
+publisher|n.|éditeur|A book publisher.|Un éditeur de livres.
+accelerate|v.|accélérer|The car accelerated.|La voiture a accéléré.
+refreshments|n.|rafraîchissements|Refreshments will be served.|Des rafraîchissements seront servis.
+distinct|adj.|distinct|Two distinct groups.|Deux groupes distincts.
+villa|n.|villa|A seaside villa.|Une villa en bord de mer.
+missile|n.|missile|A missile attack.|Une attaque de missiles.
+prosperity|n.|prospérité|Peace and prosperity.|La paix et la prospérité.
+fairy|n.|fée|A fairy tale.|Un conte de fées.
+influence|n.|influence|A bad influence.|Une mauvaise influence.
+skip|v.|sauter, sécher|Skip breakfast.|Sauter le déjeuner.
+govern|v.|gouverner|Govern the country.|Gouverner le pays.
+postal|adj.|postal|Postal code.|Code postal.
+squad|n.|escouade, équipe|A police squad.|Une escouade policière.
+feat|n.|exploit|An amazing feat.|Un exploit incroyable.
+hedge|n.|haie|Trim the hedge.|Taille la haie.
+enroll|v.|s'inscrire|Enroll in a course.|S'inscrire à un cours.
+turmoil|n.|tourmente|In turmoil.|En pleine tourmente.
+crossing|n.|passage, traversée|A pedestrian crossing.|Un passage pour piétons.
+prosecutor|n.|procureur|The crown prosecutor.|Le procureur de la Couronne.
+applicant|n.|candidat|Many applicants.|De nombreux candidats.
+forthcoming|adj.|à venir|The forthcoming election.|L'élection à venir.
+execute|v.|exécuter|Execute the plan.|Exécute le plan.
+merely|adv.|simplement, seulement|It's merely a suggestion.|Ce n'est qu'une suggestion.
+corporation|n.|société, entreprise|A large corporation.|Une grande société.
+slippery|adj.|glissant|Slippery when wet.|Glissant lorsque mouillé.
+memorize|v.|mémoriser|Memorize these words.|Mémorise ces mots.
+graphic|adj.|graphique, explicite|Graphic design.|Le graphisme.
+observer|n.|observateur|An independent observer.|Un observateur indépendant.
+ministry|n.|ministère|The Ministry of Health.|Le ministère de la Santé.
+bachelor|n.|célibataire, bachelier|A bachelor's degree.|Un baccalauréat (diplôme).
+rainfall|n.|précipitations|Heavy rainfall.|De fortes précipitations.
+autograph|n.|autographe|Can I have your autograph?|Puis-je avoir votre autographe ?
+pastry|n.|pâtisserie|French pastry.|La pâtisserie française.
+hiking|n.|randonnée|Hiking boots.|Des bottes de randonnée.
+invaluable|adj.|inestimable|Invaluable help.|Une aide inestimable.
+remains|n.|restes, vestiges|Ancient remains.|Des vestiges anciens.
+uproar|n.|tumulte|Public uproar.|Un tollé public.
+trigger|v.|déclencher|Trigger an alarm.|Déclencher une alarme.
+restrict|v.|restreindre|Restrict access.|Restreindre l'accès.
+lantern|n.|lanterne|A paper lantern.|Une lanterne en papier.
+immune|adj.|immunisé|The immune system.|Le système immunitaire.
+courier|n.|messager, coursier|Send it by courier.|Envoie-le par messager.
+inquire|v.|se renseigner|Inquire within.|Renseignez-vous à l'intérieur.
+aggressive|adj.|agressif|An aggressive dog.|Un chien agressif.
+peer|n.|pair, camarade|Peer pressure.|La pression des pairs.
+knit|v.|tricoter|She knits sweaters.|Elle tricote des chandails.
+stroll|n.|promenade|A stroll in the park.|Une promenade au parc.
+establishment|n.|établissement|A dining establishment.|Un établissement de restauration.
+diaper|n.|couche|Change the diaper.|Change la couche.
+prosperous|adj.|prospère|A prosperous town.|Une ville prospère.
+origin|n.|origine|Country of origin.|Le pays d'origine.
+lace|n.|dentelle, lacet|Tie your laces.|Attache tes lacets.
+founder|n.|fondateur|The company's founder.|Le fondateur de l'entreprise.
+holy|adj.|saint, sacré|A holy place.|Un lieu sacré.
+middle-aged|adj.|d'âge mûr|A middle-aged man.|Un homme d'âge mûr.
+wasp|n.|guêpe|A wasp nest.|Un nid de guêpes.
+juicy|adj.|juteux|A juicy steak.|Un steak juteux.
+serial|adj.|en série|A serial number.|Un numéro de série.
+paw|n.|patte|The dog's paw.|La patte du chien.
+warranty|n.|garantie|A two-year warranty.|Une garantie de deux ans.
+decisive|adj.|décisif|A decisive moment.|Un moment décisif.
+chapel|n.|chapelle|A small chapel.|Une petite chapelle.
+spinach|n.|épinards|Fresh spinach.|Des épinards frais.
+proceeds|n.|recettes, produit|The proceeds go to charity.|Les profits vont à une œuvre de charité.
+conviction|n.|conviction, condamnation|A strong conviction.|Une forte conviction.
+postcard|n.|carte postale|Send a postcard.|Envoie une carte postale.
+conquer|v.|conquérir|Conquer your fears.|Surmonte tes peurs.
+fragile|adj.|fragile|Handle with care, fragile.|Fragile, manipuler avec soin.
+mankind|n.|humanité|A giant leap for mankind.|Un pas de géant pour l'humanité.
+insane|adj.|fou, dément|That's insane!|C'est de la folie !
+magnetic|adj.|magnétique|A magnetic field.|Un champ magnétique.
+slogan|n.|slogan|A catchy slogan.|Un slogan accrocheur.
+carve|v.|sculpter, découper|Carve the turkey.|Découpe la dinde.
+prior|adj.|préalable|Prior experience.|Une expérience préalable.
+valid|adj.|valide|A valid passport.|Un passeport valide.
+baseball|n.|baseball|Let's watch baseball.|Regardons le baseball.
+seaside|n.|bord de mer|A seaside town.|Une ville côtière.
+semester|n.|semestre|The fall semester.|La session d'automne.
+graze|v.|brouter|Cows graze in the field.|Les vaches broutent dans le champ.
+extensive|adj.|vaste, considérable|Extensive damage.|Des dégâts considérables.
+theft|n.|vol|Car theft.|Le vol de voiture.
+mileage|n.|kilométrage|Low mileage.|Un faible kilométrage.
+fort|n.|fort|An old fort.|Un vieux fort.
+panic|n.|panique|Don't panic!|Pas de panique !
+incomplete|adj.|incomplet|An incomplete form.|Un formulaire incomplet.
+spray|n.|vaporisateur, jet|Hair spray.|De la fixatif en aérosol.
+footprint|n.|empreinte de pas|Footprints in the snow.|Des traces de pas dans la neige.
+soak|v.|tremper|Soak the beans.|Fais tremper les fèves.
+subtitle|n.|sous-titre|Watch with subtitles.|Regarder avec les sous-titres.
+photography|n.|photographie|I love photography.|J'adore la photographie.
+feast|n.|festin|A holiday feast.|Un festin des Fêtes.
+damp|adj.|humide|A damp basement.|Un sous-sol humide.
+paycheck|n.|chèque de paie|My first paycheck.|Ma première paie.
+nightlife|n.|vie nocturne|Montreal's nightlife.|La vie nocturne de Montréal.
+disappointing|adj.|décevant|A disappointing result.|Un résultat décevant.
+revolutionary|adj.|révolutionnaire|A revolutionary idea.|Une idée révolutionnaire.
+coordinate|v.|coordonner|Coordinate the team.|Coordonne l'équipe.
+punishment|n.|punition|A harsh punishment.|Une punition sévère.
+fragrance|n.|parfum, fragrance|A sweet fragrance.|Un doux parfum.
+worthless|adj.|sans valeur|It's worthless.|Ça ne vaut rien.
+unfamiliar|adj.|inconnu|An unfamiliar face.|Un visage inconnu.
+legend|n.|légende|An urban legend.|Une légende urbaine.
+triple|adj.|triple|A triple win.|Une triple victoire.
+raisin|n.|raisin sec|Raisin bread.|Du pain aux raisins.
+uneasy|adj.|mal à l'aise|I feel uneasy.|Je me sens mal à l'aise.
+attractive|adj.|attirant, séduisant|An attractive offer.|Une offre intéressante.
+verdict|n.|verdict|A guilty verdict.|Un verdict de culpabilité.
+heatwave|n.|canicule|A summer heatwave.|Une canicule estivale.
+vacancy|n.|poste vacant, chambre libre|No vacancy.|Complet.
+deeply|adv.|profondément|Deeply moved.|Profondément ému.
+denial|n.|déni, refus|He's in denial.|Il est dans le déni.
+forbidden|adj.|interdit|Forbidden fruit.|Le fruit défendu.
+determination|n.|détermination|Sheer determination.|Une pure détermination.
+mint|n.|menthe|Mint tea.|Du thé à la menthe.
+environmentally|adv.|écologiquement|Environmentally friendly.|Écologique.
+dramatic|adj.|spectaculaire|A dramatic change.|Un changement spectaculaire.
+dense|adj.|dense|A dense forest.|Une forêt dense.
+detective|n.|détective, enquêteur|A private detective.|Un détective privé.
+bodyguard|n.|garde du corps|The star's bodyguard.|Le garde du corps de la vedette.
+undoubtedly|adv.|sans aucun doute|Undoubtedly the best.|Sans aucun doute le meilleur.
+drought|n.|sécheresse|A long drought.|Une longue sécheresse.
+selfie|n.|égoportrait, selfie|Take a selfie.|Prends un égoportrait.
+oversee|v.|superviser|Oversee the project.|Superviser le projet.
+sheer|adj.|pur, total|Sheer luck.|Une pure chance.
+stubborn|adj.|têtu|As stubborn as a mule.|Têtu comme une mule.
+doorbell|n.|sonnette|Ring the doorbell.|Sonne à la porte.
+longing|n.|désir, nostalgie|A longing for home.|La nostalgie du pays.
+burglar|n.|cambrioleur|A burglar broke in.|Un cambrioleur est entré par effraction.
+lunchtime|n.|heure du dîner|See you at lunchtime.|À l'heure du dîner.
+dumb|adj.|bête|A dumb question.|Une question bête.
+shatter|v.|briser en éclats|The glass shattered.|Le verre a volé en éclats.
+swell|v.|enfler|My ankle swelled.|Ma cheville a enflé.
+thrilling|adj.|palpitant|A thrilling game.|Un match palpitant.
+opposition|n.|opposition|The opposition party.|Le parti de l'opposition.
+duration|n.|durée|For the duration of the trip.|Pour la durée du voyage.
+rebuild|v.|reconstruire|Rebuild the house.|Reconstruire la maison.
+ointment|n.|onguent, pommade|Apply the ointment.|Applique la pommade.
+canoe|n.|canot|We paddled the canoe.|Nous avons pagayé en canot.
+favorable|adj.|favorable|Favorable conditions.|Des conditions favorables.
+expansion|n.|expansion|A business expansion.|Une expansion de l'entreprise.
+diminish|v.|diminuer|The pain diminished.|La douleur a diminué.
+credibility|n.|crédibilité|He lost credibility.|Il a perdu sa crédibilité.
+bloom|v.|fleurir|The roses are blooming.|Les roses fleurissent.
+digest|v.|digérer|Hard to digest.|Difficile à digérer.
+doctrine|n.|doctrine|A military doctrine.|Une doctrine militaire.
+chimney|n.|cheminée|Smoke from the chimney.|De la fumée de la cheminée.
+reassure|v.|rassurer|She reassured me.|Elle m'a rassuré.
+camping|n.|camping|We go camping in July.|Nous faisons du camping en juillet.
+flight attendant|n.|agent de bord|Ask the flight attendant.|Demande à l'agent de bord.
+grip|n.|prise|Get a grip!|Ressaisis-toi !
+amazed|adj.|stupéfait|I was amazed.|J'étais stupéfait.
+devastating|adj.|dévastateur|A devastating fire.|Un incendie dévastateur.
+thigh|n.|cuisse|Chicken thighs.|Des cuisses de poulet.
+voyage|n.|voyage (en mer)|A long voyage.|Un long voyage en mer.
+solemn|adj.|solennel|A solemn promise.|Une promesse solennelle.
+stingy|adj.|radin|Don't be stingy.|Ne sois pas radin.
+bouquet|n.|bouquet|A bouquet of roses.|Un bouquet de roses.
+prairie|n.|prairie|The Canadian prairies.|Les Prairies canadiennes.
+lava|n.|lave|Hot lava.|De la lave brûlante.
+furious|adj.|furieux|She was furious.|Elle était furieuse.
+indigenous|adj.|autochtone|Indigenous peoples.|Les peuples autochtones.
+puppy|n.|chiot|A cute puppy.|Un chiot mignon.
+carriage|n.|carrosse, voiture|A horse-drawn carriage.|Une calèche.
+filling|n.|plombage, garniture|A tooth filling.|Un plombage.
+itchy|adj.|qui démange|My skin is itchy.|Ma peau me démange.
+custody|n.|garde, détention|Child custody.|La garde des enfants.
+reign|n.|règne|The Queen's reign.|Le règne de la reine.
+affordable|adj.|abordable|Affordable housing.|Des logements abordables.
+yield|v.|céder, rapporter|Yield to pedestrians.|Cède le passage aux piétons.
+dock|n.|quai|The boat is at the dock.|Le bateau est au quai.
+grim|adj.|sombre, sinistre|Grim news.|De sombres nouvelles.
+straightforward|adj.|simple, direct|A straightforward answer.|Une réponse simple.
+shuttle|n.|navette|An airport shuttle.|Une navette vers l'aéroport.
+masterpiece|n.|chef-d'œuvre|A true masterpiece.|Un véritable chef-d'œuvre.
+lobster|n.|homard|Fresh lobster.|Du homard frais.
+withstand|v.|résister à|Withstand the cold.|Résister au froid.
+arouse|v.|susciter|It aroused my curiosity.|Ça a éveillé ma curiosité.
+variable|n.|variable|Many variables.|Beaucoup de variables.
+resistance|n.|résistance|Resistance to change.|La résistance au changement.
+randomly|adv.|au hasard|Randomly selected.|Choisi au hasard.
+comedian|n.|humoriste|A stand-up comedian.|Un humoriste.
+milestone|n.|étape importante|A major milestone.|Une étape importante.
+locker|n.|casier|A school locker.|Un casier d'école.
+succession|n.|succession, série|In quick succession.|Coup sur coup.
+energetic|adj.|énergique|An energetic child.|Un enfant énergique.
+punctual|adj.|ponctuel|Be punctual.|Sois ponctuel.
+insult|n.|insulte|That's an insult.|C'est une insulte.
+delegate|n.|délégué|A union delegate.|Un délégué syndical.
+opener|n.|ouvre-boîte|A bottle opener.|Un décapsuleur.
+editor|n.|rédacteur, éditeur|The newspaper editor.|Le rédacteur en chef du journal.
+orientation|n.|orientation|New student orientation.|L'accueil des nouveaux étudiants.
+championship|n.|championnat|The world championship.|Le championnat du monde.
+queue|n.|file d'attente|Join the queue.|Fais la file.
+runway|n.|piste (avion)|The plane is on the runway.|L'avion est sur la piste.
+goalkeeper|n.|gardien de but|The goalkeeper saved it.|Le gardien l'a arrêté.
+interference|n.|ingérence, interférence|Radio interference.|Des interférences radio.
+textbook|n.|manuel scolaire|A math textbook.|Un manuel de maths.
+telescope|n.|télescope|Look through the telescope.|Regarde dans le télescope.
+faint|v.|s'évanouir|She fainted.|Elle s'est évanouie.
+pitch|n.|terrain, ton, argumentaire|A sales pitch.|Un argumentaire de vente.
+consideration|n.|considération|Take it into consideration.|Prends-le en considération.
+vain|adj.|vaniteux, vain|In vain.|En vain.
+solely|adv.|uniquement|Solely responsible.|Seul responsable.
+scatter|v.|disperser, éparpiller|Toys scattered everywhere.|Des jouets éparpillés partout.
+crossroads|n.|carrefour|At a crossroads.|À la croisée des chemins.
+expire|v.|expirer|My passport expired.|Mon passeport est expiré.
+participant|n.|participant|All participants.|Tous les participants.
+vessel|n.|navire, vaisseau|A blood vessel.|Un vaisseau sanguin.
+routine|n.|routine|Daily routine.|La routine quotidienne.
+roundabout|n.|rond-point|Take the roundabout.|Prends le rond-point.
+landlord|n.|propriétaire (location)|Call the landlord.|Appelle le propriétaire.
+swimsuit|n.|maillot de bain|A new swimsuit.|Un nouveau maillot de bain.
+revive|v.|ranimer|Revive the patient.|Ranimer le patient.
+handkerchief|n.|mouchoir (tissu)|A cotton handkerchief.|Un mouchoir en coton.
+campfire|n.|feu de camp|Sit around the campfire.|Asseyez-vous autour du feu de camp.
+rocky|adj.|rocheux|The Rocky Mountains.|Les montagnes Rocheuses.
+protocol|n.|protocole|Follow the protocol.|Suis le protocole.
+olive|n.|olive|Olive oil.|De l'huile d'olive.
+tone|n.|ton|Watch your tone.|Surveille ton ton.
+cracker|n.|craquelin|Cheese and crackers.|Du fromage et des craquelins.
+accusation|n.|accusation|A serious accusation.|Une accusation grave.
+hiccup|n.|hoquet|I have the hiccups.|J'ai le hoquet.
+oddly|adv.|bizarrement|Oddly enough.|Chose étrange.
+rust|n.|rouille|Rust on the car.|De la rouille sur la voiture.
+repay|v.|rembourser|Repay the loan.|Rembourser le prêt.
+blunt|adj.|émoussé, direct|To be blunt, no.|Pour être franc, non.
+engage|v.|engager, participer|Engage with the audience.|Interagir avec le public.
+charm|n.|charme|She has charm.|Elle a du charme.
+pandemic|n.|pandémie|A global pandemic.|Une pandémie mondiale.
+enforcement|n.|application (loi)|Law enforcement.|Les forces de l'ordre.
+briefcase|n.|porte-documents|A leather briefcase.|Un porte-documents en cuir.
+wrestling|n.|lutte|Pro wrestling.|La lutte professionnelle.
+cultivate|v.|cultiver|Cultivate the land.|Cultiver la terre.
+transportation|n.|transport|Public transportation.|Le transport public.
+fiber|n.|fibre|High in fiber.|Riche en fibres.
+frying pan|n.|poêle à frire|Heat the frying pan.|Fais chauffer la poêle.
+tackle|v.|s'attaquer à, plaquer|Tackle the problem.|S'attaquer au problème.
+significance|n.|importance|Historical significance.|L'importance historique.
+qualification|n.|qualification, diplôme|Job qualifications.|Les qualifications requises.
+deport|v.|expulser|He was deported.|Il a été expulsé.
+medication|n.|médicament|Take your medication.|Prends tes médicaments.
+haste|n.|hâte|Make haste.|Dépêche-toi.
+span|n.|durée, envergure|Attention span.|La capacité d'attention.
+investigator|n.|enquêteur|A private investigator.|Un enquêteur privé.
+manuscript|n.|manuscrit|An old manuscript.|Un vieux manuscrit.
+takeout|n.|mets à emporter|Let's get takeout.|Commandons des mets pour emporter.
+justice|n.|justice|Justice for all.|La justice pour tous.
+sue|v.|poursuivre en justice|I'll sue you!|Je vais te poursuivre !
+unbelievable|adj.|incroyable|That's unbelievable!|C'est incroyable !
+skinny|adj.|maigre|Skinny jeans.|Un jean ajusté.
+keen|adj.|enthousiaste, vif|I'm keen to learn.|J'ai très envie d'apprendre.
+actor|n.|acteur|A famous actor.|Un acteur célèbre.
+sovereignty|n.|souveraineté|National sovereignty.|La souveraineté nationale.
+documentary|n.|documentaire|A nature documentary.|Un documentaire animalier.
+wrongly|adv.|à tort|Wrongly accused.|Accusé à tort.
+wade|v.|patauger|Wade through the water.|Patauger dans l'eau.
+questionnaire|n.|questionnaire|Fill out the questionnaire.|Remplis le questionnaire.
+intuition|n.|intuition|Trust your intuition.|Fais confiance à ton intuition.
+blade|n.|lame|A sharp blade.|Une lame tranchante.
+acquisition|n.|acquisition|A major acquisition.|Une acquisition majeure.
+dental|adj.|dentaire|Dental care.|Les soins dentaires.
+constitution|n.|constitution|The Canadian Constitution.|La Constitution canadienne.
