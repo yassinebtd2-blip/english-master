@@ -29,7 +29,7 @@
   };
   let progress = store.get('enm-progress', {}); // { cat: { id: [box, due] } }
   let stats = store.get('enm-stats', { days: {} }); // { days: { 'YYYY-MM-DD': n } }
-  let settings = Object.assign({ accent: 'US', rate: 0.9, session: 20, autoSpeak: true, voiceUS: '', voiceUK: '' }, store.get('enm-settings', {}));
+  let settings = Object.assign({ accent: 'US', rate: 0.9, session: 20, autoSpeak: true, voiceUS: '', voiceUK: '', speakWhat: 'term', listenFr: true, listenEx: true, listenRepeat: false, listenGap: 2, listenWhich: 'todo' }, store.get('enm-settings', {}));
   const saveProgress = () => store.set('enm-progress', progress);
   const saveStats = () => store.set('enm-stats', stats);
   const saveSettings = () => store.set('enm-settings', settings);
@@ -147,6 +147,128 @@
   // L'accent d'une catégorie UK/US prime pour les idioms ; le choix global sert aux mots.
   const accentFor = (cat) => CATS[cat].accent || settings.accent;
 
+  // Lecture avec promesse (pour enchaîner les phrases en mode Écoute)
+  function frVoice() {
+    const all = synth ? synth.getVoices() : [];
+    const fr = all.filter((v) => /^fr[-_]/i.test(v.lang));
+    return fr.find((v) => /CA/i.test(v.lang)) || fr.find((v) => /google|natural|neural|premium/i.test(v.name)) || fr[0] || null;
+  }
+  function speakAsync(text, lang, accent) {
+    return new Promise((resolve) => {
+      if (!synth) return resolve();
+      const u = new SpeechSynthesisUtterance(text);
+      if (lang === 'fr') {
+        const v = frVoice();
+        if (v) u.voice = v;
+        u.lang = v ? v.lang : 'fr-CA';
+        u.rate = Math.min(1.1, settings.rate + 0.1);
+      } else {
+        const v = pickVoice(accent || settings.accent);
+        if (v) u.voice = v;
+        u.lang = v ? v.lang : (accent === 'UK' ? 'en-GB' : 'en-US');
+        u.rate = settings.rate;
+      }
+      let done = false;
+      const finish = () => { if (!done) { done = true; resolve(); } };
+      u.onend = finish;
+      u.onerror = finish;
+      // Sécurité : certains navigateurs n'envoient pas toujours « onend »
+      setTimeout(finish, 2000 + text.length * 180 / (u.rate || 1));
+      synth.speak(u);
+    });
+  }
+  const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+
+  // ---------- Reconnaissance vocale (micro) ----------
+  const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
+  const micSupported = !!SR;
+  let activeRec = null;
+  function listenOnce(accent) {
+    return new Promise((resolve, reject) => {
+      if (!SR) return reject(new Error('unsupported'));
+      if (activeRec) { try { activeRec.abort(); } catch (e) {} }
+      if (synth) synth.cancel();
+      const rec = new SR();
+      activeRec = rec;
+      rec.lang = accent === 'UK' ? 'en-GB' : 'en-US';
+      rec.interimResults = false;
+      rec.maxAlternatives = 5;
+      rec.continuous = false;
+      let got = false;
+      rec.onresult = (e) => {
+        got = true;
+        const alts = [];
+        for (let i = 0; i < e.results[0].length; i++) alts.push(e.results[0][i].transcript);
+        resolve(alts);
+      };
+      rec.onerror = (e) => { got = true; reject(new Error(e.error || 'error')); };
+      rec.onend = () => { activeRec = null; if (!got) reject(new Error('no-speech')); };
+      try { rec.start(); } catch (e) { reject(e); }
+    });
+  }
+  function stopMic() { if (activeRec) { try { activeRec.abort(); } catch (e) {} activeRec = null; } }
+
+  const CONTRACTIONS = { "n't": ' not', "'re": ' are', "'m": ' am', "'ll": ' will', "'ve": ' have', "'d": ' would' };
+  function norm(s) {
+    s = String(s).toLowerCase().replace(/[’‘`]/g, "'");
+    s = s.replace(/\b(can)'t\b/g, 'cannot').replace(/\bwon't\b/g, 'will not');
+    s = s.replace(/(n't|'re|'m|'ll|'ve|'d)\b/g, (m) => CONTRACTIONS[m]);
+    s = s.replace(/'s\b/g, 's');
+    s = s.replace(/[^a-z0-9 ]+/g, ' ').replace(/\s+/g, ' ').trim();
+    return s;
+  }
+  function lev(a, b) {
+    const m = a.length, n = b.length;
+    if (!m) return n; if (!n) return m;
+    let prev = Array.from({ length: n + 1 }, (_, j) => j);
+    for (let i = 1; i <= m; i++) {
+      const cur = [i];
+      for (let j = 1; j <= n; j++) cur[j] = Math.min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+      prev = cur;
+    }
+    return prev[n];
+  }
+  // Homophones : la reconnaissance vocale ne peut pas les distinguer, ils comptent comme justes.
+  const HOMOPHONES = ('be bee b|to too two 2|for four fore 4|i eye|know no|right write|there their theyre|hear here|see sea c|son sun|by buy bye|one won 1|' +
+    'would wood|our hour|new knew|eight ate 8|way weigh|week weak|meet meat|peace piece|sale sail|wait weight|whole hole|road rode|made maid|' +
+    'plain plane|tail tale|mail male|flour flower|wear where|which witch|whether weather|steal steel|stair stare|pair pear|night knight|' +
+    'break brake|cell sell|die dye|fair fare|heal heel|its its|not knot|pain pane|some sum|tea tee t|threw through|waste waist|your youre|' +
+    'you u|are r|why y|why y|oh o|okay ok|ok okay|mr mister|mrs missus|dr doctor|three 3|five 5|six 6|seven 7|nine 9|ten 10|zero 0|' +
+    'hundred 100|thousand 1000|million 1000000|dear deer|bear bare|flu flew|sweet suite|board bored|ball bawl|allowed aloud|aunt ant|' +
+    'blue blew|cent scent sent|course coarse|hair hare|higher hire|hi high|in inn|knot not|lead led|male mail|morning mourning|role roll|' +
+    'rose rows|seen scene|so sew|stationary stationery|weather whether|wood would|whose whos|warn worn|wine whine')
+    .split('|').map((g) => g.split(' '));
+  function sameSound(a, b) { return HOMOPHONES.some((g) => g.includes(a) && g.includes(b)); }
+  function similarity(target, heard) {
+    const a = norm(target), b = norm(heard);
+    if (!a || !b) return 0;
+    if (a === b) return 1;
+    if (!a.includes(' ') && !b.includes(' ') && sameSound(a, b)) return 1;
+    // un mot seul prononcé dans une courte phrase (« the cat » pour « cat ») compte comme juste
+    if (b.split(' ').includes(a) && b.split(' ').length <= 3) return 0.95;
+    return 1 - lev(a, b) / Math.max(a.length, b.length);
+  }
+  function scoreSpeech(target, alts) {
+    let best = { score: 0, heard: alts[0] || '' };
+    alts.forEach((h) => { const s = similarity(target, h); if (s > best.score) best = { score: s, heard: h }; });
+    best.level = best.score >= 0.85 ? 2 : (best.score >= 0.6 ? 1 : 0);
+    return best;
+  }
+  const MIC_ERR = {
+    'not-allowed': 'Accès au micro refusé. Autorise le micro pour EN master dans les réglages du navigateur ou du téléphone.',
+    'service-not-allowed': 'La reconnaissance vocale n’est pas autorisée sur cet appareil.',
+    'no-speech': 'Je n’ai rien entendu. Appuie sur 🎤 et parle juste après.',
+    'audio-capture': 'Aucun micro détecté.',
+    'network': 'La reconnaissance vocale a besoin d’une connexion internet.',
+    'unsupported': 'Ton navigateur ne gère pas la reconnaissance vocale. Utilise Chrome, Edge ou Safari.'
+  };
+  const micErrMsg = (err) => MIC_ERR[err.message] || 'Le micro n’a pas fonctionné, réessaie.';
+  const LEVEL_UI = [
+    { cls: 'bad', label: '❌ À refaire' },
+    { cls: 'warn', label: '🟡 Presque !' },
+    { cls: 'ok', label: '✅ Correct !' }
+  ];
+
   // ---------- Utilitaires d'interface ----------
   const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   function toast(msg) {
@@ -223,6 +345,8 @@
     const { route, mode, params } = parseHash();
     document.querySelectorAll('#tabs a').forEach((a) => a.classList.toggle('active', a.dataset.route === route));
     if (synth) synth.cancel();
+    stopMic();
+    stopListen();
     try {
       if (route === 'dashboard' || !CATS[route]) {
         await loadAll();
@@ -230,7 +354,7 @@
       } else {
         await load(route);
         if (view.cat !== route) Object.assign(view, { cat: route, level: 0, filter: 'all', q: '', shown: 60 });
-        view.mode = ['list', 'cards', 'quiz'].includes(mode) ? mode : 'list';
+        view.mode = ['list', 'cards', 'quiz', 'speak', 'listen'].includes(mode) ? mode : 'list';
         if (params.has('filter')) view.filter = params.get('filter');
         if (params.has('level')) view.level = parseInt(params.get('level'), 10) || 0;
         renderCategory();
@@ -327,6 +451,8 @@
             <div class="cat-actions">
               <a class="btn small primary" href="#/${cat}/cards">Étudier</a>
               <a class="btn small" href="#/${cat}/quiz">Quiz</a>
+              <a class="btn small" href="#/${cat}/speak">🎤 Parler</a>
+              <a class="btn small" href="#/${cat}/listen">🎧 Écoute</a>
               <a class="btn small" href="#/${cat}/list?filter=todo">Reste à apprendre (${c.todo})</a>
               ${c.due ? `<a class="btn small warn" href="#/${cat}/cards">${c.due} à revoir</a>` : ''}
             </div>
@@ -451,10 +577,12 @@
       <p class="sub">${def.desc} ${def.accent ? `Voix : ${def.accent === 'UK' ? '🇬🇧 britannique' : '🇺🇸 américaine'}.` : ''}</p>
       ${levelsHtml}
       <div class="toolbar">
-        <div class="seg" role="tablist" aria-label="Mode">
+        <div class="seg modes" role="tablist" aria-label="Mode">
           <button data-mode="list" class="${view.mode === 'list' ? 'on' : ''}">📋 Liste</button>
           <button data-mode="cards" class="${view.mode === 'cards' ? 'on' : ''}">🃏 Cartes</button>
           <button data-mode="quiz" class="${view.mode === 'quiz' ? 'on' : ''}">✅ Quiz</button>
+          <button data-mode="speak" class="${view.mode === 'speak' ? 'on' : ''}">🎤 Parler</button>
+          <button data-mode="listen" class="${view.mode === 'listen' ? 'on' : ''}">🎧 Écoute</button>
         </div>
         <span class="sub" style="margin:0">${c.learned} appris · ${c.learning} en cours · ${c.todo} à apprendre${c.due ? ` · <b>${c.due} à revoir</b>` : ''}</span>
       </div>
@@ -468,7 +596,9 @@
     const pane = document.getElementById('pane');
     if (view.mode === 'list') renderList(pane);
     else if (view.mode === 'cards') startSession(pane, 'cards');
-    else startSession(pane, 'quiz');
+    else if (view.mode === 'quiz') startSession(pane, 'quiz');
+    else if (view.mode === 'speak') startSession(pane, 'speak');
+    else renderListen(pane);
   }
 
   // ----- Liste -----
@@ -542,7 +672,7 @@
       pane.innerHTML = `<div class="card done"><div class="big">🏆</div><h2>Tout est appris ici !</h2><p class="sub">Choisis un autre niveau ou une autre catégorie.</p><a class="btn primary" href="#/dashboard">Tableau de bord</a></div>`;
       return;
     }
-    (mode === 'cards' ? showCard : showQuiz)(pane, s);
+    ({ cards: showCard, quiz: showQuiz, speak: showSpeak })[mode](pane, s);
   }
 
   function meta(s) {
@@ -570,8 +700,9 @@
     pane.innerHTML = `<div class="study">${meta(s)}
       <div class="card flash" id="flash" tabindex="0" role="button" aria-label="Retourner la carte">
         <span class="badge b${st}">${st === 0 ? 'Nouveau' : STATUS_LABEL[st]}</span>
-        <div class="row"><div class="big">${esc(it.term)}</div>${speakBtn(it.term, acc)}</div>
+        <div class="row"><div class="big">${esc(it.term)}</div>${speakBtn(it.term, acc)}${micSupported ? '<button class="speak mic" type="button" id="cardMic" aria-label="Prononcer au micro">🎤</button>' : ''}</div>
         ${it.pos ? `<div class="hint">${esc(it.pos)}</div>` : ''}
+        <div class="mic-res" id="micRes"></div>
         <div class="hint" id="tap">Touche la carte (ou Espace) pour voir la réponse</div>
         <div class="answer" id="ans" hidden>
           <div class="fr">${esc(it.fr)}</div>
@@ -595,6 +726,8 @@
       if (settings.autoSpeak && it.ex) setTimeout(() => speak(it.ex, acc), 200);
     };
     flash.addEventListener('click', reveal);
+    const cardMic = pane.querySelector('#cardMic');
+    if (cardMic) cardMic.addEventListener('click', (e) => { e.stopPropagation(); micTry(it.term, acc, cardMic, pane.querySelector('#micRes')); });
     const next = (g) => {
       grade(cat, it.id, g);
       if (g === 'good' || g === 'known') s.ok++;
@@ -649,6 +782,199 @@
       if (e.target.matches('input, select, textarea')) return;
       if (!answered && ['1', '2', '3', '4'].includes(e.key)) { const b = pane.querySelectorAll('.choice')[+e.key - 1]; if (b) answer(b); }
     };
+  }
+
+  // ----- Micro : un essai de prononciation -----
+  async function micTry(target, acc, btn, resEl) {
+    if (!micSupported) { resEl.innerHTML = `<span class="mic-msg">${esc(MIC_ERR.unsupported)}</span>`; return null; }
+    if (btn.classList.contains('rec')) { stopMic(); return null; }
+    btn.classList.add('rec');
+    resEl.innerHTML = '<span class="mic-msg listening">🎙️ Parle maintenant…</span>';
+    try {
+      const alts = await listenOnce(acc);
+      const r = scoreSpeech(target, alts);
+      const ui = LEVEL_UI[r.level];
+      resEl.innerHTML = `<span class="pill ${ui.cls}">${ui.label}</span> <span class="heard">J’ai entendu : « ${esc(r.heard)} »</span>`;
+      return r;
+    } catch (err) {
+      if (err.message !== 'aborted') resEl.innerHTML = `<span class="mic-msg">${esc(micErrMsg(err))}</span>`;
+      else resEl.innerHTML = '';
+      return null;
+    } finally {
+      btn.classList.remove('rec');
+    }
+  }
+
+  // ----- Mode Parler -----
+  function showSpeak(pane, s) {
+    if (s.i >= s.queue.length) return finish(pane, s, 'speak');
+    if (!micSupported) {
+      pane.innerHTML = `<div class="study"><div class="card done"><div class="big">🎤</div>
+        <h2>Micro non disponible</h2><p class="sub">${esc(MIC_ERR.unsupported)}</p>
+        <a class="btn primary" href="#/${view.cat}/cards">Utiliser les cartes</a></div></div>`;
+      return;
+    }
+    const it = s.queue[s.i], cat = view.cat, acc = accentFor(cat);
+    const useEx = settings.speakWhat === 'ex' && it.ex;
+    const target = useEx ? it.ex : it.term;
+    let best = -1, tries = 0;
+    pane.innerHTML = `<div class="study">${meta(s)}
+      <div class="seg small-seg" role="group" aria-label="Que prononcer">
+        <button data-what="term" class="${settings.speakWhat !== 'ex' ? 'on' : ''}">${CATS[cat].kind === 'word' ? 'Le mot' : 'L’expression'}</button>
+        <button data-what="ex" class="${settings.speakWhat === 'ex' ? 'on' : ''}">La phrase</button>
+      </div>
+      <div class="card speak-card">
+        <div class="hint">Écoute 🔊 puis répète 🎤</div>
+        <div class="row"><div class="${useEx ? 'mid' : 'big'}">${esc(target)}</div>${speakBtn(target, acc)}</div>
+        <div class="fr-hint">${esc(useEx ? it.exfr : it.fr)}</div>
+        <button class="mic-big" type="button" id="bigMic" aria-label="Appuyer et parler">🎤</button>
+        <div class="mic-res" id="micRes"><span class="mic-msg">Appuie sur le micro et prononce ${useEx ? 'la phrase' : (CATS[cat].kind === 'word' ? 'le mot' : 'l’expression')}.</span></div>
+        <div class="tries" id="tries"></div>
+      </div>
+      <div class="cat-actions" style="justify-content:space-between;margin-top:12px">
+        <button class="btn" id="skipBtn">Passer</button>
+        <button class="btn primary" id="nextBtn" disabled>Suivant →</button>
+      </div>
+    </div>`;
+    if (settings.autoSpeak) setTimeout(() => speak(target, acc), 150);
+    const mic = pane.querySelector('#bigMic'), res = pane.querySelector('#micRes'), nextBtn = pane.querySelector('#nextBtn');
+    const attempt = async () => {
+      const r = await micTry(target, acc, mic, res);
+      if (!r) return;
+      tries++;
+      best = Math.max(best, r.level);
+      nextBtn.disabled = false;
+      pane.querySelector('#tries').textContent = tries > 1 ? `${tries} essais` : '';
+      if (r.level === 2) { nextBtn.focus(); }
+    };
+    mic.addEventListener('click', attempt);
+    pane.querySelectorAll('[data-what]').forEach((b) => b.addEventListener('click', () => {
+      settings.speakWhat = b.dataset.what; saveSettings(); stopMic(); showSpeak(pane, s);
+    }));
+    pane.querySelector('#skipBtn').addEventListener('click', () => { stopMic(); s.i++; showSpeak(pane, s); });
+    nextBtn.addEventListener('click', () => {
+      stopMic();
+      const g = ['again', 'hard', 'good'][best];
+      grade(cat, it.id, g);
+      if (g === 'good') s.ok++;
+      else if (g === 'again' && !s.again.includes(it.id)) { s.again.push(it.id); s.queue.push(it); }
+      s.i++;
+      showSpeak(pane, s);
+    });
+    keyHandler = (e) => {
+      if (e.target.matches('input, select, textarea')) return;
+      if (e.code === 'Space' || e.key === 'm') { e.preventDefault(); attempt(); }
+      else if (e.key === 'Enter' && !nextBtn.disabled) { e.preventDefault(); nextBtn.click(); }
+    };
+  }
+
+  // ----- Mode Écoute mains libres -----
+  const listenState = { token: 0, playing: false, idx: 0, items: [], wake: null };
+  function stopListen() {
+    listenState.token++;
+    listenState.playing = false;
+    if (synth) synth.cancel();
+    if (listenState.wake) { listenState.wake.release().catch(() => {}); listenState.wake = null; }
+  }
+  async function keepAwake() {
+    try { if ('wakeLock' in navigator && !listenState.wake) listenState.wake = await navigator.wakeLock.request('screen'); } catch (e) {}
+  }
+  document.addEventListener('visibilitychange', () => {
+    if (document.visibilityState === 'visible' && listenState.playing) { listenState.wake = null; keepAwake(); }
+  });
+
+  function listenItems() {
+    const items = scopedItems();
+    if (settings.listenWhich === 'all') return items;
+    const todo = items.filter((it) => statusOf(view.cat, it.id) !== 2);
+    return todo.length ? todo : items;
+  }
+
+  function renderListen(pane) {
+    stopListen();
+    listenState.items = listenItems();
+    if (listenState.idx >= listenState.items.length) listenState.idx = 0;
+    const o = settings;
+    pane.innerHTML = `<div class="study">
+      <div class="card listen-card" id="lcard"></div>
+      <div class="player">
+        <button class="btn" id="lPrev" aria-label="Précédent">⏮</button>
+        <button class="btn primary play" id="lPlay" aria-label="Lecture">▶️ Lecture</button>
+        <button class="btn" id="lNext" aria-label="Suivant">⏭</button>
+      </div>
+      <div class="card settings" style="margin-top:12px">
+        <div class="setting"><label for="lWhich">Quoi écouter</label>
+          <select id="lWhich"><option value="todo">À apprendre et en cours</option><option value="all">Tout (${scopedItems().length})</option></select></div>
+        <div class="setting"><label for="lFr">Lire la traduction française</label><input type="checkbox" id="lFr" ${o.listenFr ? 'checked' : ''} class="chk"></div>
+        <div class="setting"><label for="lEx">Lire la phrase d’exemple</label><input type="checkbox" id="lEx" ${o.listenEx ? 'checked' : ''} class="chk"></div>
+        <div class="setting"><label for="lRep">Répéter l’anglais 2 fois</label><input type="checkbox" id="lRep" ${o.listenRepeat ? 'checked' : ''} class="chk"></div>
+        <div class="setting"><label for="lGap">Pause entre les éléments</label>
+          <select id="lGap">${[1, 2, 3, 5].map((n) => `<option value="${n}" ${n === o.listenGap ? 'selected' : ''}>${n} s</option>`).join('')}</select></div>
+        <p class="sub" style="margin:0;font-size:13px">Garde l’app ouverte : l’écran reste allumé pendant la lecture (si l’appareil le permet).</p>
+      </div>
+    </div>`;
+    pane.querySelector('#lWhich').value = o.listenWhich === 'all' ? 'all' : 'todo';
+    drawListenCard(pane, '');
+    const playBtn = pane.querySelector('#lPlay');
+    const setPlayUI = () => { playBtn.textContent = listenState.playing ? '⏸ Pause' : '▶️ Lecture'; };
+    const restart = () => { const was = listenState.playing; stopListen(); drawListenCard(pane, ''); if (was) { listenState.playing = true; keepAwake(); playLoop(pane, listenState.token); } setPlayUI(); };
+    playBtn.addEventListener('click', () => {
+      if (listenState.playing) { stopListen(); drawListenCard(pane, ''); }
+      else { listenState.playing = true; keepAwake(); playLoop(pane, ++listenState.token); }
+      setPlayUI();
+    });
+    pane.querySelector('#lPrev').addEventListener('click', () => { listenState.idx = (listenState.idx - 1 + listenState.items.length) % listenState.items.length; restart(); });
+    pane.querySelector('#lNext').addEventListener('click', () => { listenState.idx = (listenState.idx + 1) % listenState.items.length; restart(); });
+    const bindChk = (id, key) => pane.querySelector(id).addEventListener('change', (e) => { settings[key] = e.target.checked; saveSettings(); });
+    bindChk('#lFr', 'listenFr'); bindChk('#lEx', 'listenEx'); bindChk('#lRep', 'listenRepeat');
+    pane.querySelector('#lGap').addEventListener('change', (e) => { settings.listenGap = parseInt(e.target.value, 10); saveSettings(); });
+    pane.querySelector('#lWhich').addEventListener('change', (e) => { settings.listenWhich = e.target.value; saveSettings(); listenState.idx = 0; renderListen(pane); });
+    keyHandler = (e) => {
+      if (e.target.matches('input, select, textarea')) return;
+      if (e.code === 'Space') { e.preventDefault(); playBtn.click(); }
+      else if (e.key === 'ArrowRight') pane.querySelector('#lNext').click();
+      else if (e.key === 'ArrowLeft') pane.querySelector('#lPrev').click();
+    };
+  }
+
+  function drawListenCard(pane, part) {
+    const el = pane.querySelector('#lcard');
+    if (!el) return;
+    const items = listenState.items;
+    if (!items.length) { el.innerHTML = '<div class="empty">Rien à écouter ici.</div>'; return; }
+    const it = items[listenState.idx];
+    const on = (p) => (part === p ? ' speaking' : '');
+    el.innerHTML = `
+      <div class="study-meta"><span>${listenState.idx + 1} / ${items.length}</span><span>${listenState.playing ? '🔊 lecture en cours' : '⏸ en pause'}</span></div>
+      <div class="progress-line"><span style="width:${(listenState.idx + 1) / items.length * 100}%"></span></div>
+      <div class="l-term${on('en')}">${esc(it.term)}</div>
+      ${it.pos ? `<div class="hint">${esc(it.pos)}</div>` : ''}
+      <div class="l-fr${on('fr')}">${esc(it.fr)}</div>
+      ${it.ex ? `<div class="l-ex${on('ex')}">${esc(it.ex)}</div><div class="exfr">${esc(it.exfr)}</div>` : ''}`;
+  }
+
+  async function playLoop(pane, token) {
+    const alive = () => token === listenState.token && listenState.playing && document.body.contains(pane);
+    const acc = accentFor(view.cat);
+    while (alive() && listenState.items.length) {
+      const it = listenState.items[listenState.idx];
+      const gap = settings.listenGap * 1000;
+      drawListenCard(pane, 'en');
+      await speakAsync(it.term, 'en', acc); if (!alive()) return;
+      if (settings.listenRepeat) { await sleep(700); if (!alive()) return; await speakAsync(it.term, 'en', acc); if (!alive()) return; }
+      if (settings.listenFr) {
+        await sleep(gap); if (!alive()) return;
+        drawListenCard(pane, 'fr');
+        await speakAsync(it.fr.replace(/\s*\(.*?\)\s*/g, ' '), 'fr'); if (!alive()) return;
+      }
+      if (settings.listenEx && it.ex) {
+        await sleep(gap); if (!alive()) return;
+        drawListenCard(pane, 'ex');
+        await speakAsync(it.ex, 'en', acc); if (!alive()) return;
+      }
+      await sleep(gap + 400); if (!alive()) return;
+      listenState.idx = (listenState.idx + 1) % listenState.items.length;
+    }
   }
 
   let keyHandler = null;

@@ -7,6 +7,8 @@ Application web (PWA) pour apprendre l'anglais :
 - **Expressions américaines** et **britanniques** entendues dans les films américains
 - **Prononciation** par synthèse vocale (accent 🇺🇸 ou 🇬🇧, vitesse réglable)
 - **Cartes mémoire** avec répétition espacée, **quiz** à choix multiples
+- **🎤 Parler** : prononce le mot ou la phrase au micro, l'app vérifie (Chrome, Edge, Safari)
+- **🎧 Écoute mains libres** : lecture en boucle anglais → français → phrase, écran maintenu allumé
 - **Tableau de bord** : progression par catégorie et par niveau, éléments restants, série de jours
 - **Thème** clair, sombre ou automatique
 - Installable sur téléphone et utilisable **hors connexion**
