@@ -1,0 +1,103 @@
+# expression|sens en français|exemple de réplique|traduction
+bloody hell!|bon sang !|Bloody hell, that was close!|Bon sang, c'était moins une !
+brilliant!|génial !|You got the tickets? Brilliant!|Tu as eu les billets ? Génial !
+cheers|merci / santé|Cheers, mate, I owe you one.|Merci, mon pote, je t'en dois une.
+mate|pote, mon vieux|Easy, mate, no need to shout.|Doucement, mon vieux, pas besoin de crier.
+blimey!|ça alors !|Blimey! Look at the size of that!|Ça alors ! Regarde la taille de ce truc !
+bloke|type, mec|He's a nice bloke.|C'est un type sympa.
+bollocks!|n'importe quoi ! (vulgaire)|That's bollocks and you know it!|C'est n'importe quoi et tu le sais !
+rubbish|nul, n'importe quoi|That's rubbish!|C'est n'importe quoi !
+fancy a cuppa?|tu veux un thé ?|You look tired. Fancy a cuppa?|Tu as l'air fatigué. Tu veux un thé ?
+I'm knackered|je suis crevé|What a day. I'm knackered.|Quelle journée. Je suis crevé.
+sorted|c'est réglé|Tickets, hotel, car... all sorted.|Billets, hôtel, voiture... tout est réglé.
+lovely|très bien, parfait|Two teas? Lovely, thanks.|Deux thés ? Parfait, merci.
+innit?|pas vrai ? (familier)|It's cold today, innit?|Il fait froid aujourd'hui, pas vrai ?
+you alright?|ça va ?|Hiya, you alright?|Salut, ça va ?
+are you having a laugh?|tu te fiches de moi ?|Twenty quid for that? Are you having a laugh?|Vingt livres pour ça ? Tu te fiches de moi ?
+don't get your knickers in a twist|ne t'énerve pas|Don't get your knickers in a twist, it's just a scratch.|Ne t'énerve pas, ce n'est qu'une égratignure.
+gobsmacked|sidéré|I was absolutely gobsmacked.|J'étais complètement sidéré.
+gutted|dégoûté|We lost the match. I'm gutted.|On a perdu le match. Je suis dégoûté.
+chuffed|ravi|I'm well chuffed with that.|J'en suis vraiment ravi.
+bugger off!|fiche le camp !|Bugger off and leave me alone!|Fiche le camp et laisse-moi tranquille !
+sod off|dégage (vulgaire)|Oh, sod off!|Oh, dégage !
+cheeky|culotté, effronté|Don't be cheeky!|Ne sois pas effronté !
+fair play|bien joué, chapeau|You fixed it yourself? Fair play.|Tu l'as réparé toi-même ? Chapeau.
+proper|vraiment, comme il faut|That's a proper cup of tea.|Ça, c'est une vraie tasse de thé.
+dodgy|louche|That guy looks a bit dodgy.|Ce type a l'air un peu louche.
+skint|fauché|I can't come, I'm skint.|Je ne peux pas venir, je suis fauché.
+quid|livre (argent)|Lend me ten quid?|Tu me prêtes dix livres ?
+loo|toilettes|Where's the loo?|Où sont les toilettes ?
+off you pop|allez, file|Right, off you pop to bed.|Bon, file au lit.
+right then|bon, alors|Right then, let's get started.|Bon, alors, commençons.
+I reckon|je pense, j'imagine|I reckon it'll rain later.|Je pense qu'il va pleuvoir plus tard.
+fancy|avoir envie de / craquer pour|I think he fancies you.|Je crois qu'il craque pour toi.
+taking the piss|se foutre de la gueule (vulgaire)|Are you taking the piss?|Tu te fous de moi ?
+pissed|soûl (UK)|He was totally pissed at the party.|Il était complètement soûl à la fête.
+mind the gap|attention à la marche|Mind the gap between the train and the platform.|Attention à l'espace entre le train et le quai.
+mind your head|attention à la tête|Mind your head on the way in.|Attention à ta tête en entrant.
+queue|faire la queue|We had to queue for an hour.|On a dû faire la queue pendant une heure.
+cheerio|salut, au revoir|Cheerio, see you tomorrow!|Salut, à demain !
+ta|merci (familier)|Ta, love.|Merci, ma belle.
+love|chéri(e), mon cœur (appellation)|What can I get you, love?|Qu'est-ce que je vous sers, mon cœur ?
+whinge|râler, se plaindre|Stop whingeing and help me.|Arrête de râler et aide-moi.
+cock-up|bourde|Sorry, total cock-up on my part.|Désolé, grosse bourde de ma part.
+it's all gone pear-shaped|tout a foiré|The heist? It's all gone pear-shaped.|Le cambriolage ? Tout a foiré.
+bob's your uncle|et voilà, le tour est joué|Turn the key, and Bob's your uncle.|Tourne la clé, et le tour est joué.
+keep calm|garde ton calme|Keep calm, I'll handle it.|Garde ton calme, je m'en occupe.
+jolly good|très bien|Jolly good, carry on.|Très bien, continuez.
+good show|bien joué (vieillot)|Good show, old boy!|Bien joué, mon vieux !
+old chap|mon vieux (vieillot)|How are you, old chap?|Comment allez-vous, mon vieux ?
+I say!|ça alors ! (vieillot)|I say! What a surprise!|Ça alors ! Quelle surprise !
+pardon?|pardon ? (faire répéter)|Pardon? I didn't catch that.|Pardon ? Je n'ai pas saisi.
+sorry?|pardon ? (faire répéter)|Sorry? Could you say that again?|Pardon ? Pourriez-vous répéter ?
+brolly|parapluie|Don't forget your brolly.|N'oublie pas ton parapluie.
+telly|télé|Anything good on the telly?|Il y a quelque chose de bien à la télé ?
+mum|maman|Mum, where's my jumper?|Maman, où est mon pull ?
+jumper|pull|Put a jumper on, it's cold.|Mets un pull, il fait froid.
+flat|appartement|I live in a small flat in London.|J'habite un petit appartement à Londres.
+lift|ascenseur / trajet en voiture|Take the lift to the fifth floor.|Prends l'ascenseur jusqu'au cinquième étage.
+mobile|téléphone portable|Call me on my mobile.|Appelle-moi sur mon portable.
+rubbish bin|poubelle|Throw it in the rubbish bin.|Jette-le à la poubelle.
+bits|trucs, affaires|Grab your bits, we're leaving.|Prends tes affaires, on part.
+gosh|mon Dieu, ça alors|Gosh, is that the time?|Mon Dieu, il est déjà cette heure-là ?
+crikey|mince alors|Crikey, that's a big spider!|Mince alors, c'est une grosse araignée !
+what a load of codswallop|quelles balivernes|Ghosts? What a load of codswallop.|Des fantômes ? Quelles balivernes.
+stone me!|ça alors !|Stone me, it's actually working!|Ça alors, ça fonctionne vraiment !
+leave it out!|arrête ! / tu rigoles !|Leave it out, mate!|Arrête, mon pote !
+do one!|casse-toi !|Go on, do one!|Allez, casse-toi !
+gormless|niais, empoté|Don't just stand there looking gormless.|Ne reste pas planté là, l'air niais.
+plonker|idiot|You plonker!|Espèce d'idiot !
+git|crétin|You stupid git!|Espèce de crétin !
+twit|imbécile|Don't be such a twit.|Ne sois pas si bête.
+numpty|idiot (écossais)|You absolute numpty!|Espèce d'idiot !
+mental|dingue|That party was mental!|Cette fête était dingue !
+wicked|génial (argot)|That's wicked!|C'est génial !
+well good|super bien|The film was well good.|Le film était super bien.
+can't be arsed|avoir la flemme (vulgaire)|I can't be arsed to go out.|J'ai la flemme de sortir.
+bang out of order|complètement déplacé|What you said was bang out of order.|Ce que tu as dit était complètement déplacé.
+over the moon|aux anges|She's over the moon about the baby.|Elle est aux anges pour le bébé.
+a spot of bother|un petit souci|We've had a spot of bother with the car.|On a eu un petit souci avec la voiture.
+ever so|vraiment, tellement|Thank you ever so much.|Merci vraiment beaucoup.
+fortnight|quinze jours|I'm on holiday for a fortnight.|Je suis en vacances pour quinze jours.
+holiday|vacances|We're going on holiday to Spain.|Nous partons en vacances en Espagne.
+cheers for that|merci pour ça|Cheers for that, very kind.|Merci pour ça, c'est gentil.
+you what?|quoi ? (surprise)|You what? He said that?|Quoi ? Il a dit ça ?
+budge up|pousse-toi|Budge up, let me sit.|Pousse-toi, laisse-moi m'asseoir.
+get stuffed|va te faire voir|Tell him to get stuffed.|Dis-lui d'aller se faire voir.
+pull the other one|à d'autres|You met the Queen? Pull the other one!|Tu as rencontré la reine ? À d'autres !
+he's having a mare|il passe une sale journée|The goalie's having a mare.|Le gardien passe une sale journée.
+wind up|faire marcher|Relax, I'm just winding you up.|Relaxe, je te fais juste marcher.
+cracking|super, excellent|A cracking day out.|Une super journée.
+not bad at all|pas mal du tout|Not bad at all, old boy.|Pas mal du tout, mon vieux.
+brill|génial|See you there? Brill!|On se voit là-bas ? Génial !
+toodle-pip|salut, à plus (vieillot)|Toodle-pip!|Salut, à plus !
+as you were|repos, continuez|Sorry to interrupt. As you were.|Désolé de vous interrompre. Continuez.
+bang on time|pile à l'heure|You're bang on time.|Tu es pile à l'heure.
+I'm off|j'y vais, je m'en vais|Right, I'm off. See you tomorrow.|Bon, j'y vais. À demain.
+have a go|essayer|Go on, have a go!|Vas-y, essaie !
+no bother|pas de problème|Thanks for the help! — No bother.|Merci pour l'aide ! — Pas de problème.
+not to worry|ne t'en fais pas|Lost the key? Not to worry, I have a spare.|Perdu la clé ? Ne t'en fais pas, j'en ai une autre.
+I'm gutted for you|je suis vraiment désolé pour toi|You didn't get the job? I'm gutted for you.|Tu n'as pas eu le poste ? Je suis vraiment désolé pour toi.
+on the house|offert par la maison|This round is on the house.|Cette tournée est offerte par la maison.
+take a seat|asseyez-vous|Please, take a seat.|Je vous en prie, asseyez-vous.
+shall we?|on y va ?|The taxi's here. Shall we?|Le taxi est là. On y va ?

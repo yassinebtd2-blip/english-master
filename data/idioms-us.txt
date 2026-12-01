@@ -1,0 +1,160 @@
+# expression|sens en français|exemple|traduction
+a piece of cake|un jeu d'enfant, très facile|The exam was a piece of cake.|L'examen était un jeu d'enfant.
+break a leg|bonne chance (spectacle)|Break a leg tonight!|Merde pour ce soir !
+hit the sack|aller se coucher|I'm tired, I'm going to hit the sack.|Je suis fatigué, je vais me coucher.
+under the weather|ne pas être dans son assiette|I'm feeling a bit under the weather.|Je ne suis pas dans mon assiette.
+cost an arm and a leg|coûter les yeux de la tête|That car cost an arm and a leg.|Cette voiture a coûté les yeux de la tête.
+let the cat out of the bag|vendre la mèche|Who let the cat out of the bag?|Qui a vendu la mèche ?
+once in a blue moon|tous les trente-six du mois|I see him once in a blue moon.|Je le vois tous les trente-six du mois.
+hit the nail on the head|mettre le doigt dessus|You hit the nail on the head.|Tu as mis le doigt dessus.
+bite the bullet|serrer les dents, se résigner|I'll bite the bullet and call him.|Je vais me faire violence et l'appeler.
+beat around the bush|tourner autour du pot|Stop beating around the bush.|Arrête de tourner autour du pot.
+call it a day|s'arrêter là pour aujourd'hui|Let's call it a day.|On s'arrête là pour aujourd'hui.
+cut corners|bâcler, prendre des raccourcis|Don't cut corners on safety.|Ne néglige pas la sécurité.
+get out of hand|devenir incontrôlable|The party got out of hand.|La fête a dégénéré.
+hang in there|tiens bon|Hang in there, it'll get better.|Tiens bon, ça va s'améliorer.
+it's not rocket science|ce n'est pas sorcier|Come on, it's not rocket science.|Allez, ce n'est pas sorcier.
+miss the boat|rater le coche|You missed the boat on that deal.|Tu as raté le coche sur cette affaire.
+no pain, no gain|on n'a rien sans rien|Keep training: no pain, no gain.|Continue l'entraînement : on n'a rien sans rien.
+on the ball|vif, efficace|She's really on the ball.|Elle est vraiment efficace.
+pull someone's leg|faire marcher quelqu'un|Relax, I'm just pulling your leg.|Relaxe, je te fais marcher.
+so far so good|jusqu'ici tout va bien|So far so good.|Jusqu'ici, tout va bien.
+the best of both worlds|le meilleur des deux mondes|Working from home is the best of both worlds.|Le télétravail, c'est le meilleur des deux mondes.
+speak of the devil|quand on parle du loup|Speak of the devil, here he comes!|Quand on parle du loup, le voilà !
+to make matters worse|pour couronner le tout|To make matters worse, it started raining.|Pour couronner le tout, il s'est mis à pleuvoir.
+when pigs fly|quand les poules auront des dents|He'll clean his room when pigs fly.|Il rangera sa chambre quand les poules auront des dents.
+you can say that again|tu l'as dit|You can say that again!|Tu l'as dit !
+your guess is as good as mine|je n'en sais pas plus que toi|Your guess is as good as mine.|Je n'en sais pas plus que toi.
+add insult to injury|en rajouter, enfoncer le clou|To add insult to injury, he laughed.|Pour enfoncer le clou, il a ri.
+back to square one|retour à la case départ|The plan failed, we're back to square one.|Le plan a échoué, retour à la case départ.
+ballpark figure|chiffre approximatif|Give me a ballpark figure.|Donne-moi un chiffre approximatif.
+bark up the wrong tree|se tromper de cible|You're barking up the wrong tree.|Tu te trompes de personne.
+the ball is in your court|la balle est dans ton camp|I made an offer; the ball is in your court.|J'ai fait une offre ; la balle est dans ton camp.
+be on cloud nine|être aux anges|She's on cloud nine.|Elle est aux anges.
+blow off steam|se défouler|I go running to blow off steam.|Je cours pour me défouler.
+by the skin of your teeth|de justesse|I passed by the skin of my teeth.|J'ai réussi de justesse.
+come rain or shine|qu'il pleuve ou qu'il vente|I'll be there, come rain or shine.|J'y serai, quoi qu'il arrive.
+cry over spilled milk|pleurer sur le lait renversé|Don't cry over spilled milk.|Ce qui est fait est fait.
+cut to the chase|aller droit au but|Let's cut to the chase.|Allons droit au but.
+down to earth|terre à terre, simple|She's very down to earth.|Elle est très simple.
+easy does it|doucement, vas-y mollo|Easy does it with that box.|Doucement avec cette boîte.
+every cloud has a silver lining|à quelque chose malheur est bon|Every cloud has a silver lining.|À quelque chose malheur est bon.
+get the ball rolling|lancer les choses|Let's get the ball rolling.|Lançons les choses.
+give someone the cold shoulder|battre froid à quelqu'un|She gave me the cold shoulder.|Elle m'a battu froid.
+go the extra mile|faire un effort supplémentaire|She always goes the extra mile.|Elle en fait toujours plus.
+hit the road|prendre la route, partir|Time to hit the road.|Il est temps de partir.
+in the same boat|dans le même bateau|We're all in the same boat.|Nous sommes tous dans le même bateau.
+keep an eye on|surveiller|Keep an eye on the kids.|Surveille les enfants.
+let sleeping dogs lie|ne pas réveiller le chat qui dort|Let sleeping dogs lie.|Ne réveille pas le chat qui dort.
+make a long story short|pour faire court|To make a long story short, we got married.|Pour faire court, on s'est mariés.
+no strings attached|sans condition|It's free, no strings attached.|C'est gratuit, sans condition.
+on thin ice|en terrain glissant|You're on thin ice.|Tu es en terrain glissant.
+out of the blue|à l'improviste, sans prévenir|He called me out of the blue.|Il m'a appelé à l'improviste.
+play it by ear|improviser|Let's play it by ear.|On verra sur le moment.
+rain check|remettre à plus tard|Can I take a rain check?|Est-ce qu'on peut remettre ça ?
+sit tight|ne pas bouger, patienter|Sit tight, I'll be right back.|Ne bouge pas, je reviens.
+take it with a grain of salt|prendre avec des pincettes|Take his advice with a grain of salt.|Prends ses conseils avec des pincettes.
+the elephant in the room|le sujet tabou évident|Let's talk about the elephant in the room.|Parlons du sujet que tout le monde évite.
+throw in the towel|jeter l'éponge|Don't throw in the towel yet.|Ne jette pas l'éponge tout de suite.
+under the table|au noir, sous la table|He gets paid under the table.|Il est payé au noir.
+up in the air|incertain, en suspens|Our plans are up in the air.|Nos projets sont en suspens.
+a dime a dozen|ça court les rues|Ideas like that are a dime a dozen.|Des idées comme ça, ça court les rues.
+a blessing in disguise|un mal pour un bien|Losing that job was a blessing in disguise.|Perdre cet emploi a été un mal pour un bien.
+actions speak louder than words|les actes valent mieux que les paroles|Actions speak louder than words.|Les actes valent mieux que les paroles.
+all ears|tout ouïe|Go ahead, I'm all ears.|Vas-y, je suis tout ouïe.
+an arm and a leg|une fortune|Rent costs an arm and a leg here.|Le loyer coûte une fortune ici.
+at the drop of a hat|sans hésiter, au quart de tour|He'd help at the drop of a hat.|Il aiderait sans hésiter.
+back to the drawing board|retour à la planche à dessin|Back to the drawing board.|On recommence depuis le début.
+bend over backwards|se mettre en quatre|She bent over backwards to help us.|Elle s'est mise en quatre pour nous aider.
+bite off more than you can chew|avoir les yeux plus gros que le ventre|I bit off more than I could chew.|J'ai eu les yeux plus gros que le ventre.
+born with a silver spoon in your mouth|né avec une cuillère d'argent dans la bouche|He was born with a silver spoon in his mouth.|Il est né avec une cuillère d'argent dans la bouche.
+burn the midnight oil|travailler tard dans la nuit|I burned the midnight oil to finish.|J'ai travaillé tard dans la nuit pour finir.
+can't judge a book by its cover|l'habit ne fait pas le moine|You can't judge a book by its cover.|L'habit ne fait pas le moine.
+cold feet|se dégonfler, avoir la trouille|He got cold feet before the wedding.|Il s'est dégonflé avant le mariage.
+couch potato|pantouflard|Don't be a couch potato.|Ne sois pas pantouflard.
+cross that bridge when you come to it|on verra en temps et lieu|We'll cross that bridge when we come to it.|On verra ça en temps et lieu.
+curiosity killed the cat|la curiosité est un vilain défaut|Curiosity killed the cat.|La curiosité est un vilain défaut.
+don't count your chickens before they hatch|il ne faut pas vendre la peau de l'ours avant de l'avoir tué|Don't count your chickens before they hatch.|Il ne faut pas vendre la peau de l'ours avant de l'avoir tué.
+drive someone up the wall|rendre quelqu'un fou|That noise drives me up the wall.|Ce bruit me rend fou.
+fit as a fiddle|en pleine forme|My grandpa is fit as a fiddle.|Mon grand-père est en pleine forme.
+get a kick out of|prendre plaisir à|I get a kick out of cooking.|Je prends plaisir à cuisiner.
+get your act together|se ressaisir|Get your act together!|Ressaisis-toi !
+give the benefit of the doubt|accorder le bénéfice du doute|I'll give him the benefit of the doubt.|Je vais lui accorder le bénéfice du doute.
+go cold turkey|arrêter d'un coup|He quit smoking cold turkey.|Il a arrêté de fumer d'un coup.
+go down in flames|échouer lamentablement|The project went down in flames.|Le projet a échoué lamentablement.
+have a chip on your shoulder|être rancunier, susceptible|He has a chip on his shoulder.|Il a la rancune tenace.
+head over heels|éperdument (amoureux)|She's head over heels in love.|Elle est follement amoureuse.
+hit the books|se mettre à étudier|I need to hit the books.|Je dois me mettre à étudier.
+hit the hay|aller au lit|I'm going to hit the hay.|Je vais aller au lit.
+in hot water|dans le pétrin|He's in hot water with his boss.|Il est dans le pétrin avec son patron.
+it takes two to tango|il faut être deux pour se disputer|It takes two to tango.|Les torts sont partagés.
+jump on the bandwagon|suivre la mode, prendre le train en marche|Everyone jumped on the bandwagon.|Tout le monde a suivi le mouvement.
+keep your chin up|garde le moral|Keep your chin up!|Garde le moral !
+kill two birds with one stone|faire d'une pierre deux coups|I killed two birds with one stone.|J'ai fait d'une pierre deux coups.
+let off the hook|laisser s'en tirer|I'll let you off the hook this time.|Je te laisse t'en tirer cette fois.
+like riding a bike|ça ne s'oublie pas|Don't worry, it's like riding a bike.|Ne t'inquiète pas, ça ne s'oublie pas.
+look before you leap|réfléchir avant d'agir|Look before you leap.|Réfléchis avant d'agir.
+make ends meet|joindre les deux bouts|It's hard to make ends meet.|C'est difficile de joindre les deux bouts.
+not my cup of tea|pas ma tasse de thé|Jazz is not my cup of tea.|Le jazz, ce n'est pas ma tasse de thé.
+on the fence|indécis|I'm still on the fence.|Je suis encore indécis.
+on the same page|sur la même longueur d'onde|Are we on the same page?|Sommes-nous sur la même longueur d'onde ?
+over the moon|ravi, aux anges|I'm over the moon about it.|J'en suis ravi.
+pass the buck|rejeter la responsabilité|Don't pass the buck.|Ne rejette pas la faute sur les autres.
+pay through the nose|payer le prix fort|We paid through the nose for tickets.|Nous avons payé les billets une fortune.
+piece of the pie|part du gâteau|Everyone wants a piece of the pie.|Tout le monde veut sa part du gâteau.
+pull yourself together|se ressaisir|Pull yourself together.|Ressaisis-toi.
+put all your eggs in one basket|mettre tous ses œufs dans le même panier|Don't put all your eggs in one basket.|Ne mets pas tous tes œufs dans le même panier.
+rule of thumb|règle générale|As a rule of thumb, save 10%.|En règle générale, épargne 10 %.
+see eye to eye|être d'accord|We don't see eye to eye.|Nous ne sommes pas d'accord.
+sleep on it|la nuit porte conseil|Let me sleep on it.|La nuit porte conseil.
+spill the beans|cracher le morceau|Come on, spill the beans!|Allez, crache le morceau !
+steal the show|voler la vedette|The kids stole the show.|Les enfants ont volé la vedette.
+take a hike|va voir ailleurs|Tell him to take a hike.|Dis-lui d'aller voir ailleurs.
+the last straw|la goutte d'eau qui fait déborder le vase|That was the last straw.|C'était la goutte d'eau qui a fait déborder le vase.
+the whole nine yards|tout le tralala|They had a band, cake, the whole nine yards.|Ils avaient un groupe, un gâteau, tout le tralala.
+time flies|le temps passe vite|Time flies when you're having fun.|Le temps passe vite quand on s'amuse.
+to be on the safe side|par précaution|Bring a jacket to be on the safe side.|Apporte une veste par précaution.
+touch base|faire le point, reprendre contact|Let's touch base next week.|Faisons le point la semaine prochaine.
+under the radar|discrètement, sans attirer l'attention|He stayed under the radar.|Il est resté discret.
+walk on eggshells|marcher sur des œufs|I'm walking on eggshells around him.|Je marche sur des œufs avec lui.
+water under the bridge|de l'histoire ancienne|It's water under the bridge.|C'est de l'histoire ancienne.
+you snooze, you lose|qui va à la chasse perd sa place|You snooze, you lose!|Qui va à la chasse perd sa place !
+zip it|tais-toi|Zip it!|Tais-toi !
+a long shot|peu probable, pari risqué|It's a long shot, but let's try.|C'est peu probable, mais essayons.
+across the board|de façon générale, pour tous|Prices went up across the board.|Les prix ont augmenté partout.
+at the end of the day|en fin de compte|At the end of the day, it's your choice.|En fin de compte, c'est ton choix.
+behind the eight ball|en mauvaise posture|We're behind the eight ball now.|Nous sommes en mauvaise posture.
+big shot|gros bonnet|He thinks he's a big shot.|Il se prend pour un gros bonnet.
+bounce back|rebondir, se remettre|She bounced back quickly.|Elle s'est vite remise.
+by the book|selon les règles|He does everything by the book.|Il fait tout selon les règles.
+call the shots|prendre les décisions|She calls the shots here.|C'est elle qui décide ici.
+caught red-handed|pris la main dans le sac|He was caught red-handed.|Il a été pris la main dans le sac.
+chill out|se calmer, se détendre|Chill out, it's no big deal.|Calme-toi, ce n'est pas grave.
+come clean|tout avouer|It's time to come clean.|Il est temps de tout avouer.
+cut someone some slack|être indulgent avec quelqu'un|Cut him some slack.|Sois indulgent avec lui.
+down the drain|perdu, gaspillé|All that money went down the drain.|Tout cet argent a été gaspillé.
+drop the ball|commettre une erreur, laisser tomber|I dropped the ball on that one.|J'ai échoué sur ce coup-là.
+fly off the handle|s'emporter|He flew off the handle.|Il s'est emporté.
+get the hang of it|prendre le coup de main|You'll get the hang of it.|Tu vas prendre le coup de main.
+go Dutch|partager l'addition|Let's go Dutch.|Partageons l'addition.
+have a ball|s'amuser comme un fou|We had a ball at the party.|On s'est éclatés à la fête.
+hit the jackpot|décrocher le gros lot|We hit the jackpot with this house.|Nous avons décroché le gros lot avec cette maison.
+in a nutshell|en bref|In a nutshell, we won.|En bref, nous avons gagné.
+keep it under wraps|garder secret|Keep it under wraps for now.|Garde ça secret pour l'instant.
+knock it off|arrête ça|Knock it off, you two!|Arrêtez ça, vous deux !
+learn the ropes|apprendre les ficelles|I'm still learning the ropes.|J'apprends encore les ficelles du métier.
+monkey business|magouilles, bêtises|No monkey business!|Pas de bêtises !
+off the top of my head|de mémoire, à brûle-pourpoint|Off the top of my head, I'd say ten.|Comme ça, je dirais dix.
+on the house|offert par la maison|The dessert is on the house.|Le dessert est offert par la maison.
+out of the woods|tiré d'affaire|We're not out of the woods yet.|Nous ne sommes pas encore tirés d'affaire.
+pig out|s'empiffrer|We pigged out on pizza.|On s'est empiffrés de pizza.
+pull an all-nighter|faire une nuit blanche|I pulled an all-nighter to study.|J'ai fait une nuit blanche pour étudier.
+ring a bell|dire quelque chose|That name rings a bell.|Ce nom me dit quelque chose.
+second nature|une seconde nature|Driving is second nature to her.|Conduire est une seconde nature pour elle.
+shoot the breeze|bavarder|We sat and shot the breeze.|Nous avons bavardé tranquillement.
+take a rain check|reporter une invitation|I'll take a rain check on dinner.|On remet le souper à une autre fois.
+the bottom line|l'essentiel, le résultat final|The bottom line is we need money.|L'essentiel, c'est qu'on a besoin d'argent.
+through thick and thin|contre vents et marées|She stood by me through thick and thin.|Elle m'a soutenu contre vents et marées.
+two cents|mon grain de sel|Here are my two cents.|Voici mon grain de sel.
+up to speed|au courant, à jour|Let me get you up to speed.|Laisse-moi te mettre au courant.
+win-win|gagnant-gagnant|It's a win-win situation.|C'est une situation gagnant-gagnant.

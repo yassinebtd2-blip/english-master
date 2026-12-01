@@ -1,0 +1,152 @@
+# expression|sens en français|exemple de réplique|traduction
+let's get out of here|sortons d'ici|Come on, let's get out of here!|Allez, sortons d'ici !
+what's going on?|qu'est-ce qui se passe ?|Hey, what's going on in here?|Hé, qu'est-ce qui se passe ici ?
+are you kidding me?|tu te fous de moi ? / tu plaisantes ?|Are you kidding me? That's my car!|Tu plaisantes ? C'est ma voiture !
+I've got this|je m'en occupe|Step back, I've got this.|Recule, je m'en occupe.
+we need to talk|il faut qu'on parle|Sit down. We need to talk.|Assieds-toi. Il faut qu'on parle.
+you got it|c'est noté, compris|Two coffees? You got it.|Deux cafés ? C'est noté.
+I'll be right back|je reviens tout de suite|Wait here, I'll be right back.|Attends ici, je reviens tout de suite.
+it's not what it looks like|ce n'est pas ce que tu crois|Honey, it's not what it looks like!|Chérie, ce n'est pas ce que tu crois !
+give me a break|lâche-moi, arrête un peu|Oh, give me a break!|Oh, lâche-moi un peu !
+cut it out|arrête ça|Cut it out, you two!|Arrêtez ça, vous deux !
+I'm on it|je m'en charge|Find the file? I'm on it.|Trouver le dossier ? Je m'en charge.
+hang on|attends une seconde|Hang on, I hear something.|Attends, j'entends quelque chose.
+no way!|pas question ! / c'est pas vrai !|No way! You won the lottery?|C'est pas vrai ! Tu as gagné à la loterie ?
+get over here|viens ici|Get over here right now!|Viens ici tout de suite !
+you're fired|tu es viré|You're late again. You're fired!|Encore en retard. Tu es viré !
+I'm out|je laisse tomber, je me retire|This is too dangerous. I'm out.|C'est trop dangereux. Je me retire.
+it's a deal|marché conclu|Fifty bucks? It's a deal.|Cinquante dollars ? Marché conclu.
+you have no idea|tu n'as pas idée|You have no idea how much I missed you.|Tu n'as pas idée à quel point tu m'as manqué.
+watch your back|surveille tes arrières|Watch your back out there.|Surveille tes arrières là-bas.
+get a grip|ressaisis-toi|Get a grip, man!|Ressaisis-toi, mec !
+what the heck?|c'est quoi ce délire ?|What the heck was that?|C'était quoi, ça ?
+holy cow!|ça alors ! / la vache !|Holy cow, look at that!|La vache, regarde ça !
+you bet|et comment ! / bien sûr|Want some pie? You bet!|Tu veux de la tarte ? Et comment !
+my bad|ma faute, désolé|Oops, my bad.|Oups, ma faute.
+I'm all set|je suis prêt, j'ai tout ce qu'il faut|Anything else? No, I'm all set.|Autre chose ? Non, j'ai tout ce qu'il faut.
+it's on me|c'est moi qui paie|Put your wallet away, it's on me.|Range ton portefeuille, c'est moi qui paie.
+what's up?|quoi de neuf ? / ça va ?|Hey man, what's up?|Salut mec, quoi de neuf ?
+how's it going?|comment ça va ?|Hey, how's it going?|Salut, comment ça va ?
+take it easy|relaxe, vas-y mollo|Take it easy, everything's fine.|Relaxe, tout va bien.
+take care|prends soin de toi|See you later. Take care!|À plus tard. Prends soin de toi !
+see you around|à un de ces jours|Nice meeting you. See you around.|Ravi de t'avoir rencontré. À un de ces jours.
+I owe you one|je t'en dois une|Thanks for covering for me. I owe you one.|Merci de m'avoir couvert. Je t'en dois une.
+don't mention it|de rien, il n'y a pas de quoi|Thanks! — Don't mention it.|Merci ! — Il n'y a pas de quoi.
+no worries|pas de souci|Sorry I'm late. — No worries.|Désolé du retard. — Pas de souci.
+you're welcome|de rien|Thank you! — You're welcome.|Merci ! — De rien.
+I don't buy it|je n'y crois pas|Nice story, but I don't buy it.|Belle histoire, mais je n'y crois pas.
+it's not a big deal|ce n'est pas grave|Relax, it's not a big deal.|Relaxe, ce n'est pas grave.
+big deal|et alors ? (ironique)|So he's rich. Big deal!|Il est riche. Et alors ?
+deal with it|fais avec|That's life. Deal with it.|C'est la vie. Fais avec.
+get lost!|dégage !|Get lost, kid!|Dégage, le jeune !
+back off|recule, lâche-moi|Back off! This is my business.|Recule ! Ça ne te regarde pas.
+freeze!|plus un geste !|Police! Freeze!|Police ! Plus un geste !
+hands up!|haut les mains !|Hands up! Nobody move!|Haut les mains ! Que personne ne bouge !
+move it!|avance ! / grouille !|Move it, move it, move it!|Allez, grouillez-vous !
+let's roll|allons-y|Everybody ready? Let's roll.|Tout le monde est prêt ? Allons-y.
+I've got a bad feeling about this|je le sens mal|I've got a bad feeling about this.|Je le sens mal.
+we've got company|on a de la visite|Heads up, we've got company.|Attention, on a de la visite.
+heads up|attention, je te préviens|Heads up! The boss is coming.|Attention ! Le patron arrive.
+copy that|bien reçu|Meet at the bridge. — Copy that.|Rendez-vous au pont. — Bien reçu.
+roger that|reçu, compris|Roger that, we're moving out.|Reçu, on y va.
+stay put|ne bouge pas|Stay put until I call you.|Ne bouge pas jusqu'à ce que je t'appelle.
+keep it down|moins fort|Keep it down, the baby's sleeping.|Moins fort, le bébé dort.
+shut up!|tais-toi ! / c'est pas vrai ! (surprise)|Shut up! You're getting married?|C'est pas vrai ! Tu te maries ?
+whatever|peu importe, bref|Whatever. I don't care.|Peu importe. Je m'en fiche.
+I don't care|je m'en fiche|Do what you want, I don't care.|Fais ce que tu veux, je m'en fiche.
+for real?|sérieux ?|You quit your job? For real?|Tu as quitté ton emploi ? Sérieux ?
+you wish|tu rêves|You think I'll do your homework? You wish!|Tu penses que je vais faire tes devoirs ? Tu rêves !
+dream on|tu peux toujours rêver|Me, date him? Dream on!|Moi, sortir avec lui ? Tu peux toujours rêver !
+get real|redescends sur terre|Get real, we can't afford that.|Redescends sur terre, on n'a pas les moyens.
+that's what I'm talking about!|voilà ce que je veux dire ! / c'est ça !|Yes! That's what I'm talking about!|Oui ! C'est ça que je voulais !
+bring it on|vas-y, je t'attends|You want a fight? Bring it on!|Tu veux te battre ? Vas-y !
+game on|c'est parti|You're on. Game on!|D'accord. C'est parti !
+you're on|pari tenu|Ten bucks says I win. — You're on.|Dix dollars que je gagne. — Pari tenu.
+I'm in|je suis partant|Road trip? I'm in!|Un road trip ? Je suis partant !
+count me in|compte sur moi|A party? Count me in.|Une fête ? Compte sur moi.
+count me out|ne compte pas sur moi|Skydiving? Count me out.|Du parachutisme ? Ne compte pas sur moi.
+it's now or never|c'est maintenant ou jamais|Go tell her. It's now or never.|Va lui dire. C'est maintenant ou jamais.
+we're good|on est quittes, tout va bien entre nous|Are we good? — Yeah, we're good.|On est corrects ? — Oui, tout va bien.
+I've been there|je suis passé par là|Breakups are hard. I've been there.|Les ruptures, c'est dur. Je suis passé par là.
+long time no see|ça fait longtemps !|Hey! Long time no see!|Salut ! Ça fait une éternité !
+what a small world|que le monde est petit|You know Mike too? What a small world!|Tu connais Mike aussi ? Que le monde est petit !
+you scared the hell out of me|tu m'as fichu une de ces trouilles|Don't sneak up on me! You scared the hell out of me.|Ne me surprends pas comme ça ! Tu m'as fait une de ces peurs.
+I'm freaking out|je panique|I can't find the ring! I'm freaking out!|Je ne trouve pas la bague ! Je panique !
+calm down|calme-toi|Calm down and tell me what happened.|Calme-toi et dis-moi ce qui s'est passé.
+easy, tiger|doucement, champion|Easy, tiger. It's just a game.|Doucement, champion. Ce n'est qu'un jeu.
+it's over|c'est fini|We won. It's over.|On a gagné. C'est fini.
+we did it!|on a réussi !|We did it! We're champions!|On a réussi ! On est champions !
+nailed it|réussi haut la main|How was the interview? — Nailed it!|Comment s'est passée l'entrevue ? — Je l'ai réussie !
+piece of cake|fastoche|Fix the car? Piece of cake.|Réparer la voiture ? Fastoche.
+buckle up|attache ta ceinture, accroche-toi|Buckle up, it's going to be a bumpy ride.|Accroche-toi, ça va secouer.
+hit it!|vas-y ! (lance la musique)|Music, hit it!|Musique, maestro !
+it's showtime|c'est l'heure du spectacle|Lights on. It's showtime!|Lumières ! C'est l'heure du spectacle !
+here we go again|et c'est reparti|Oh, here we go again.|Oh, et c'est reparti.
+been there, done that|déjà vu, déjà fait|Skydiving? Been there, done that.|Le parachutisme ? Déjà fait.
+you know what I mean?|tu vois ce que je veux dire ?|It's complicated, you know what I mean?|C'est compliqué, tu vois ce que je veux dire ?
+I mean it|je suis sérieux|Don't touch that. I mean it!|Ne touche pas à ça. Je suis sérieux !
+trust me|fais-moi confiance|Trust me, it'll work.|Fais-moi confiance, ça va marcher.
+believe me|crois-moi|Believe me, I tried.|Crois-moi, j'ai essayé.
+I swear|je te jure|I swear I didn't do it!|Je te jure que ce n'est pas moi !
+over my dead body|il faudra me passer sur le corps|You'll marry him over my dead body!|Il faudra me passer sur le corps pour que tu l'épouses !
+not in a million years|jamais de la vie|Would I do that? Not in a million years.|Est-ce que je ferais ça ? Jamais de la vie.
+beats me|aucune idée|Where is he? — Beats me.|Où est-il ? — Aucune idée.
+I have no clue|je n'en ai aucune idée|I have no clue what you're talking about.|Je n'ai aucune idée de quoi tu parles.
+search me|j'en sais rien|Who did it? — Search me.|Qui a fait ça ? — J'en sais rien.
+you made my day|tu as illuminé ma journée|Thanks for the flowers, you made my day.|Merci pour les fleurs, tu as illuminé ma journée.
+go ahead, make my day|vas-y, fais-moi plaisir (provocation)|Go ahead, make my day.|Vas-y, fais-moi plaisir.
+get a life|trouve-toi une vie|You play video games all day? Get a life!|Tu joues aux jeux vidéo toute la journée ? Trouve-toi une vie !
+mind your own business|occupe-toi de tes affaires|Mind your own business!|Occupe-toi de tes affaires !
+none of your business|ça ne te regarde pas|Where were you? — None of your business.|Où étais-tu ? — Ça ne te regarde pas.
+it's complicated|c'est compliqué|Are you two dating? — It's complicated.|Vous sortez ensemble ? — C'est compliqué.
+I'm crazy about you|je suis fou de toi|I'm crazy about you, you know that?|Je suis fou de toi, tu le sais ?
+you had me at hello|tu m'as conquis dès le début|Stop. You had me at hello.|Arrête. Tu m'avais conquis dès le premier mot.
+it's not you, it's me|ce n'est pas toi, c'est moi|I'm sorry. It's not you, it's me.|Je suis désolé. Ce n'est pas toi, c'est moi.
+we were on a break|on faisait une pause (dans le couple)|It doesn't count, we were on a break!|Ça ne compte pas, on faisait une pause !
+I'm all yours|je suis tout à toi, à ta disposition|Okay, meeting's over. I'm all yours.|Bon, la réunion est finie. Je suis à toi.
+sleep tight|dors bien|Good night, sleep tight.|Bonne nuit, dors bien.
+rise and shine|debout là-dedans|Rise and shine, kids!|Debout là-dedans, les enfants !
+what took you so long?|pourquoi t'as mis autant de temps ?|Finally! What took you so long?|Enfin ! Pourquoi t'as mis autant de temps ?
+better late than never|mieux vaut tard que jamais|You came! Better late than never.|Tu es venu ! Mieux vaut tard que jamais.
+suit yourself|comme tu veux|You don't want cake? Suit yourself.|Tu ne veux pas de gâteau ? Comme tu veux.
+have it your way|fais comme tu l'entends|Fine, have it your way.|Bon, fais comme tu l'entends.
+fair enough|d'accord, c'est juste|You're tired? Fair enough.|Tu es fatigué ? D'accord, je comprends.
+gotcha|je t'ai eu ! / compris|Gotcha! You fell for it!|Je t'ai eu ! Tu t'es fait avoir !
+busted!|pris sur le fait !|Eating cookies at midnight? Busted!|Des biscuits à minuit ? Pris sur le fait !
+dude|mec|Dude, that was awesome!|Mec, c'était génial !
+awesome|génial|That's awesome!|C'est génial !
+sweet!|trop bien !|We got free tickets? Sweet!|On a des billets gratuits ? Trop bien !
+cool it|calme-toi, du calme|Cool it, guys!|Du calme, les gars !
+chill|relaxe|Chill, dude. It's fine.|Relaxe, mec. Ça va.
+bummer|dommage, quelle poisse|You lost your phone? Bummer.|Tu as perdu ton téléphone ? Quelle poisse.
+screw it|au diable, tant pis|Screw it, let's go anyway.|Tant pis, on y va quand même.
+I'm done|j'en ai fini, j'abandonne|That's it. I'm done.|Ça suffit. J'abandonne.
+it's on|c'est parti, ça va chauffer|Oh, it's on now!|Oh, là ça va chauffer !
+we're toast|on est cuits|If they find us, we're toast.|S'ils nous trouvent, on est cuits.
+you're dead meat|t'es un homme mort|Touch my car again and you're dead meat.|Touche encore à ma voiture et t'es un homme mort.
+that's the spirit|c'est ça l'esprit|You'll try again? That's the spirit!|Tu vas réessayer ? C'est ça l'esprit !
+way to go!|bravo !|You passed? Way to go!|Tu as réussi ? Bravo !
+good call|bonne idée, bonne décision|Bringing umbrellas was a good call.|Apporter des parapluies, c'était une bonne idée.
+my thoughts exactly|c'est exactement ce que je pensais|Pizza tonight? — My thoughts exactly.|Pizza ce soir ? — Exactement ce que je pensais.
+tell me about it|à qui le dis-tu|This job is exhausting. — Tell me about it.|Ce travail est épuisant. — À qui le dis-tu.
+I hear you|je te comprends|I hear you, but we have no choice.|Je te comprends, mais on n'a pas le choix.
+point taken|message reçu|Okay, point taken.|D'accord, message reçu.
+no hard feelings|sans rancune|No hard feelings, okay?|Sans rancune, d'accord ?
+you'll pay for this|tu vas me le payer|You'll pay for this!|Tu vas me le payer !
+this isn't over|ce n'est pas fini|This isn't over!|Ce n'est pas fini !
+I'll be back|je reviendrai|Don't worry. I'll be back.|Ne t'inquiète pas. Je reviendrai.
+play it cool|reste cool|When she arrives, play it cool.|Quand elle arrive, reste cool.
+keep your eyes peeled|ouvre l'œil|Keep your eyes peeled for a gas station.|Ouvre l'œil pour une station-service.
+lay low|se faire discret|We need to lay low for a while.|On doit se faire discrets pendant un moment.
+the coast is clear|la voie est libre|Go now, the coast is clear.|Vas-y, la voie est libre.
+spit it out|accouche, dis-le|Come on, spit it out!|Allez, accouche !
+I'm all ears|je suis tout ouïe|Tell me everything. I'm all ears.|Raconte-moi tout. Je suis tout ouïe.
+what's the catch?|où est l'arnaque ?|A free trip? What's the catch?|Un voyage gratuit ? Où est l'arnaque ?
+it's a long story|c'est une longue histoire|How did you get here? — It's a long story.|Comment es-tu arrivé ici ? — C'est une longue histoire.
+long story short|bref|Long story short, we got married.|Bref, on s'est mariés.
+you don't say|sans blague (ironique)|It's cold in winter? You don't say!|Il fait froid en hiver ? Sans blague !
+I could use a drink|j'aurais bien besoin d'un verre|What a day. I could use a drink.|Quelle journée. J'aurais bien besoin d'un verre.
+let's get this party started|que la fête commence|Turn up the music. Let's get this party started!|Monte la musique. Que la fête commence !
+get in the car|monte dans la voiture|Get in the car! Now!|Monte dans la voiture ! Tout de suite !
+you're the best|tu es le meilleur|Thanks for everything. You're the best.|Merci pour tout. Tu es le meilleur.
+are you okay?|ça va ? tu vas bien ?|You look pale. Are you okay?|Tu es pâle. Ça va ?

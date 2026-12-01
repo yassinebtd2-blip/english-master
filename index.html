@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="auto">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>EN master — Apprendre l'anglais</title>
+<meta name="description" content="Apprenez les 3000 mots anglais les plus utilisés, les idioms américains et britanniques et les expressions des films, avec prononciation.">
+<meta name="theme-color" content="#7F1D1D">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="EN master">
+<script>
+  (function () {
+    try { var t = localStorage.getItem('enm-theme'); if (t) document.documentElement.setAttribute('data-theme', t); } catch (e) {}
+  })();
+</script>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#/dashboard" aria-label="Accueil EN master">
+    <img src="icons/icon-192.png" alt="" width="36" height="36">
+    <span class="brand-name">EN <b>master</b></span>
+  </a>
+  <div class="top-actions">
+    <button id="accentBtn" class="chip" type="button" title="Accent de la voix">🇺🇸 US</button>
+    <button id="themeBtn" class="chip" type="button" title="Thème">🌓 Auto</button>
+  </div>
+</header>
+
+<nav class="tabs" id="tabs" aria-label="Sections">
+  <a href="#/dashboard" data-route="dashboard"><span class="ico">📊</span><span>Tableau de bord</span></a>
+  <a href="#/words" data-route="words"><span class="ico">🔤</span><span>3000 mots</span></a>
+  <a href="#/idioms-us" data-route="idioms-us"><span class="ico">🗽</span><span>Idioms US</span></a>
+  <a href="#/idioms-uk" data-route="idioms-uk"><span class="ico">💂</span><span>Idioms UK</span></a>
+  <a href="#/movies-us" data-route="movies-us"><span class="ico">🎬</span><span>Films · US</span></a>
+  <a href="#/movies-uk" data-route="movies-uk"><span class="ico">🎞️</span><span>Films · UK</span></a>
+</nav>
+
+<main id="app" tabindex="-1">
+  <div class="loading">Chargement…</div>
+</main>
+
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+<script src="js/app.js"></script>
+</body>
+</html>

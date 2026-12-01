@@ -1,0 +1,157 @@
+# expression|sens en français|exemple|traduction
+it's raining cats and dogs|il pleut des cordes|Take a brolly, it's raining cats and dogs.|Prends un parapluie, il pleut des cordes.
+a storm in a teacup|une tempête dans un verre d'eau|Don't worry, it's a storm in a teacup.|Ne t'en fais pas, c'est une tempête dans un verre d'eau.
+bob's your uncle|et le tour est joué|Add water, stir, and Bob's your uncle.|Ajoute de l'eau, remue, et le tour est joué.
+cost a bomb|coûter une fortune|That flat cost a bomb.|Cet appartement a coûté une fortune.
+go pear-shaped|mal tourner|The plan went pear-shaped.|Le plan a mal tourné.
+chuffed to bits|ravi|I'm chuffed to bits with my present.|Je suis ravi de mon cadeau.
+the bee's knees|le top du top|This café is the bee's knees.|Ce café, c'est le top.
+a cup of tea|quelque chose qu'on aime|Football isn't really my cup of tea.|Le foot, ce n'est pas vraiment mon truc.
+not my cup of tea|pas mon truc|Horror films aren't my cup of tea.|Les films d'horreur, ce n'est pas mon truc.
+a load of rubbish|n'importe quoi, des bêtises|That's a load of rubbish!|C'est n'importe quoi !
+bits and bobs|des bricoles|I need to buy a few bits and bobs.|Je dois acheter quelques bricoles.
+bang on|tout à fait juste|Your answer is bang on.|Ta réponse est tout à fait juste.
+on the blink|en panne, détraqué|The telly is on the blink again.|La télé est encore détraquée.
+take the mickey|se moquer, chambrer|Are you taking the mickey?|Tu te moques de moi ?
+pull your socks up|faire des efforts|You'll need to pull your socks up.|Tu vas devoir faire des efforts.
+have a butcher's|jeter un coup d'œil|Let's have a butcher's at it.|Jetons-y un coup d'œil.
+easy peasy|simple comme bonjour|It's easy peasy.|C'est simple comme bonjour.
+a dog's dinner|un vrai fouillis|He made a dog's dinner of the report.|Il a complètement bâclé le rapport.
+throw a spanner in the works|mettre des bâtons dans les roues|The strike threw a spanner in the works.|La grève a mis des bâtons dans les roues.
+kick off|commencer, faire un scandale|The match kicks off at three.|Le match commence à quinze heures.
+spend a penny|aller aux toilettes|I need to spend a penny.|Je dois aller aux toilettes.
+a bit of a pickle|dans le pétrin|I'm in a bit of a pickle.|Je suis un peu dans le pétrin.
+over the moon|aux anges|She was over the moon with the news.|Elle était aux anges avec la nouvelle.
+keep your hair on|du calme|Keep your hair on, it was a joke.|Du calme, c'était une blague.
+not on your nelly|pas question|Lend him money? Not on your nelly!|Lui prêter de l'argent ? Pas question !
+pop your clogs|casser sa pipe|He popped his clogs last year.|Il a cassé sa pipe l'an dernier.
+mind your p's and q's|surveille tes manières|Mind your p's and q's at dinner.|Surveille tes manières au dîner.
+the full monty|le grand jeu, tout|We had the full monty: starter, main and pudding.|On a eu tout le tralala : entrée, plat et dessert.
+a sight for sore eyes|un plaisir pour les yeux|You're a sight for sore eyes!|Ça fait plaisir de te voir !
+throw a wobbly|piquer une crise|He threw a wobbly at the airport.|Il a piqué une crise à l'aéroport.
+gutted|dégoûté, effondré|I'm gutted we lost.|Je suis dégoûté qu'on ait perdu.
+knackered|crevé, épuisé|I'm absolutely knackered.|Je suis complètement crevé.
+miss the boat|rater l'occasion|Hurry, or we'll miss the boat.|Dépêche-toi, ou on va rater l'occasion.
+not cricket|pas réglo, déloyal|That's just not cricket.|Ce n'est vraiment pas réglo.
+as right as rain|en parfaite santé|After a rest, you'll be as right as rain.|Après du repos, tu seras en pleine forme.
+the penny dropped|le déclic s'est fait|Then the penny dropped.|Puis j'ai enfin compris.
+a penny for your thoughts|à quoi tu penses ?|A penny for your thoughts?|À quoi tu penses ?
+in for a penny, in for a pound|quand le vin est tiré, il faut le boire|In for a penny, in for a pound.|Quand le vin est tiré, il faut le boire.
+penny wise, pound foolish|économiser des bouts de chandelle|Don't be penny wise and pound foolish.|N'économise pas des bouts de chandelle.
+daft as a brush|bête comme ses pieds|He's daft as a brush.|Il est bête comme ses pieds.
+a cock-up|une bourde, un cafouillage|The whole event was a cock-up.|Tout l'événement a été un cafouillage.
+bite your tongue|se retenir de parler|I had to bite my tongue.|J'ai dû me retenir.
+blow the cobwebs away|s'aérer l'esprit|A walk will blow the cobwebs away.|Une promenade va t'aérer l'esprit.
+by hook or by crook|par tous les moyens|I'll get there by hook or by crook.|J'y arriverai coûte que coûte.
+can't be bothered|avoir la flemme|I can't be bothered to cook.|J'ai la flemme de cuisiner.
+cheesed off|énervé, ras-le-bol|I'm cheesed off with this weather.|J'en ai ras-le-bol de ce temps.
+chin wag|petite causette|We had a good chin wag.|On a bien papoté.
+cream crackered|crevé (argot rimé)|I'm cream crackered.|Je suis crevé.
+dead cert|chose certaine|He's a dead cert to win.|Il est sûr de gagner.
+do a runner|se tirer sans payer|They did a runner from the restaurant.|Ils sont partis du resto sans payer.
+donkey's years|une éternité|I haven't seen her for donkey's years.|Je ne l'ai pas vue depuis une éternité.
+fish out of water|comme un poisson hors de l'eau|I felt like a fish out of water.|Je me sentais comme un poisson hors de l'eau.
+gobsmacked|sidéré|I was gobsmacked by the news.|J'étais sidéré par la nouvelle.
+have a natter|papoter|We had a natter over coffee.|On a papoté autour d'un café.
+hold your horses|minute, pas si vite|Hold your horses!|Pas si vite !
+it's not my bag|ce n'est pas mon truc|Clubbing's not my bag.|Sortir en boîte, ce n'est pas mon truc.
+keep calm and carry on|garde ton calme et continue|Keep calm and carry on.|Garde ton calme et continue.
+leg it|filer, déguerpir|We had to leg it to catch the bus.|On a dû courir pour attraper le bus.
+lose the plot|perdre la boule|He's completely lost the plot.|Il a complètement perdu la boule.
+nick|piquer, voler|Someone nicked my bike.|Quelqu'un m'a piqué mon vélo.
+on the pull|en chasse (draguer)|He's on the pull tonight.|Il est en mode drague ce soir.
+on your bike|dégage|Go on, on your bike!|Allez, dégage !
+over the top|exagéré|Her reaction was a bit over the top.|Sa réaction était un peu exagérée.
+pass the buck|refiler la responsabilité|Stop passing the buck.|Arrête de refiler la responsabilité.
+pie in the sky|des châteaux en Espagne|That plan is pie in the sky.|Ce plan, c'est des châteaux en Espagne.
+put a sock in it|la ferme|Oh, put a sock in it!|Oh, la ferme !
+quids in|gagnant (financièrement)|If it works, we're quids in.|Si ça marche, on y gagne.
+rough and ready|rudimentaire|The hotel was rough and ready.|L'hôtel était rudimentaire.
+see a man about a dog|aller faire une course (excuse vague)|I've got to see a man about a dog.|J'ai une petite affaire à régler.
+skint|fauché|I'm skint until payday.|Je suis fauché jusqu'à la paie.
+sod's law|loi de Murphy|It's sod's law: it rained on the picnic.|Loi de Murphy : il a plu sur le pique-nique.
+take the biscuit|c'est le comble|That really takes the biscuit!|Ça, c'est vraiment le comble !
+tickled pink|ravi|She was tickled pink with the flowers.|Elle était ravie des fleurs.
+touch wood|je touche du bois|I've never been ill, touch wood.|Je n'ai jamais été malade, je touche du bois.
+under the cosh|sous pression|We're under the cosh at work.|Nous sommes sous pression au travail.
+waffle on|parler pour ne rien dire|He waffled on for an hour.|Il a parlé pour ne rien dire pendant une heure.
+wind someone up|faire marcher, énerver|Are you winding me up?|Tu me fais marcher ?
+a quid|une livre sterling|Can you lend me a quid?|Tu peux me prêter une livre ?
+all mouth and no trousers|grande gueule, rien dans le ventre|He's all mouth and no trousers.|C'est une grande gueule, rien de plus.
+at a loose end|désœuvré|I'm at a loose end this weekend.|Je n'ai rien à faire ce week-end.
+bark is worse than his bite|il aboie plus qu'il ne mord|Don't worry, his bark is worse than his bite.|T'inquiète, il aboie plus qu'il ne mord.
+be a dab hand|être doué|She's a dab hand at baking.|Elle est douée en pâtisserie.
+bob on|pile, parfait|Your timing is bob on.|Ton timing est parfait.
+budge up|se pousser (faire de la place)|Budge up, let me sit down.|Pousse-toi, laisse-moi m'asseoir.
+cuppa|une tasse de thé|Fancy a cuppa?|Tu veux une tasse de thé ?
+dead chuffed|super content|I'm dead chuffed for you.|Je suis super content pour toi.
+dodgy|louche, douteux|That kebab looks dodgy.|Ce kebab a l'air douteux.
+fancy|avoir envie de, craquer pour|Do you fancy a drink?|Tu as envie d'un verre ?
+faff about|tourner en rond, perdre du temps|Stop faffing about and get ready.|Arrête de traîner et prépare-toi.
+flog a dead horse|s'acharner pour rien|You're flogging a dead horse.|Tu t'acharnes pour rien.
+gone for a burton|fichu, cassé|My phone's gone for a burton.|Mon téléphone est fichu.
+gutted|très déçu|She was gutted about the result.|Elle était très déçue du résultat.
+have a whale of a time|s'éclater|We had a whale of a time.|On s'est éclatés.
+it's all gone pear-shaped|tout est parti en vrille|It's all gone pear-shaped.|Tout est parti en vrille.
+jammy|chanceux (veinard)|You jammy git!|Espèce de veinard !
+keep your pecker up|garde le moral|Keep your pecker up!|Garde le moral !
+kip|petit somme|I'm going to have a kip.|Je vais faire une petite sieste.
+know your onions|s'y connaître|She really knows her onions.|Elle s'y connaît vraiment.
+long in the tooth|plus tout jeune|He's a bit long in the tooth for that.|Il n'est plus tout jeune pour ça.
+mate|pote, copain|Cheers, mate!|Merci, mon pote !
+miffed|vexé, contrarié|She was a bit miffed.|Elle était un peu vexée.
+naff|ringard|That jumper is naff.|Ce pull est ringard.
+not my cup of tea|pas mon genre|He's not really my cup of tea.|Ce n'est pas vraiment mon genre.
+on the tiles|faire la tournée des bars|We had a night on the tiles.|On a fait la tournée des bars.
+one over the eight|un verre de trop|He's had one over the eight.|Il a bu un verre de trop.
+parky|frisquet|It's a bit parky today.|Il fait frisquet aujourd'hui.
+pear-shaped|raté|The meeting went pear-shaped.|La réunion a mal tourné.
+pinch|piquer, chiper|Who pinched my pen?|Qui m'a piqué mon stylo ?
+posh|chic, huppé|A posh restaurant.|Un restaurant chic.
+quid pro quo|donnant-donnant|It's a quid pro quo.|C'est donnant-donnant.
+rabbit on|jacasser|She rabbits on about her job.|Elle n'arrête pas de parler de son boulot.
+round the bend|fou, cinglé|This noise is driving me round the bend.|Ce bruit me rend fou.
+sixes and sevens|sens dessus dessous|Everything's at sixes and sevens.|Tout est sens dessus dessous.
+sorted|réglé|Don't worry, it's sorted.|T'inquiète, c'est réglé.
+splash out|faire une folie (dépense)|Let's splash out on dinner.|Faisons une folie pour le dîner.
+spot on|exactement juste|Your guess was spot on.|Ta supposition était tout à fait juste.
+steal someone's thunder|voler la vedette|She stole my thunder.|Elle m'a volé la vedette.
+stiff upper lip|flegme, garder la tête haute|Keep a stiff upper lip.|Garde ton flegme.
+strike while the iron is hot|battre le fer tant qu'il est chaud|Strike while the iron is hot.|Il faut battre le fer tant qu'il est chaud.
+take the plunge|se jeter à l'eau|We finally took the plunge.|Nous nous sommes enfin jetés à l'eau.
+the bee's knees|génial|You think you're the bee's knees.|Tu te prends pour le roi du monde.
+the cat's whiskers|le meilleur|He thinks he's the cat's whiskers.|Il se croit le meilleur.
+throw a strop|bouder, faire une colère|She threw a strop and left.|Elle a fait une colère et est partie.
+tickety-boo|tout va bien|Everything's tickety-boo.|Tout baigne.
+toff|bourgeois, snob|He's a bit of a toff.|C'est un peu un snob.
+top notch|de premier ordre|The service was top notch.|Le service était de premier ordre.
+twee|mièvre, trop mignon|The décor is a bit twee.|La déco est un peu mièvre.
+up for it|partant|Are you up for it?|Tu es partant ?
+wangle|obtenir par la ruse|I wangled two free tickets.|J'ai réussi à obtenir deux billets gratuits.
+whinge|se plaindre, râler|Stop whingeing!|Arrête de râler !
+wonky|bancal, de travers|The table is wonky.|La table est bancale.
+you're having a laugh|tu plaisantes|Ten pounds for a coffee? You're having a laugh!|Dix livres pour un café ? Tu plaisantes !
+a few sandwiches short of a picnic|il lui manque une case|He's a few sandwiches short of a picnic.|Il lui manque une case.
+all to pot|à vau-l'eau|My diet's gone all to pot.|Mon régime est parti à vau-l'eau.
+as daft as a brush|bête à manger du foin|He's as daft as a brush.|Il est bête à manger du foin.
+bung|jeter, balancer|Bung it in the bin.|Balance-le à la poubelle.
+call it a day|arrêter pour aujourd'hui|Right, let's call it a day.|Bon, on arrête pour aujourd'hui.
+chock-a-block|plein à craquer|The pub was chock-a-block.|Le pub était plein à craquer.
+cross the Rubicon|franchir le Rubicon|There's no going back; we've crossed the Rubicon.|Pas de retour en arrière ; nous avons franchi le Rubicon.
+damp squib|pétard mouillé|The party was a damp squib.|La fête a fait un flop.
+done and dusted|terminé, bouclé|The project is done and dusted.|Le projet est bouclé.
+dropped a clanger|faire une gaffe|I dropped a clanger at dinner.|J'ai fait une gaffe au dîner.
+full of beans|plein d'énergie|The kids are full of beans today.|Les enfants sont pleins d'énergie aujourd'hui.
+go spare|devenir fou de rage|Mum will go spare!|Maman va piquer une crise !
+hunky-dory|tout va bien|Everything is hunky-dory.|Tout va comme sur des roulettes.
+in a jiffy|en un clin d'œil|I'll be back in a jiffy.|Je reviens dans une seconde.
+a right old mess|un sacré bazar|The kitchen is a right old mess.|La cuisine est un sacré bazar.
+blimey|mince alors|Blimey, that's expensive!|Mince alors, c'est cher !
+brass monkeys|un froid de canard|It's brass monkeys out there.|Il fait un froid de canard dehors.
+cheers|merci, santé|Cheers for the lift.|Merci de m'avoir déposé.
+it's not rocket science|ce n'est pas sorcier|Making tea isn't rocket science.|Faire du thé, ce n'est pas sorcier.
+lose your rag|perdre son sang-froid|He lost his rag with the referee.|Il a perdu son sang-froid avec l'arbitre.
+pull a sickie|se faire porter pâle|He pulled a sickie on Friday.|Il s'est fait porter pâle vendredi.
+send to Coventry|mettre en quarantaine, ignorer|His mates sent him to Coventry.|Ses copains l'ont mis en quarantaine.
+smashing|formidable|We had a smashing time.|On a passé un moment formidable.
+throw the baby out with the bathwater|jeter le bébé avec l'eau du bain|Don't throw the baby out with the bathwater.|Ne jette pas le bébé avec l'eau du bain.
