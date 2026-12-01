@@ -367,13 +367,14 @@
   window.addEventListener('hashchange', router);
 
   // ---------- Tableau de bord ----------
-  function ring(pct) {
+  function ring(pct, label) {
     const r = 54, c = 2 * Math.PI * r;
-    return `<svg class="ring" viewBox="0 0 130 130" role="img" aria-label="${pct}% appris">
+    if (label === undefined) label = Math.round(pct) + '%';
+    return `<svg class="ring" viewBox="0 0 130 130" role="img" aria-label="${label} appris">
       <circle class="track" cx="65" cy="65" r="${r}" fill="none" stroke-width="12"/>
       <circle class="bar" cx="65" cy="65" r="${r}" fill="none" stroke-width="12" stroke-linecap="round"
         stroke-dasharray="${c}" stroke-dashoffset="${c * (1 - pct / 100)}" transform="rotate(-90 65 65)"/>
-      <text x="65" y="72" text-anchor="middle" font-size="24">${pct}%</text></svg>`;
+      <text x="65" y="74" text-anchor="middle" font-size="26">${esc(label)}</text></svg>`;
   }
   function stackBar(c) {
     const p = (n) => c.total ? (n / c.total * 100).toFixed(2) : 0;
@@ -395,15 +396,15 @@
     return `<svg viewBox="0 0 ${14 * (w + gap) - gap} ${H + 20}" width="100%" style="max-width:420px" role="img" aria-label="Révisions des 14 derniers jours">${bars}</svg>`;
   }
 
+  function pctLabel(c) {
+    if (!c.total) return '0%';
+    const p = c.learned / c.total * 100;
+    return p > 0 && p < 1 ? '<1%' : Math.round(p) + '%';
+  }
   function renderDashboard() {
-    let total = 0, learned = 0, learning = 0, due = 0;
-    const rows = Object.keys(CATS).map((cat) => {
-      const c = countsFor(cat, DATA[cat]);
-      total += c.total; learned += c.learned; learning += c.learning; due += c.due;
-      return { cat, c };
-    });
-    const pct = total ? Math.round(learned / total * 100) : 0;
+    const rows = Object.keys(CATS).map((cat) => ({ cat, c: countsFor(cat, DATA[cat]) }));
     const today = stats.days[todayKey()] || 0;
+    const st = streak();
 
     const wordLevels = (() => {
       const items = DATA['words'];
@@ -420,44 +421,37 @@
     $app.innerHTML = `
       <h1>Bonjour 👋</h1>
       <p class="sub">${today ? `Aujourd’hui : ${today} révision(s). Continue comme ça !` : 'Prêt pour ta séance du jour ?'}</p>
-
-      <div class="card hero">
-        ${ring(pct)}
-        <div class="hero-text">
-          <div style="font-size:20px;font-weight:700">${learned} / ${total} appris</div>
-          <div class="sub" style="margin:4px 0 12px">${total - learned - learning} restent à apprendre, ${learning} en cours.</div>
-          <div class="cat-actions">
-            ${due ? `<a class="btn primary" href="#/${rows.find((r) => r.c.due).cat}/cards">Réviser (${due} à revoir)</a>` : `<a class="btn primary" href="#/words/cards">Commencer une séance</a>`}
-            <button class="btn install" type="button" id="installBtn">📲 Installer l’app</button>
-          </div>
-        </div>
+      <div class="dash-chips">
+        <span class="dchip">🔥 ${st} jour${st > 1 ? 's' : ''} d’affilée</span>
+        <span class="dchip">📅 ${today} révision${today > 1 ? 's' : ''} aujourd’hui</span>
+        <button class="btn small install" type="button" id="installBtn">📲 Installer l’app</button>
       </div>
 
-      <div class="grid kpis" style="margin-top:12px">
-        <div class="card kpi"><div class="v">${learned}</div><div class="l">✅ Appris</div></div>
-        <div class="card kpi"><div class="v">${learning}</div><div class="l">⏳ En cours</div></div>
-        <div class="card kpi"><div class="v">${due}</div><div class="l">🔁 À réviser maintenant</div></div>
-        <div class="card kpi"><div class="v">${streak()} 🔥</div><div class="l">Jours d’affilée</div></div>
-      </div>
-
-      <h2>Avancement par catégorie</h2>
-      <div class="card">
-        <div class="legend"><span><i style="background:var(--ok)"></i>Appris</span><span><i style="background:var(--gold)"></i>En cours</span><span><i style="background:var(--new-bg);border:1px solid var(--border)"></i>À apprendre</span></div>
+      <h2>Progression par activité</h2>
+      <div class="act-grid">
         ${rows.map(({ cat, c }) => `
-          <div class="cat-row">
-            <div class="cat-head"><a href="#/${cat}">${CATS[cat].icon} ${CATS[cat].title}</a>
-              <span class="n">${c.learned}/${c.total} appris · ${c.total ? Math.round(c.learned / c.total * 100) : 0}%</span></div>
+          <div class="card act-card">
+            <a class="act-title" href="#/${cat}">${CATS[cat].icon} ${CATS[cat].title}</a>
+            <div class="act-body">
+              ${ring(c.total ? c.learned / c.total * 100 : 0, pctLabel(c))}
+              <div class="act-stats">
+                <div class="act-main"><b>${c.learned}</b> / ${c.total} <span>appris</span></div>
+                <div>⏳ En cours : <b>${c.learning}</b></div>
+                <div>📚 À apprendre : <b>${c.todo}</b></div>
+                <div>🔁 À réviser : <b>${c.due}</b></div>
+              </div>
+            </div>
             ${stackBar(c)}
             <div class="cat-actions">
-              <a class="btn small primary" href="#/${cat}/cards">Étudier</a>
-              <a class="btn small" href="#/${cat}/quiz">Quiz</a>
+              <a class="btn small primary" href="#/${cat}/cards">${c.due ? `Réviser (${c.due})` : 'Étudier'}</a>
+              <a class="btn small" href="#/${cat}/quiz">✅ Quiz</a>
               <a class="btn small" href="#/${cat}/speak">🎤 Parler</a>
               <a class="btn small" href="#/${cat}/listen">🎧 Écoute</a>
-              <a class="btn small" href="#/${cat}/list?filter=todo">Reste à apprendre (${c.todo})</a>
-              ${c.due ? `<a class="btn small warn" href="#/${cat}/cards">${c.due} à revoir</a>` : ''}
+              <a class="btn small" href="#/${cat}/list?filter=todo">📋 Reste (${c.todo})</a>
             </div>
           </div>`).join('')}
       </div>
+      <div class="legend" style="margin-top:10px"><span><i style="background:var(--ok)"></i>Appris</span><span><i style="background:var(--gold)"></i>En cours</span><span><i style="background:var(--new-bg);border:1px solid var(--border)"></i>À apprendre</span></div>
 
       <h2>3000 mots par niveau</h2>
       <div class="card">${wordLevels}</div>

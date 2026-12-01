@@ -316,3 +316,18 @@ html[data-theme="light"] .l-fr { color: var(--brand); }
 .seg.modes { display: grid; grid-template-columns: repeat(5, 1fr); width: 100%; max-width: 560px; overflow: visible; }
 .seg.modes button { padding: 7px 2px; font-size: 13px; }
 @media (min-width: 600px) { .seg.modes button { font-size: 14px; padding: 7px 10px; } }
+
+/* ---------- Tableau de bord par activité ---------- */
+.dash-chips { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.dchip { background: var(--surface); border: 1px solid var(--border); border-radius: 999px; padding: 6px 12px; font-size: 14px; }
+.act-grid { display: grid; gap: 12px; }
+@media (min-width: 760px) { .act-grid { grid-template-columns: 1fr 1fr; } }
+.act-card { display: grid; gap: 12px; }
+.act-title { font-weight: 700; font-size: 17px; text-decoration: none; }
+.act-body { display: flex; gap: 16px; align-items: center; }
+.act-body .ring { width: 96px; height: 96px; }
+.act-stats { display: grid; gap: 3px; font-size: 14px; color: var(--muted); }
+.act-stats b { color: var(--text); }
+.act-main { font-size: 22px; color: var(--text); margin-bottom: 2px; }
+.act-main b { font-size: 26px; }
+.act-main span { font-size: 15px; color: var(--muted); }

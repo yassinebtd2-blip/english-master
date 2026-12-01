@@ -1,4 +1,4 @@
-const VERSION = 'enm-v2';
+const VERSION = 'enm-v3';
 const ASSETS = [
   './',
   './index.html',
